@@ -1,1082 +1,599 @@
 {
   "deck_meta": {
-    "title": "فلش‌کارت‌های افعال بی‌قاعده زبان انگلیسی (Irregular Verbs)",
-    "category": "آموزش زبان انگلیسی / گرامر و واژگان",
-    "description": "مجموعه کامل افعال بی‌قاعده انگلیسی دسته‌بندی‌شده بر اساس الگوهای تغییر ساختاری، آوایی و استثناها شامل سه شکل فعل، تلفظ IPA، معانی دقیق فارسی و نکات گرامری منبع.",
-    "total_cards": 15
+    "title": "یادیارهای آموزش زبان انگلیسی",
+    "category": "آموزش زبان انگلیسی",
+    "description": "فلش‌کارت فشرده مرور سریع گرامر، املا، نگارش و مهارت مطالعه با یادیارها",
+    "tts_enabled": true,
+    "total_cards": 7
   },
   "cards": [
     {
       "card_id": "card_1",
-      "title": "کارت 1 از ۱5 | الگوی A–A–A | یکسان",
-      "category_tag": "الگوی A–A–A (هر سه شکل یکسان)",
+      "title": "گرامر: ترتیب صفت‌ها (متوسط)",
+      "category_tag": "گرامر",
       "layout": "table",
-      "columns": [
-        "Base Form",
-        "Past Simple",
-        "Past Participle",
-        "معنی فارسی"
-      ],
+      "columns": ["یادیار", "اجزا", "کاربرد", "مثال"],
+      "columns_lang": ["en-US", "en-US", "fa-IR", "en-US"],
       "items": [
         {
           "id": "item_1_1",
-          "front": "cut",
-          "back": "بریدن",
-          "cols": ["cut", "cut", "cut", "بریدن"],
-          "ipa": "/kʌt/",
-          "note": "A–A–A | هر سه شکل یکسان"
+          "front": "OSASCOMP",
+          "back": "ترتیب صفت‌های چندگانه پیش از اسم",
+          "cols": [
+            "OSASCOMP",
+            "Opinion · Size · Age · Shape · Color · Origin · Material · Purpose",
+            "ترتیب استاندارد صفت‌های چندگانه پیش از اسم",
+            "a beautiful small old round red Italian wooden dining table"
+          ],
+          "ipa": "/ˌoʊ.sæzˈkɒmp/",
+          "note": "اسم خارج از مخفف است و پس از همه صفت‌ها می‌آید."
         },
         {
           "id": "item_1_2",
-          "front": "put",
-          "back": "گذاشتن",
-          "cols": ["put", "put", "put", "گذاشتن"],
-          "ipa": "/pʊt/",
-          "note": "A–A–A | هر سه شکل یکسان"
+          "front": "شکاس شرمجا",
+          "back": "معادل فارسی ترتیب صفات انگلیسی",
+          "cols": [
+            "شکاس شرمجا",
+            "شمارش/اشاره · کیفیت · اندازه · سن · شکل · رنگ · ملیت · جنس · اسم",
+            "معادل‌سازی فارسی برای به‌خاطرسپاری ترتیب صفت‌ها و اسم",
+            "یک میز چوبی ایتالیایی قرمز گرد قدیمی کوچک زیبا"
+          ],
+          "ipa": null,
+          "note": "در شکاس شرمجا، اسم در انتهای مخفف قرار گرفته است."
         },
         {
           "id": "item_1_3",
-          "front": "let",
-          "back": "اجازه دادن",
-          "cols": ["let", "let", "let", "اجازه دادن"],
-          "ipa": "/lɛt/",
-          "note": "A–A–A | هر سه شکل یکسان"
-        },
-        {
-          "id": "item_1_4",
-          "front": "hit",
-          "back": "زدن",
-          "cols": ["hit", "hit", "hit", "زدن"],
-          "ipa": "/hɪt/",
-          "note": "A–A–A | هر سه شکل یکسان"
-        },
-        {
-          "id": "item_1_5",
-          "front": "hurt",
-          "back": "آسیب زدن",
-          "cols": ["hurt", "hurt", "hurt", "آسیب زدن"],
-          "ipa": "/hɜːrt/",
-          "note": "A–A–A | هر سه شکل یکسان"
-        },
-        {
-          "id": "item_1_6",
-          "front": "cost",
-          "back": "قیمت داشتن",
-          "cols": ["cost", "cost", "cost", "قیمت داشتن"],
-          "ipa": "/kɔːst/",
-          "note": "A–A–A | هر سه شکل یکسان"
-        },
-        {
-          "id": "item_1_7",
-          "front": "set",
-          "back": "قرار دادن",
-          "cols": ["set", "set", "set", "قرار دادن"],
-          "ipa": "/sɛt/",
-          "note": "A–A–A | هر سه شکل یکسان"
-        },
-        {
-          "id": "item_1_8",
-          "front": "shut",
-          "back": "بستن",
-          "cols": ["shut", "shut", "shut", "بستن"],
-          "ipa": "/ʃʌt/",
-          "note": "A–A–A | هر سه شکل یکسان"
-        },
-        {
-          "id": "item_1_9",
-          "front": "spread",
-          "back": "گستراندن",
-          "cols": ["spread", "spread", "spread", "گستراندن"],
-          "ipa": "/sprɛd/",
-          "note": "A–A–A | هر سه شکل یکسان"
-        },
-        {
-          "id": "item_1_10",
-          "front": "split",
-          "back": "تقسیم کردن",
-          "cols": ["split", "split", "split", "تقسیم کردن"],
-          "ipa": "/splɪt/",
-          "note": "A–A–A | هر سه شکل یکسان"
-        },
-        {
-          "id": "item_1_11",
-          "front": "burst",
-          "back": "ترکیدن",
-          "cols": ["burst", "burst", "burst", "ترکیدن"],
-          "ipa": "/bɜːrst/",
-          "note": "A–A–A | هر سه شکل یکسان"
-        },
-        {
-          "id": "item_1_12",
-          "front": "cast",
-          "back": "پرتاب کردن",
-          "cols": ["cast", "cast", "cast", "پرتاب کردن"],
-          "ipa": "/kæst/",
-          "note": "A–A–A | هر سه شکل یکسان"
-        },
-        {
-          "id": "item_1_13",
-          "front": "shed",
-          "back": "ریختن؛ انداختن",
-          "cols": ["shed", "shed", "shed", "ریختن؛ انداختن"],
-          "ipa": "/ʃɛd/",
-          "note": "A–A–A | هر سه شکل یکسان"
-        },
-        {
-          "id": "item_1_14",
-          "front": "upset",
-          "back": "ناراحت کردن",
-          "cols": ["upset", "upset", "upset", "ناراحت کردن"],
-          "ipa": "/ʌpˈsɛt/",
-          "note": "A–A–A | هر سه شکل یکسان"
-        },
-        {
-          "id": "item_1_15",
-          "front": "read",
-          "back": "خواندن",
-          "cols": ["read", "read", "read", "خواندن"],
-          "ipa": "Base: /riːd/ | Past & Participle: /rɛd/",
-          "note": "نکته تلفظ سند: شکل پایه /riːd/، اما گذشته و اسم مفعول /rɛd/ تلفظ می‌شوند با وجود املای یکسان."
+          "front": "DOSASCOMP",
+          "back": "ترتیب صفت‌ها با افزودن معرف (Determiner)",
+          "cols": [
+            "DOSASCOMP",
+            "Determiner · Opinion · Size · Age · Shape · Color · Origin · Material · Purpose",
+            "صورت گسترش‌یافته با حضور معرف‌ها مانند حروف تعریف و ضمایر اشاره",
+            "those lovely large old square blue French plastic storage boxes"
+          ],
+          "ipa": "/diːˌoʊ.sæzˈkɒmp/",
+          "note": "حرف D نشان‌دهنده Determiner نظیر those, the, a, my است."
         }
       ]
     },
     {
       "card_id": "card_2",
-      "title": "کارت 2 از ۱5 | الگوی A–B–A",
-      "category_tag": "الگوی A–B–A (بازگشت به پایه)",
+      "title": "گرامر: ترتیب کلمات و اجزای جمله (مبتدی و متوسط)",
+      "category_tag": "گرامر",
       "layout": "table",
-      "columns": [
-        "Base Form",
-        "Past Simple",
-        "Past Participle",
-        "معنی فارسی"
-      ],
+      "columns": ["یادیار", "اجزا", "کاربرد", "مثال"],
+      "columns_lang": ["en-US", "en-US", "fa-IR", "en-US"],
       "items": [
         {
           "id": "item_2_1",
-          "front": "come",
-          "back": "آمدن",
-          "cols": ["come", "came", "come", "آمدن"],
-          "ipa": "Base: /kʌm/ | Past: /keɪm/",
-          "note": "A–B–A | بازگشت به پایه"
+          "front": "SVOMPT",
+          "back": "ترتیب اجزای اصلی و قیود جمله خبری",
+          "cols": [
+            "SVOMPT",
+            "Subject · Verb · Object · Manner · Place · Time",
+            "ترتیب استاندارد ارکان جمله و قیود حالت، مکان و زمان",
+            "She reads books quietly at home every night."
+          ],
+          "ipa": "/ˈsvɒmpt/",
+          "note": "ترتیب قیود در پایان جمله: حالت (Manner)، مکان (Place)، زمان (Time)."
         },
         {
           "id": "item_2_2",
-          "front": "become",
-          "back": "شدن",
-          "cols": ["become", "became", "become", "شدن"],
-          "ipa": "Base: /bɪˈkʌm/ | Past: /bɪˈkeɪm/",
-          "note": "A–B–A | بازگشت به پایه"
+          "front": "SAVOMPT",
+          "back": "ترتیب اجزای جمله با حضور قید تکرار",
+          "cols": [
+            "SAVOMPT",
+            "Subject · Adverb of frequency · Verb · Object · Manner · Place · Time",
+            "جانمایی قید تکرار میان فاعل و فعل اصلی",
+            "She often reads books quietly at home."
+          ],
+          "ipa": "/ˈsævɒmpt/",
+          "note": "قیود تکرار نظیر often, always, usually قبل از فعل اصلی قرار می‌گیرند."
         },
         {
           "id": "item_2_3",
-          "front": "overcome",
-          "back": "غلبه کردن",
-          "cols": ["overcome", "overcame", "overcome", "غلبه کردن"],
-          "ipa": "Base: /ˌoʊvərˈkʌm/ | Past: /ˌoʊvərˈkeɪm/",
-          "note": "A–B–A | بازگشت به پایه"
+          "front": "MPT",
+          "back": "ترتیب قیود در پایان جمله",
+          "cols": [
+            "MPT",
+            "Manner · Place · Time",
+            "ترتیب نشستن قیود سه‌گانه در انتهای عبارت",
+            "He worked carefully at school yesterday."
+          ],
+          "ipa": "/ˌɛm.piːˈtiː/",
+          "note": "حالت (Manner) -> مکان (Place) -> زمان (Time)"
         },
         {
           "id": "item_2_4",
-          "front": "run",
-          "back": "دویدن",
-          "cols": ["run", "ran", "run", "دویدن"],
-          "ipa": "Base: /rʌn/ | Past: /ræn/",
-          "note": "A–B–A | بازگشت به پایه"
+          "front": "QUASM",
+          "back": "فرمول ساخت پرسش با کلمات پرسشی",
+          "cols": [
+            "QUASM",
+            "Question word · Auxiliary · Subject · Main verb",
+            "الگوی پایه‌ای ساخت جملات پرسشی Wh-questions",
+            "Where does she live?"
+          ],
+          "ipa": "/ˈkwæzəm/",
+          "note": "در زمان‌های ساده از فعل کمکی do/does/did همراه شکل ساده فعل اصلی استفاده می‌شود."
         },
         {
           "id": "item_2_5",
-          "front": "outrun",
-          "back": "پیشی گرفتن در دویدن",
-          "cols": ["outrun", "outran", "outrun", "پیشی گرفتن در دویدن"],
-          "ipa": "Base: /ˌaʊtˈrʌn/ | Past: /ˌaʊtˈræn/",
-          "note": "A–B–A | بازگشت به پایه"
+          "front": "PAVPANIC",
+          "back": "اجزای کلام هشت‌گانه",
+          "cols": [
+            "PAVPANIC",
+            "Pronoun · Adjective · Verb · Preposition · Adverb · Noun · Interjection · Conjunction",
+            "به‌خاطرسپاری هشت نقش دستوری کلمات در زبان انگلیسی",
+            "Wow, she quickly read the interesting book."
+          ],
+          "ipa": "/pævˈpæn.ɪk/",
+          "note": "شامل ضمیر، صفت، فعل، حرف اضافه، قید، اسم، صوت و حرف ربط."
+        },
+        {
+          "id": "item_2_6",
+          "front": "VAN CAP PI",
+          "back": "اجزای کلام هشت‌گانه (رویکرد ریتمیک)",
+          "cols": [
+            "VAN CAP PI",
+            "Verb · Adverb · Noun · Conjunction · Adjective · Pronoun · Preposition · Interjection",
+            "الگوی جایگزین ریتمیک برای مرور اجزای کلام",
+            "Oh, they quickly run, and the dog follows."
+          ],
+          "ipa": null,
+          "note": "تقطیع سرواژه‌ها به سه بخش VAN - CAP - PI برای تثبیت ذهنی."
         }
       ]
     },
     {
       "card_id": "card_3",
-      "title": "کارت 3 از ۱5 | گروه 1 الگوی A–B–B | تغییر پایان واژه",
-      "category_tag": "الگوی A–B–B (پایان با -ought یا -aught)",
+      "title": "گرامر: حروف ربط و قیود ربطی (مبتدی تا پیشرفته)",
+      "category_tag": "گرامر",
       "layout": "table",
-      "columns": [
-        "Base Form",
-        "Past Simple",
-        "Past Participle",
-        "معنی فارسی"
-      ],
+      "columns": ["یادیار", "اجزا", "کاربرد", "مثال"],
+      "columns_lang": ["en-US", "en-US", "fa-IR", "en-US"],
       "items": [
         {
           "id": "item_3_1",
-          "front": "bring",
-          "back": "آوردن",
-          "cols": ["bring", "brought", "brought", "آوردن"],
-          "ipa": "Base: /brɪŋ/ | Past/Participle: /brɔːt/",
-          "note": "گذشته ساده و اسم مفعول هم‌شکل‌اند؛ پایان با -ought"
+          "front": "FANBOYS",
+          "back": "حروف ربط هم‌پایه",
+          "cols": [
+            "FANBOYS",
+            "For · And · Nor · But · Or · Yet · So",
+            "پیوند دو بند هم‌پایه و مستقل همراه با ویرگول پیش از حرف ربط",
+            "I was tired, but I finished."
+          ],
+          "ipa": "/ˈfæn.bɔɪz/",
+          "note": "در صورت پیوند دو بند مستقل، حتماً پیش از FANBOYS از کاما استفاده می‌شود."
         },
         {
           "id": "item_3_2",
-          "front": "buy",
-          "back": "خریدن",
-          "cols": ["buy", "bought", "bought", "خریدن"],
-          "ipa": "Base: /baɪ/ | Past/Participle: /bɔːt/",
-          "note": "گذشته ساده و اسم مفعول هم‌شکل‌اند؛ پایان با -ought"
+          "front": "SWABI",
+          "back": "حروف ربط وابسته ساز پرکاربرد",
+          "cols": [
+            "SWABI",
+            "Since · When · After · Because · If",
+            "شروع بندهای وابسته؛ نیازمند کاما هنگام شروع جمله با بند وابسته",
+            "Because it rained, we stayed inside."
+          ],
+          "ipa": "/ˈswɑː.bi/",
+          "note": "اگر بند وابسته اول بیاید، بعد از آن کاما قرار می‌گیرد."
         },
         {
           "id": "item_3_3",
-          "front": "fight",
-          "back": "جنگیدن",
-          "cols": ["fight", "fought", "fought", "جنگیدن"],
-          "ipa": "Base: /faɪt/ | Past/Participle: /fɔːt/",
-          "note": "نکته تلفظ سند: fought با thought هم‌قافیه است."
+          "front": "AAAWWUBBIS",
+          "back": "حروف ربط وابسته ساز ده گانه",
+          "cols": [
+            "AAAWWUBBIS",
+            "As · Although · After · While · When · Until · Because · Before · If · Since",
+            "شناسایی بندهای وابسته مقدماتی برای نقطه‌گذاری صحیح",
+            "Although it was late, we continued."
+          ],
+          "ipa": "/əˈwʊb.ɪs/",
+          "note": "قرار گرفتن این واژگان در آغاز جمله نشان‌دهنده لزوم کاما در پایان بند وابسته است."
         },
         {
           "id": "item_3_4",
-          "front": "think",
-          "back": "فکر کردن",
-          "cols": ["think", "thought", "thought", "فکر کردن"],
-          "ipa": "Base: /θɪŋk/ | Past/Participle: /θɔːt/",
-          "note": "پایان با -ought"
+          "front": "WABBITS",
+          "back": "واژگان ربط بندهای قیدی",
+          "cols": [
+            "WABBITS",
+            "When · As · Because · Before · If · Though · Since",
+            "یادآوری کلمات وابسته ساز در جملات پیچیده",
+            "If you hurry, you will catch the bus."
+          ],
+          "ipa": "/ˈwæb.ɪts/",
+          "note": "فرم خلاصه برای کلمات ربط شرطی و قیدی."
         },
         {
           "id": "item_3_5",
-          "front": "seek",
-          "back": "جست‌وجو کردن",
-          "cols": ["seek", "sought", "sought", "جست‌وجو کردن"],
-          "ipa": "Base: /siːk/ | Past/Participle: /sɔːt/",
-          "note": "پایان با -ought"
+          "front": "A WHITE BUS",
+          "back": "فهرست جامع وابسته‌سازها",
+          "cols": [
+            "A WHITE BUS",
+            "Although · Which/Where/When · However · If · Though · Even though · Because · Unless · Since",
+            "تقویت تنوع ساختاری جملات در نگارش و استفاده از بندهای وابسته",
+            "Unless it stops, the train will leave."
+          ],
+          "ipa": "/ə waɪt bʌs/",
+          "note": "به‌کارگیری این سازه‌ها مانع از یکنواختی جملات در پاراگراف می‌شود."
         },
         {
           "id": "item_3_6",
-          "front": "catch",
-          "back": "گرفتن",
-          "cols": ["catch", "caught", "caught", "گرفتن"],
-          "ipa": "Base: /kætʃ/ | Past/Participle: /kɔːt/",
-          "note": "پایان با -aught"
+          "front": "THAMOS",
+          "back": "قیود ربطی و انتقالی",
+          "cols": [
+            "THAMOS",
+            "Therefore · However · Also · Meanwhile · Otherwise · Sometimes",
+            "ایجاد انتقال منطقی میان دو جمله کامل مستقل با استفاده از سمی‌کالن و کاما",
+            "It was raining; therefore, we stayed home."
+          ],
+          "ipa": "/ˈθæm.ɒs/",
+          "note": "الگوی نقطه‌گذاری: نقطه ویرگول قبل از قید ربطی و ویرگول بعد از آن."
         },
         {
           "id": "item_3_7",
-          "front": "teach",
-          "back": "درس دادن",
-          "cols": ["teach", "taught", "taught", "درس دادن"],
-          "ipa": "Base: /tiːtʃ/ | Past/Participle: /tɔːt/",
-          "note": "نکته سند: taught یعنی «آموزش داد» با thought اشتباه نشود!"
+          "front": "AAAWWUBBIS",
+          "back": "تنوع در بندهای وابسته آغازین",
+          "cols": [
+            "AAAWWUBBIS",
+            "As · Although · After · While · When · Until · Because · Before · If · Since",
+            "تنوع در بندهای وابسته آغازین",
+            "Before the trial began, all samples were labeled."
+          ],
+          "ipa": "/əˈwʊb.ɪs/",
+          "note": "تکرار این الگو در متن منبع به کاربرد آن در آغاز جملات پژوهشی و علمی تأکید دارد."
         }
       ]
     },
     {
       "card_id": "card_4",
-      "title": "کارت 4 از ۱5 | گروه 2 الگوی A–B–B | تغییر پایان واژه",
-      "category_tag": "الگوی A–B–B (-eep → -ept و -ell → -old)",
+      "title": "املا و واژه‌های اشتباه‌گیر (مبتدی)",
+      "category_tag": "املا",
       "layout": "table",
-      "columns": [
-        "Base Form",
-        "Past Simple",
-        "Past Participle",
-        "معنی فارسی"
-      ],
+      "columns": ["یادیار", "اجزا", "کاربرد", "مثال"],
+      "columns_lang": ["en-US", "en-US", "fa-IR", "en-US"],
       "items": [
         {
           "id": "item_4_1",
-          "front": "keep",
-          "back": "نگه‌داشتن",
-          "cols": ["keep", "kept", "kept", "نگه‌داشتن"],
-          "ipa": "Base: /kiːp/ | Past/Participle: /kɛpt/",
-          "note": "الگوی -eep → -ept"
+          "front": "Big Elephants Can Always Understand Small Elephants",
+          "back": "املای واژه because",
+          "cols": [
+            "Big Elephants Can Always Understand Small Elephants",
+            "B - E - C - A - U - S - E",
+            "املای واژه because",
+            "because"
+          ],
+          "ipa": "/bɪˈkɒz/",
+          "note": "سرواژه‌های عبارت املای کلمه because را می‌سازند."
         },
         {
           "id": "item_4_2",
-          "front": "sleep",
-          "back": "خوابیدن",
-          "cols": ["sleep", "slept", "slept", "خوابیدن"],
-          "ipa": "Base: /sliːp/ | Past/Participle: /slɛpt/",
-          "note": "الگوی -eep → -ept"
+          "front": "A cat has claws at the ends of its paws",
+          "back": "تمایز املایی because و claws",
+          "cols": [
+            "A cat has claws at the ends of its paws",
+            "تشابه آوایی و تفکیک الگوی نگارشی",
+            "تمایز املایی because و claws",
+            "claws vs. because"
+          ],
+          "ipa": "/klɔːz/",
+          "note": "جلوگیری از خطای آوایی و املایی claws در مقایسه با پسوند cause."
         },
         {
           "id": "item_4_3",
-          "front": "sweep",
-          "back": "جارو کردن",
-          "cols": ["sweep", "swept", "swept", "جارو کردن"],
-          "ipa": "Base: /swiːp/ | Past/Participle: /swɛpt/",
-          "note": "الگوی -eep → -ept"
+          "front": "WE Do Not Eat Soup DAY",
+          "back": "املای واژه Wednesday",
+          "cols": [
+            "WE Do Not Eat Soup DAY",
+            "W - E - D - N - E - S - D - A - Y",
+            "املای واژه Wednesday و حروف ناخوانا",
+            "Wednesday"
+          ],
+          "ipa": "/ˈwɛnz.deɪ/",
+          "note": "حرف d تلفظ نمی‌شود اما طبق عبارت سرواژه در املا حفظ می‌گردد."
         },
         {
           "id": "item_4_4",
-          "front": "sell",
-          "back": "فروختن",
-          "cols": ["sell", "sold", "sold", "فروختن"],
-          "ipa": "Base: /sɛl/ | Past/Participle: /soʊld/",
-          "note": "الگوی -ell → -old"
+          "front": "add your address",
+          "back": "املای واژه address",
+          "cols": [
+            "add your address",
+            "دو حرف d و دو حرف s",
+            "املای واژه address با تکرار حروف صحیح",
+            "address"
+          ],
+          "ipa": "/əˈdrɛs/",
+          "note": "حضور کلمه add نشان‌دهنده وجود دو حرف d در address است."
         },
         {
           "id": "item_4_5",
-          "front": "tell",
-          "back": "گفتن؛ تعریف کردن",
-          "cols": ["tell", "told", "told", "گفتن؛ تعریف کردن"],
-          "ipa": "Base: /tɛl/ | Past/Participle: /toʊld/",
-          "note": "الگوی -ell → -old"
+          "front": "there is an arc in the Antarctic",
+          "back": "املای واژه Antarctic",
+          "cols": [
+            "there is an arc in the Antarctic",
+            "وجود arc در درون واژه",
+            "حفظ حرف c میانی در املای Antarctic",
+            "Antarctic"
+          ],
+          "ipa": "/ænˈtɑːrk.tɪk/",
+          "note": "حرف c قبل از t نباید در نگارش جا بیفتد."
+        },
+        {
+          "id": "item_4_6",
+          "front": "Was Bach a bachelor?",
+          "back": "املای واژه bachelor",
+          "cols": [
+            "Was Bach a bachelor?",
+            "توالی Bach در ابتدای کلمه",
+            "املای واژه bachelor",
+            "bachelor"
+          ],
+          "ipa": "/ˈbætʃ.əl.ər/",
+          "note": "به‌خاطرسپاری املای صحیح واژه به معنی فرد مجرد با یادآوری نام باخ."
         }
       ]
     },
     {
       "card_id": "card_5",
-      "title": "کارت 5 از ۱5 | گروه 3 الگوی A–B–B | تغییر پایان واژه",
-      "category_tag": "الگوی A–B–B (-ay → -aid)",
+      "title": "املا (متوسط و پیشرفته)",
+      "category_tag": "املا",
       "layout": "table",
-      "columns": [
-        "Base Form",
-        "Past Simple",
-        "Past Participle",
-        "معنی فارسی"
-      ],
+      "columns": ["یادیار", "اجزا", "کاربرد", "مثال"],
+      "columns_lang": ["en-US", "en-US", "fa-IR", "en-US"],
       "items": [
         {
           "id": "item_5_1",
-          "front": "pay",
-          "back": "پرداخت کردن",
-          "cols": ["pay", "paid", "paid", "پرداخت کردن"],
-          "ipa": "Base: /peɪ/ | Past/Participle: /peɪd/",
-          "note": "گذشته ساده و اسم مفعول هم‌شکل‌اند؛ الگوی -ay → -aid"
+          "front": "RAVEN",
+          "back": "تمایز Affect (فعل) و Effect (اسم)",
+          "cols": [
+            "RAVEN",
+            "Remember · Affect = Verb · Effect = Noun",
+            "تمایز دقیق کاربرد affect و effect در جمله",
+            "The effect was clear; noise can affect results."
+          ],
+          "ipa": "/ˈreɪ.vən/",
+          "note": "فعل Affect با A و اسم Effect با E آغاز می‌شود."
         },
         {
           "id": "item_5_2",
-          "front": "say",
-          "back": "گفتن",
-          "cols": ["say", "said", "said", "گفتن"],
-          "ipa": "Base: /seɪ/ | Past/Participle: /sɛd/",
-          "note": "تلفظ said به صورت /sɛd/ تغییر می‌کند."
+          "front": "i-before-e",
+          "back": "قانون قرارگیری حروف i و e",
+          "cols": [
+            "i-before-e",
+            "I before E, except after C, or when sounded like A as in neighbor and weigh",
+            "تعیین ترتیب قرارگیری حروف i و e در واژگان",
+            "believe · receive · neighbor"
+          ],
+          "ipa": null,
+          "note": "استثناهایی چون weird, seize, caffeine نیز وجود دارند."
+        },
+        {
+          "id": "item_5_3",
+          "front": "A Car Can Easily Lead Every Race",
+          "back": "املای واژه accelerate",
+          "cols": [
+            "A Car Can Easily Lead Every Race",
+            "A - C - C - E - L - E - R - A - T - E",
+            "املای واژه accelerate با دو c و یک l",
+            "accelerate"
+          ],
+          "ipa": "/əkˈsɛl.ə.reɪt/",
+          "note": "جلوگیری از خطای رایج نگارش با دو l یا یک c."
+        },
+        {
+          "id": "item_5_4",
+          "front": "There / Their / They're",
+          "back": "تمایز سه کلمه هم‌آوا",
+          "cols": [
+            "There / Their / They're",
+            "here in there (مکان) · heir in their (مالکیت) · they are (کوتاه‌شده)",
+            "تمایز واژگان هم‌آوا در املای نگارشی",
+            "They're leaving their bags there."
+          ],
+          "ipa": "/ðɛər/",
+          "note": "واژه here در there نشان‌دهنده جهت و مکان است."
+        },
+        {
+          "id": "item_5_5",
+          "front": "Dessert vs Desert",
+          "back": "تمایز دسر و بیابان",
+          "cols": [
+            "Dessert vs Desert",
+            "ss = Strawberry Shortcake / Sweet Stuff / Seconds",
+            "تمایز املایی دسر (دو s) از بیابان/رها کردن (یک s)",
+            "He ate dessert in the desert."
+          ],
+          "ipa": "/dɪˈzɜːrt/ vs /ˈdɛz.ərt/",
+          "note": "دسر شیرین‌تر است و اشتیاق به خوردن وعده دوم (Seconds) دارد، بنابراین دو s دارد."
+        },
+        {
+          "id": "item_5_6",
+          "front": "Principal vs Principle",
+          "back": "تمایز مدیر/اصلی و قاعده اخلاقی",
+          "cols": [
+            "Principal vs Principle",
+            "Principal is your pal · Principle is a rule",
+            "تمایز مدیر/اصل سرمایه از اصل و قاعده اخلاقی",
+            "The principal explained the core principle."
+          ],
+          "ipa": "/ˈprɪn.sə.pəl/",
+          "note": "کلمه pal به معنی دوست در انتهای Principal قرار دارد."
         }
       ]
     },
     {
       "card_id": "card_6",
-      "title": "کارت 6 از ۱5 | گروه 4 الگوی A–B–B | تغییر واکه",
-      "category_tag": "الگوی A–B–B (تغییر واکه ee/ea → e)",
+      "title": "نقطه‌گذاری و بزرگ‌نویسی (مبتدی و متوسط)",
+      "category_tag": "نگارش و نقطه‌گذاری",
       "layout": "table",
-      "columns": [
-        "Base Form",
-        "Past Simple",
-        "Past Participle",
-        "معنی فارسی"
-      ],
+      "columns": ["یادیار", "اجزا", "کاربرد", "مثال"],
+      "columns_lang": ["en-US", "en-US", "fa-IR", "en-US"],
       "items": [
         {
           "id": "item_6_1",
-          "front": "meet",
-          "back": "ملاقات کردن",
-          "cols": ["meet", "met", "met", "ملاقات کردن"],
-          "ipa": "Base: /miːt/ | Past/Participle: /mɛt/",
-          "note": "تغییر واکه، گذشته و اسم مفعول یکسان (ee → e)"
+          "front": "MINTS",
+          "back": "قواعد بزرگ‌نویسی حروف (Capitalization)",
+          "cols": [
+            "MINTS",
+            "Months/Days · I (ضمیر من) · Names · Titles · Start of sentence",
+            "موارد الزامی کاربرد حروف بزرگ در نگارش انگلیسی",
+            "Monday, I met Dr. Lee."
+          ],
+          "ipa": "/mɪnts/",
+          "note": "ضمیر I در هر کجای جمله همواره با حرف بزرگ نوشته می‌شود."
         },
         {
           "id": "item_6_2",
-          "front": "feed",
-          "back": "غذا دادن",
-          "cols": ["feed", "fed", "fed", "غذا دادن"],
-          "ipa": "Base: /fiːd/ | Past/Participle: /fɛd/",
-          "note": "تغییر واکه، گذشته و اسم مفعول یکسان (ee → e)"
+          "front": "CUPS",
+          "back": "فهرست وارسی ویرایش متن",
+          "cols": [
+            "CUPS",
+            "Capitalization · Usage · Punctuation · Spelling",
+            "چک‌لیست بازخوانی و اصلاح املایی و نگارشی متن",
+            "Check CUPS before submission."
+          ],
+          "ipa": "/kʌps/",
+          "note": "گام‌های چهارگانه ویرایش پیش از نهایی‌سازی متن."
         },
         {
           "id": "item_6_3",
-          "front": "lead",
-          "back": "رهبری کردن",
-          "cols": ["lead", "led", "led", "رهبری کردن"],
-          "ipa": "Base: /liːd/ | Past/Participle: /lɛd/",
-          "note": "تغییر واکه، گذشته و اسم مفعول یکسان (ea → e)"
+          "front": "COPS",
+          "back": "فهرست وارسی ویرایش ساختاری",
+          "cols": [
+            "COPS",
+            "Capitalization · Organization · Punctuation · Spelling",
+            "کنترل ویرایش با تمرکز بر نظم ساختاری متن",
+            "Apply COPS during drafting."
+          ],
+          "ipa": "/kɒps/",
+          "note": "تمرکز این یادیار بر بخش Organization به منظور نظم‌دهی به پاراگراف‌هاست."
+        },
+        {
+          "id": "item_6_4",
+          "front": "PIZZA",
+          "back": "قانون قرارگیری علائم در نقل‌قول آمریکایی",
+          "cols": [
+            "PIZZA",
+            "Punctuation Inside Quotes Always",
+            "قرار گرفتن نقطه و ویرگول داخل گیومه طبق نگارش استاندارد آمریکایی",
+            "She said, \"Come in.\""
+          ],
+          "ipa": "/ˈpiːt.sə/",
+          "note": "در نگارش آمریکایی، علائم نقطه‌گذاری درون گیومه نقل‌قول قرار می‌گیرند."
+        },
+        {
+          "id": "item_6_5",
+          "front": "TACOS",
+          "back": "تحلیل ساختار آزمون و متن نگارشی",
+          "cols": [
+            "TACOS",
+            "Title · Author · Clues · Organization · Structure",
+            "بررسی ساختار کلی متن یا پرسش‌های درک مطلب",
+            "Examine the prompt using TACOS."
+          ],
+          "ipa": "/ˈtɑː.koʊz/",
+          "note": "راهبرد پیش‌مطالعه و اسکن سریع متن قبل از پاسخ به پرسش‌ها."
         }
       ]
     },
     {
       "card_id": "card_7",
-      "title": "کارت 7 از ۱5 | گروه 5 الگوی A–B–B | تغییر پایان واژه",
-      "category_tag": "الگوی A–B–B (پایان‌های t+ ، d → t و d+)",
+      "title": "نگارش و ساختار پاراگراف / درک مطلب (متوسط و پیشرفته)",
+      "category_tag": "نگارش و مهارت مطالعه",
       "layout": "table",
-      "columns": [
-        "Base Form",
-        "Past Simple",
-        "Past Participle",
-        "معنی فارسی"
-      ],
+      "columns": ["یادیار", "اجزا", "کاربرد", "مثال"],
+      "columns_lang": ["en-US", "en-US", "fa-IR", "en-US"],
       "items": [
         {
           "id": "item_7_1",
-          "front": "mean",
-          "back": "منظور داشتن",
-          "cols": ["mean", "meant", "meant", "منظور داشتن"],
-          "ipa": "Base: /miːn/ | Past/Participle: /mɛnt/",
-          "note": "پایان t +"
+          "front": "PEEL",
+          "back": "ساختار استاندارد پاراگراف تحلیلی",
+          "cols": [
+            "PEEL",
+            "Point · Evidence · Explanation · Link",
+            "ساختاربندی منسجم پاراگراف‌های استدلالی و تحلیلی در مقالات",
+            "Point: Mobile phones distract. Evidence: Studies show... Explanation: Students lose focus. Link: Therefore, policy is needed."
+          ],
+          "ipa": "/piːl/",
+          "note": "پیوند (Link) ایده پاراگراف را مجدداً به موضوع اصلی یا تز مقاله متصل می‌سازد."
         },
         {
           "id": "item_7_2",
-          "front": "deal",
-          "back": "رسیدگی/معامله کردن",
-          "cols": ["deal", "dealt", "dealt", "رسیدگی/معامله کردن"],
-          "ipa": "Base: /diːl/ | Past/Participle: /dɛlt/",
-          "note": "پایان t +"
+          "front": "RACE",
+          "back": "پاسخ ساختاریافته به پرسش‌های تشریحی",
+          "cols": [
+            "RACE",
+            "Restate · Answer · Cite · Explain",
+            "پاسخ‌دهی دقیق و مستند به سؤالات درک مطلب و امتحانات تشریحی",
+            "Restate the question, provide the answer, cite the text, and explain the relevance."
+          ],
+          "ipa": "/reɪs/",
+          "note": "در بخش Cite باید به داده یا نقلی از متن اصلی استناد شود."
         },
         {
           "id": "item_7_3",
-          "front": "dream",
-          "back": "خواب دیدن",
-          "cols": ["dream", "dreamt", "dreamt", "خواب دیدن"],
-          "ipa": "Base: /driːm/ | Past/Participle: /drɛmt/",
-          "note": "نکته سند: شکل‌های dreamt رایج بریتانیایی‌اند، dreamed نیز پذیرفته است."
+          "front": "OREO",
+          "back": "ساختار نگارش پاراگراف بیان دیدگاه (Opinion)",
+          "cols": [
+            "OREO",
+            "Opinion · Reason · Example · Opinion restated",
+            "نگارش متون اقناعی و بیان صریح دیدگاه همراه با مثال و تأکید نهایی",
+            "State opinion, give reasons, support with examples, and restate your opinion."
+          ],
+          "ipa": "/ˈɔːr.i.oʊ/",
+          "note": "تکرار دیدگاه در پایان با بیانی متفاوت صورت می‌گیرد."
         },
         {
           "id": "item_7_4",
-          "front": "learn",
-          "back": "یاد گرفتن",
-          "cols": ["learn", "learnt", "learnt", "یاد گرفتن"],
-          "ipa": "Base: /lɜːrn/ | Past/Participle: /lɜːrnt/",
-          "note": "نکته سند: شکل‌های learnt رایج بریتانیایی‌اند، learned نیز پذیرفته است."
+          "front": "TEXAS",
+          "back": "ساختار پاراگراف تفصیلی و پژوهشی",
+          "cols": [
+            "TEXAS",
+            "Topic · Expand · eXample · Analyze · Summary",
+            "نگارش پاراگراف‌های تفصیلی همراه با تحلیل عمیق داده‌ها و شواهد",
+            "Topic sentence followed by expansion, example, analysis, and closing summary."
+          ],
+          "ipa": "/ˈtɛk.səs/",
+          "note": "بخش Analyze قلب این مدل برای تفسیر شواهد و چرایی نتایج است."
         },
         {
           "id": "item_7_5",
-          "front": "send",
-          "back": "فرستادن",
-          "cols": ["send", "sent", "sent", "فرستادن"],
-          "ipa": "Base: /sɛnd/ | Past/Participle: /sɛnt/",
-          "note": "پایان d → t"
+          "front": "NOODLE",
+          "back": "مراحل گام‌به‌گام فرآیند نگارش مقاله",
+          "cols": [
+            "NOODLE",
+            "Note · Organize · Outline · Draft · Look over · Edit",
+            "مدیریت مراحل شش‌گانه نگارش از یادداشت‌برداری اولیه تا ویرایش نهایی",
+            "Take notes, organize ideas, build an outline, write the draft, review, and edit."
+          ],
+          "ipa": "/ˈnuː.dəl/",
+          "note": "تفکیک مرحله پیش‌نویس (Draft) از بازبینی (Look over) و اصلاح املایی (Edit)."
         },
         {
           "id": "item_7_6",
-          "front": "spend",
-          "back": "خرج کردن؛ گذراندن",
-          "cols": ["spend", "spent", "spent", "خرج کردن؛ گذراندن"],
-          "ipa": "Base: /spɛnd/ | Past/Participle: /spɛnt/",
-          "note": "پایان d → t"
+          "front": "SQ3R",
+          "back": "روش پنج‌مرحله‌ای مطالعه فعال و درک عمیق متن",
+          "cols": [
+            "SQ3R",
+            "Survey · Question · Read · Recite · Review",
+            "افزایش تمرکز، یادگیری فعال و تثبیت طولانی‌مدت مطالب کتاب و متون",
+            "Survey chapter, turn headings into questions, read to answer, recite key points, and review."
+          ],
+          "ipa": "/ˌɛs.kjuː.θriːˈɑːr/",
+          "note": "یکی از علمی‌ترین متدهای تقویت درک مطلب و آماده‌سازی آزمون‌ها."
         },
         {
           "id": "item_7_7",
-          "front": "lend",
-          "back": "قرض دادن",
-          "cols": ["lend", "lent", "lent", "قرض دادن"],
-          "ipa": "Base: /lɛnd/ | Past/Participle: /lɛnt/",
-          "note": "پایان d → t"
-        },
-        {
-          "id": "item_7_8",
-          "front": "build",
-          "back": "ساختن",
-          "cols": ["build", "built", "built", "ساختن"],
-          "ipa": "Base: /bɪld/ | Past/Participle: /bɪlt/",
-          "note": "پایان d → t"
-        },
-        {
-          "id": "item_7_9",
-          "front": "hear",
-          "back": "شنیدن",
-          "cols": ["hear", "heard", "heard", "شنیدن"],
-          "ipa": "Base: /hɪər/ | Past/Participle: /hɜːrd/",
-          "note": "پایان d +"
-        }
-      ]
-    },
-    {
-      "card_id": "card_8",
-      "title": "کارت 8 از ۱5 | گروه 6 الگوی A–B–B | تغییر پایان واژه",
-      "category_tag": "الگوی A–B–B (تغییر واکه i → u یا a → u)",
-      "layout": "table",
-      "columns": [
-        "Base Form",
-        "Past Simple",
-        "Past Participle",
-        "معنی فارسی"
-      ],
-      "items": [
-        {
-          "id": "item_8_1",
-          "front": "spin",
-          "back": "چرخاندن",
-          "cols": ["spin", "spun", "spun", "چرخاندن"],
-          "ipa": "Base: /spɪn/ | Past/Participle: /spʌn/",
-          "note": "تغییر واکه i → u"
-        },
-        {
-          "id": "item_8_2",
-          "front": "win",
-          "back": "برنده شدن",
-          "cols": ["win", "won", "won", "برنده شدن"],
-          "ipa": "Base: /wɪn/ | Past/Participle: /wʌn/",
-          "note": "تغییر واکه i → u (تلفظ won به صورت /wʌn/)"
-        },
-        {
-          "id": "item_8_3",
-          "front": "dig",
-          "back": "کندن",
-          "cols": ["dig", "dug", "dug", "کندن"],
-          "ipa": "Base: /dɪɡ/ | Past/Participle: /dʌɡ/",
-          "note": "تغییر واکه i → u"
-        },
-        {
-          "id": "item_8_4",
-          "front": "stick",
-          "back": "چسبیدن؛ فروکردن",
-          "cols": ["stick", "stuck", "stuck", "چسبیدن؛ فروکردن"],
-          "ipa": "Base: /stɪk/ | Past/Participle: /stʌk/",
-          "note": "تغییر واکه i → u"
-        },
-        {
-          "id": "item_8_5",
-          "front": "strike",
-          "back": "ضربه زدن",
-          "cols": ["strike", "struck", "struck", "ضربه زدن"],
-          "ipa": "Base: /straɪk/ | Past/Participle: /strʌk/",
-          "note": "تغییر واکه i → u"
-        },
-        {
-          "id": "item_8_6",
-          "front": "hang",
-          "back": "آویختن",
-          "cols": ["hang", "hung", "hung", "آویختن"],
-          "ipa": "Base: /hæŋ/ | Past/Participle: /hʌŋ/",
-          "note": "تغییر واکه a → u"
-        }
-      ]
-    },
-    {
-      "card_id": "card_9",
-      "title": "کارت 9 از ۱5 | گروه 7 الگوی A–B–B | دو گروه ind و and",
-      "category_tag": "الگوی A–B–B (-ind → -ound و -and → -ood)",
-      "layout": "table",
-      "columns": [
-        "Base Form",
-        "Past Simple",
-        "Past Participle",
-        "معنی فارسی"
-      ],
-      "items": [
-        {
-          "id": "item_9_1",
-          "front": "find",
-          "back": "پیدا کردن",
-          "cols": ["find", "found", "found", "پیدا کردن"],
-          "ipa": "Base: /faɪnd/ | Past/Participle: /faʊnd/",
-          "note": "این گروه‌ها واکهٔ میانی خود را عوض می‌کنند و در پایان به ound یا ood می‌رسند (-ind → -ound)"
-        },
-        {
-          "id": "item_9_2",
-          "front": "bind",
-          "back": "بستن؛ مقید کردن",
-          "cols": ["bind", "bound", "bound", "بستن؛ مقید کردن"],
-          "ipa": "Base: /baɪnd/ | Past/Participle: /baʊnd/",
-          "note": "الگوی -ind → -ound"
-        },
-        {
-          "id": "item_9_3",
-          "front": "grind",
-          "back": "آسیاب کردن",
-          "cols": ["grind", "ground", "ground", "آسیاب کردن"],
-          "ipa": "Base: /ɡraɪnd/ | Past/Participle: /ɡraʊnd/",
-          "note": "الگوی -ind → -ound"
-        },
-        {
-          "id": "item_9_4",
-          "front": "wind",
-          "back": "پیچیدن؛ کوک کردن",
-          "cols": ["wind", "wound", "wound", "پیچیدن؛ کوک کردن"],
-          "ipa": "Base: /waɪnd/ | Past/Participle: /waʊnd/",
-          "note": "نکته سند: wind به معنی «پیچیدن/کوک کردن» (/waɪnd/) با wind به معنی «باد» (/wɪnd/) اشتباه نشود."
-        },
-        {
-          "id": "item_9_5",
-          "front": "stand",
-          "back": "ایستادن",
-          "cols": ["stand", "stood", "stood", "ایستادن"],
-          "ipa": "Base: /stænd/ | Past/Participle: /stʊd/",
-          "note": "الگوی -and → -ood"
-        },
-        {
-          "id": "item_9_6",
-          "front": "understand",
-          "back": "فهمیدن",
-          "cols": ["understand", "understood", "understood", "فهمیدن"],
-          "ipa": "Base: /ˌʌndərˈstænd/ | Past/Participle: /ˌʌndərˈstʊd/",
-          "note": "الگوی -and → -ood"
-        }
-      ]
-    },
-    {
-      "card_id": "card_10",
-      "title": "کارت 10 از ۱5 | گروه 8 الگوی A–B–B | پایان متفاوت",
-      "category_tag": "الگوی A–B–B (افعال منتخب و پرکاربرد)",
-      "layout": "table",
-      "columns": [
-        "Base Form",
-        "Past Simple",
-        "Past Participle",
-        "معنی فارسی"
-      ],
-      "items": [
-        {
-          "id": "item_10_1",
-          "front": "hold",
-          "back": "نگه‌داشتن",
-          "cols": ["hold", "held", "held", "نگه‌داشتن"],
-          "ipa": "Base: /hoʊld/ | Past/Participle: /hɛld/",
-          "note": "افعال پرکاربرد، الگوی مشترک ندارند؛ سه شکل را با هم به خاطر بسپار"
-        },
-        {
-          "id": "item_10_2",
-          "front": "leave",
-          "back": "ترک کردن",
-          "cols": ["leave", "left", "left", "ترک کردن"],
-          "ipa": "Base: /liːv/ | Past/Participle: /lɛft/",
-          "note": "افعال منتخب الگوی A–B–B"
-        },
-        {
-          "id": "item_10_3",
-          "front": "lose",
-          "back": "گم کردن؛ باختن",
-          "cols": ["lose", "lost", "lost", "گم کردن؛ باختن"],
-          "ipa": "Base: /luːz/ | Past/Participle: /lɔːst/",
-          "note": "افعال منتخب الگوی A–B–B"
-        },
-        {
-          "id": "item_10_4",
-          "front": "shoot",
-          "back": "شلیک کردن",
-          "cols": ["shoot", "shot", "shot", "شلیک کردن"],
-          "ipa": "Base: /ʃuːt/ | Past/Participle: /ʃɒt/",
-          "note": "افعال منتخب الگوی A–B–B"
-        }
-      ]
-    },
-    {
-      "card_id": "card_11",
-      "title": "کارت 11 از ۱5 | تغییر واکه i → a → u",
-      "category_tag": "الگوی i → a → u",
-      "layout": "table",
-      "columns": [
-        "Base Form",
-        "Past Simple",
-        "Past Participle",
-        "معنی فارسی"
-      ],
-      "items": [
-        {
-          "id": "item_11_1",
-          "front": "begin",
-          "back": "آغاز کردن",
-          "cols": ["begin", "began", "begun", "آغاز کردن"],
-          "ipa": "Base: /bɪˈɡɪn/ | Past: /bɪˈɡæn/ | Participle: /bɪˈɡʌn/",
-          "note": "الگوی پرکاربرد: i در پایه، a در گذشته و u در اسم مفعول"
-        },
-        {
-          "id": "item_11_2",
-          "front": "drink",
-          "back": "نوشیدن",
-          "cols": ["drink", "drank", "drunk", "نوشیدن"],
-          "ipa": "Base: /drɪŋk/ | Past: /dræŋk/ | Participle: /drʌŋk/",
-          "note": "الگوی i → a → u"
-        },
-        {
-          "id": "item_11_3",
-          "front": "sing",
-          "back": "آواز خواندن",
-          "cols": ["sing", "sang", "sung", "آواز خواندن"],
-          "ipa": "Base: /sɪŋ/ | Past: /sæŋ/ | Participle: /sʌŋ/",
-          "note": "الگوی i → a → u"
-        },
-        {
-          "id": "item_11_4",
-          "front": "ring",
-          "back": "زنگ زدن",
-          "cols": ["ring", "rang", "rung", "زنگ زدن"],
-          "ipa": "Base: /rɪŋ/ | Past: /ræŋ/ | Participle: /rʌŋ/",
-          "note": "الگوی i → a → u"
-        },
-        {
-          "id": "item_11_5",
-          "front": "swim",
-          "back": "شنا کردن",
-          "cols": ["swim", "swam", "swum", "شنا کردن"],
-          "ipa": "Base: /swɪm/ | Past: /swæm/ | Participle: /swʌm/",
-          "note": "الگوی i → a → u"
-        },
-        {
-          "id": "item_11_6",
-          "front": "sink",
-          "back": "غرق شدن",
-          "cols": ["sink", "sank", "sunk", "غرق شدن"],
-          "ipa": "Base: /sɪŋk/ | Past: /sæŋk/ | Participle: /sʌŋk/",
-          "note": "الگوی i → a → u"
-        },
-        {
-          "id": "item_11_7",
-          "front": "spring",
-          "back": "جهیدن؛ برخاستن",
-          "cols": ["spring", "sprang", "sprung", "جهیدن؛ برخاستن"],
-          "ipa": "Base: /sprɪŋ/ | Past: /spræŋ/ | Participle: /sprʌŋ/",
-          "note": "الگوی i → a → u"
-        },
-        {
-          "id": "item_11_8",
-          "front": "shrink",
-          "back": "کوچک شدن",
-          "cols": ["shrink", "shrank", "shrunk", "کوچک شدن"],
-          "ipa": "Base: /ʃrɪŋk/ | Past: /ʃræŋk/ | Participle: /ʃrʌŋk/",
-          "note": "الگوی i → a → u"
-        },
-        {
-          "id": "item_11_9",
-          "front": "stink",
-          "back": "بوی بد دادن",
-          "cols": ["stink", "stank", "stunk", "بوی بد دادن"],
-          "ipa": "Base: /stɪŋk/ | Past: /stæŋk/ | Participle: /stʌŋk/",
-          "note": "یادآوری منبع: فوری بدو سه حالت فعل دویدن run در کارت ۱ را مرور کن!"
-        }
-      ]
-    },
-    {
-      "card_id": "card_12",
-      "title": "کارت 12 از ۱5 | سه‌شکلی A–B–C | افعال پرکاربرد",
-      "category_tag": "الگوی سه‌شکلی A–B–C (پایان با en)",
-      "layout": "table",
-      "columns": [
-        "Base Form",
-        "Past Simple",
-        "Past Participle",
-        "معنی فارسی"
-      ],
-      "items": [
-        {
-          "id": "item_12_1",
-          "front": "eat",
-          "back": "خوردن",
-          "cols": ["eat", "ate", "eaten", "خوردن"],
-          "ipa": "Base: /iːt/ | Past: /eɪt/ | Participle: /ˈiːtn/",
-          "note": "هر سه صورت تغییر می‌کنند؛ شکل سوم اغلب با en پایان می‌یابد."
-        },
-        {
-          "id": "item_12_2",
-          "front": "fall",
-          "back": "افتادن",
-          "cols": ["fall", "fell", "fallen", "افتادن"],
-          "ipa": "Base: /fɔːl/ | Past: /fɛl/ | Participle: /ˈfɔːlən/",
-          "note": "الگوی سه‌شکلی A–B–C"
-        },
-        {
-          "id": "item_12_3",
-          "front": "give",
-          "back": "دادن",
-          "cols": ["give", "gave", "given", "دادن"],
-          "ipa": "Base: /ɡɪv/ | Past: /ɡeɪv/ | Participle: /ˈɡɪvn/",
-          "note": "الگوی سه‌شکلی A–B–C"
-        },
-        {
-          "id": "item_12_4",
-          "front": "take",
-          "back": "گرفتن؛ بردن",
-          "cols": ["take", "took", "taken", "گرفتن؛ بردن"],
-          "ipa": "Base: /teɪk/ | Past: /tʊk/ | Participle: /ˈteɪkən/",
-          "note": "الگوی سه‌شکلی A–B–C"
-        },
-        {
-          "id": "item_12_5",
-          "front": "drive",
-          "back": "رانندگی کردن",
-          "cols": ["drive", "drove", "driven", "رانندگی کردن"],
-          "ipa": "Base: /draɪv/ | Past: /droʊv/ | Participle: /ˈdrɪvn/",
-          "note": "الگوی سه‌شکلی A–B–C"
-        },
-        {
-          "id": "item_12_6",
-          "front": "ride",
-          "back": "سوار شدن",
-          "cols": ["ride", "rode", "ridden", "سوار شدن"],
-          "ipa": "Base: /raɪd/ | Past: /roʊd/ | Participle: /ˈrɪdn/",
-          "note": "یادآوری نکته املایی سند: ride → ridden (دو n در اسم مفعول)"
-        },
-        {
-          "id": "item_12_7",
-          "front": "write",
-          "back": "نوشتن",
-          "cols": ["write", "wrote", "written", "نوشتن"],
-          "ipa": "Base: /raɪt/ | Past: /roʊt/ | Participle: /ˈrɪtn/",
-          "note": "یادآوری نکته املایی سند: write → written (دو t در اسم مفعول)"
-        }
-      ]
-    },
-    {
-      "card_id": "card_13",
-      "title": "کارت 13 از ۱5 | سه‌شکلی A–B–C | واکه‌های متغیر",
-      "category_tag": "سه‌شکلی A–B–C (تغییر واکه + پایان با en)",
-      "layout": "table",
-      "columns": [
-        "Base Form",
-        "Past Simple",
-        "Past Participle",
-        "معنی فارسی"
-      ],
-      "items": [
-        {
-          "id": "item_13_1",
-          "front": "speak",
-          "back": "صحبت کردن",
-          "cols": ["speak", "spoke", "spoken", "صحبت کردن"],
-          "ipa": "Base: /spiːk/ | Past: /spoʊk/ | Participle: /ˈspoʊkən/",
-          "note": "گذشته معمولاً واکهٔ تازه‌ای دارد و اسم مفعول با en ساخته می‌شود."
-        },
-        {
-          "id": "item_13_2",
-          "front": "break",
-          "back": "شکستن",
-          "cols": ["break", "broke", "broken", "شکستن"],
-          "ipa": "Base: /breɪk/ | Past: /broʊk/ | Participle: /ˈbroʊkən/",
-          "note": "تغییر واکه + پایان با en"
-        },
-        {
-          "id": "item_13_3",
-          "front": "steal",
-          "back": "دزدیدن",
-          "cols": ["steal", "stole", "stolen", "دزدیدن"],
-          "ipa": "Base: /stiːl/ | Past: /stoʊl/ | Participle: /ˈstoʊlən/",
-          "note": "تغییر واکه + پایان با en"
-        },
-        {
-          "id": "item_13_4",
-          "front": "wake",
-          "back": "بیدار شدن",
-          "cols": ["wake", "woke", "woken", "بیدار شدن"],
-          "ipa": "Base: /weɪk/ | Past: /woʊk/ | Participle: /ˈwoʊkən/",
-          "note": "تغییر واکه + پایان با en"
-        },
-        {
-          "id": "item_13_5",
-          "front": "choose",
-          "back": "انتخاب کردن",
-          "cols": ["choose", "chose", "chosen", "انتخاب کردن"],
-          "ipa": "Base: /tʃuːz/ | Past: /tʃoʊz/ | Participle: /ˈtʃoʊzn/",
-          "note": "تغییر واکه + پایان با en"
-        },
-        {
-          "id": "item_13_6",
-          "front": "freeze",
-          "back": "یخ زدن",
-          "cols": ["freeze", "froze", "frozen", "یخ زدن"],
-          "ipa": "Base: /friːz/ | Past: /froʊz/ | Participle: /ˈfroʊzn/",
-          "note": "تغییر واکه + پایان با en"
-        },
-        {
-          "id": "item_13_7",
-          "front": "shake",
-          "back": "تکان دادن",
-          "cols": ["shake", "shook", "shaken", "تکان دادن"],
-          "ipa": "Base: /ʃeɪk/ | Past: /ʃʊk/ | Participle: /ˈʃeɪkən/",
-          "note": "تغییر واکه + پایان با en"
-        },
-        {
-          "id": "item_13_8",
-          "front": "forsake",
-          "back": "ترک کردن",
-          "cols": ["forsake", "forsook", "forsaken", "ترک کردن"],
-          "ipa": "Base: /fərˈseɪk/ | Past: /fərˈsʊk/ | Participle: /fərˈseɪkən/",
-          "note": "نکته سند: اینها شکل رایج‌اند، بعضی افعال صورت‌های منطقه‌ای دیگری هم دارند."
-        }
-      ]
-    },
-    {
-      "card_id": "card_14",
-      "title": "کارت 14 از ۱5 | گروه -ew / -own",
-      "category_tag": "خانواده -ew / -own و صورت‌های هم‌الگو",
-      "layout": "table",
-      "columns": [
-        "Base Form",
-        "Past Simple",
-        "Past Participle",
-        "معنی فارسی"
-      ],
-      "items": [
-        {
-          "id": "item_14_1",
-          "front": "fly",
-          "back": "پرواز کردن",
-          "cols": ["fly", "flew", "flown", "پرواز کردن"],
-          "ipa": "Base: /flaɪ/ | Past: /fluː/ | Participle: /floʊn/",
-          "note": "الگوی -ew → -own: گذشته با ew و اسم مفعول با own"
-        },
-        {
-          "id": "item_14_2",
-          "front": "blow",
-          "back": "وزیدن؛ دمیدن",
-          "cols": ["blow", "blew", "blown", "وزیدن؛ دمیدن"],
-          "ipa": "Base: /bloʊ/ | Past: /bluː/ | Participle: /bloʊn/",
-          "note": "الگوی -ew → -own"
-        },
-        {
-          "id": "item_14_3",
-          "front": "draw",
-          "back": "کشیدن؛ رسم کردن",
-          "cols": ["draw", "drew", "drawn", "کشیدن؛ رسم کردن"],
-          "ipa": "Base: /drɔː/ | Past: /druː/ | Participle: /drɔːn/",
-          "note": "الگوی -ew → -own"
-        },
-        {
-          "id": "item_14_4",
-          "front": "grow",
-          "back": "رشد کردن",
-          "cols": ["grow", "grew", "grown", "رشد کردن"],
-          "ipa": "Base: /ɡroʊ/ | Past: /ɡruː/ | Participle: /ɡroʊn/",
-          "note": "الگوی -ew → -own"
-        },
-        {
-          "id": "item_14_5",
-          "front": "know",
-          "back": "دانستن",
-          "cols": ["know", "knew", "known", "دانستن"],
-          "ipa": "Base: /noʊ/ | Past: /nuː/ | Participle: /noʊn/",
-          "note": "الگوی -ew → -own"
-        },
-        {
-          "id": "item_14_6",
-          "front": "throw",
-          "back": "پرتاب کردن",
-          "cols": ["throw", "threw", "thrown", "پرتاب کردن"],
-          "ipa": "Base: /θroʊ/ | Past: /θruː/ | Participle: /θroʊn/",
-          "note": "الگوی -ew → -own"
-        },
-        {
-          "id": "item_14_7",
-          "front": "show",
-          "back": "نشان دادن",
-          "cols": ["show", "showed", "shown", "نشان دادن"],
-          "ipa": "Base: /ʃoʊ/ | Past: /ʃoʊd/ | Participle: /ʃoʊn/",
-          "note": "نکته سند: show گذشتهٔ رایج showed است؛ شکل سوم shown است (گاهی showed نیز به‌کار می‌رود)"
-        },
-        {
-          "id": "item_14_8",
-          "front": "sew",
-          "back": "دوختن",
-          "cols": ["sew", "sewed", "sewn", "دوختن"],
-          "ipa": "Base: /soʊ/ | Past: /soʊd/ | Participle: /soʊn/",
-          "note": "صورت‌های هم‌الگو و نزدیک"
-        },
-        {
-          "id": "item_14_9",
-          "front": "mow",
-          "back": "چمن‌زنی کردن",
-          "cols": ["mow", "mowed", "mown", "چمن‌زنی کردن"],
-          "ipa": "Base: /moʊ/ | Past: /moʊd/ | Participle: /moʊn/",
-          "note": "صورت‌های هم‌الگو و نزدیک"
-        },
-        {
-          "id": "item_14_10",
-          "front": "sow",
-          "back": "کاشتن",
-          "cols": ["sow", "sowed", "sown", "کاشتن"],
-          "ipa": "Base: /soʊ/ | Past: /soʊd/ | Participle: /soʊn/",
-          "note": "یادآوری‌های سند: ۱. تلفظ read در کارت ۱ پایه /riːd/ و گذشته /red/ است. ۲. fought با thought هم‌قافیه است. ۳. الگوی A–B–B در ۹ گروه شامل کارتهای ۳ تا ۱۰ و فعل lay وجود دارد."
-        }
-      ]
-    },
-    {
-      "card_id": "card_15",
-      "title": "کارت ۱5 از ۱5 | افعال خاص و استثناهای مهم",
-      "category_tag": "افعال بنیادین و استثناهای کاربردی",
-      "layout": "table",
-      "columns": [
-        "Base Form",
-        "Past Simple",
-        "Past Participle",
-        "معنی فارسی"
-      ],
-      "items": [
-        {
-          "id": "item_15_1",
-          "front": "be",
-          "back": "بودن",
-          "cols": ["be", "was/were", "been", "بودن"],
-          "ipa": "Base: /biː/ | Past: /wɒz, wɜːr/ | Participle: /bɪn, biːn/",
-          "note": "افعال بنیادین؛ افعال بسیار رایج و چند صورت خاص؛ شکل‌های جدول را در جمله تمرین کنید"
-        },
-        {
-          "id": "item_15_2",
-          "front": "do",
-          "back": "انجام دادن",
-          "cols": ["do", "did", "done", "انجام دادن"],
-          "ipa": "Base: /duː/ | Past: /dɪd/ | Participle: /dʌn/",
-          "note": "افعال بنیادین"
-        },
-        {
-          "id": "item_15_3",
-          "front": "go",
-          "back": "رفتن",
-          "cols": ["go", "went", "gone", "رفتن"],
-          "ipa": "Base: /ɡoʊ/ | Past: /wɛnt/ | Participle: /ɡɒn/",
-          "note": "افعال بنیادین"
-        },
-        {
-          "id": "item_15_4",
-          "front": "see",
-          "back": "دیدن",
-          "cols": ["see", "saw", "seen", "دیدن"],
-          "ipa": "Base: /siː/ | Past: /sɔː/ | Participle: /siːn/",
-          "note": "افعال بنیادین"
-        },
-        {
-          "id": "item_15_5",
-          "front": "wear",
-          "back": "پوشیدن",
-          "cols": ["wear", "wore", "worn", "پوشیدن"],
-          "ipa": "Base: /wɛər/ | Past: /wɔːr/ | Participle: /wɔːrn/",
-          "note": "دیگر استثناهای کاربردی"
-        },
-        {
-          "id": "item_15_6",
-          "front": "tear",
-          "back": "پاره کردن",
-          "cols": ["tear", "tore", "torn", "پاره کردن"],
-          "ipa": "Base: /tɛər/ | Past: /tɔːr/ | Participle: /tɔːrn/",
-          "note": "دیگر استثناهای کاربردی"
-        },
-        {
-          "id": "item_15_7",
-          "front": "swear",
-          "back": "قسم خوردن",
-          "cols": ["swear", "swore", "sworn", "قسم خوردن"],
-          "ipa": "Base: /swɛər/ | Past: /swɔːr/ | Participle: /swɔːrn/",
-          "note": "دیگر استثناهای کاربردی"
-        },
-        {
-          "id": "item_15_8",
-          "front": "bear",
-          "back": "حمل/تحمل کردن",
-          "cols": ["bear", "bore", "borne", "حمل/تحمل کردن"],
-          "ipa": "Base: /bɛər/ | Past: /bɔːr/ | Participle: /bɔːrn/",
-          "note": "نکته سند: قسمت سوم bear به معنی حمل/تحمل‌کردن می‌شود borne و اگر بدون e آخر به شکل born باشد برای تولد به کار می‌رود."
-        },
-        {
-          "id": "item_15_9",
-          "front": "get",
-          "back": "گرفتن؛ به‌دست آوردن",
-          "cols": ["get", "got", "gotten", "گرفتن؛ به‌دست آوردن"],
-          "ipa": "Base: /ɡɛt/ | Past: /ɡɒt/ | Participle: /ˈɡɒtn, ɡɒt/",
-          "note": "نکته سند: برای قسمت سوم get آمریکایی‌اش gotten و بریتانیایی‌اش got است."
-        },
-        {
-          "id": "item_15_10",
-          "front": "beat",
-          "back": "زدن؛ شکست دادن",
-          "cols": ["beat", "beat", "beaten", "زدن؛ شکست دادن"],
-          "ipa": "Base: /biːt/ | Past: /biːt/ | Participle: /ˈbiːtn/",
-          "note": "دیگر استثناهای کاربردی"
-        },
-        {
-          "id": "item_15_11",
-          "front": "lay",
-          "back": "گذاشتن؛ قرار دادن",
-          "cols": ["lay", "laid", "laid", "گذاشتن؛ قرار دادن"],
-          "ipa": "Base: /leɪ/ | Past/Participle: /leɪd/",
-          "note": "نکته سند: فعل lay به معنی گذاشتن با گذشته ساده فعل lie که lay است اشتباه نشود!"
-        },
-        {
-          "id": "item_15_12",
-          "front": "lie",
-          "back": "دراز کشیدن",
-          "cols": ["lie", "lay", "lain", "دراز کشیدن"],
-          "ipa": "Base: /laɪ/ | Past: /leɪ/ | Participle: /leɪn/",
-          "note": "نکته سند: فعل lie به معنی دروغ گفتن باقاعده است و قسمت ۲ و ۳ یکسان lied دارد! اما فعل lie به معنی دراز کشیدن، قسمت ۲ و ۳ اش lay و lain است!"
+          "front": "KWL",
+          "back": "جدول سه‌ستونه خودارزیابی و یادگیری فعال",
+          "cols": [
+            "KWL",
+            "Know · Want to know · Learned",
+            "پیگیری مسیر یادگیری پیش از مطالعه، حین مطالعه و پس از اتمام مبحث",
+            "Track what you already Know, what you Want to know, and what you have Learned."
+          ],
+          "ipa": "/ˌkeɪ.dʌb.əl.juːˈɛl/",
+          "note": "ابزار خودارزیابی سریع برای سنجش بازدهی جلسات مطالعه."
         }
       ]
     }

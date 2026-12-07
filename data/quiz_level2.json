@@ -3,575 +3,625 @@
     "id": 1,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "Which of the following sentences illustrates the unique phonological characteristic of the verb 'read' in the past simple?",
+    "question": "طبق الگوی استاندارد DOSASCOMP برای چیدمان صفت‌ها پیش از اسم، کدام عبارت زیر از نظر دستوری کاملاً صحیح است؟",
     "options": [
-      "The spelling remains 'read' while the pronunciation shifts from /riːd/ to /rɛd/.",
-      "The spelling changes to 'red' to reflect the /rɛd/ pronunciation.",
-      "The spelling becomes 'readed' with an added dental suffix.",
-      "Both the spelling and the pronunciation remain exactly /riːd/ in all forms."
+      "those round old lovely French wooden boxes",
+      "those lovely old round French wooden boxes",
+      "lovely those old round wooden French boxes",
+      "those lovely round old wooden French boxes"
     ],
-    "answer": "The spelling remains 'read' while the pronunciation shifts from /riːd/ to /rɛd/.",
-    "explanation": "فعل read با اینکه در ظاهر در هر سه شکل به صورت read نوشته می‌شود، اما تلفظ گذشته و اسم مفعول آن تغییر کرده و به صورت /rɛd/ ادا می‌شود."
+    "answer": "those lovely old round French wooden boxes",
+    "explanation": "طبق ترتیب DOSASCOMP، ابتدا معرف (those)، سپس صفت نظری/کیفیت (lovely - Opinion)، سپس سن (old - Age)، بعد شکل (round - Shape)، ملیت (French - Origin) و در نهایت جنس (wooden - Material) پیش از اسم قرار می‌گیرند. در سایر گزینه‌ها ترتیب Age و Shape یا Origin و Material جابه‌جا شده است."
   },
   {
     "id": 2,
     "level": "medium",
     "type": "fill_blank",
-    "question": "The verb 'burst' belongs to the A-A-A invariant pattern; therefore, the correct past simple form in 'The balloon suddenly _____ yesterday' is _____.",
+    "question": "تفاوت اصلی میان یادیار انگلیسی OSASCOMP و معادل فارسی آن یعنی «شکاس شرمجا» در این است که در یادیار انگلیسی، _____ خارج از حروف اختصاری قرار دارد و پس از تمام صفت‌ها می‌آید.",
     "options": [],
-    "answer": "burst",
-    "explanation": "فعل burst در هر سه حالت شکل یکسان دارد (burst-burst-burst) و حالت گذشته باقاعده یا تغییریافته ندارد."
+    "answer": "اسم",
+    "explanation": "در یادیار فارسی «شکاس شرمجا»، حرف «ا» در انتها به «اسم» اشاره دارد، اما در یادیار انگلیسی OSASCOMP آخرین حرف (P) نشان‌دهنده Purpose (کاربرد) است و اسم خارج از این مخفف و پس از آن قرار می‌گیرد."
   },
   {
     "id": 3,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "A learner writes: 'The news spreaded quickly throughout the town.' What correction best aligns with standard irregular verb patterns?",
+    "question": "در جمله «She bought a small antique silver Persian tea set»، جایگاه دو صفت «Persian» و «tea» به ترتیب منطبق بر کدام اجزای یادیار OSASCOMP است؟",
     "options": [
-      "Replace 'spreaded' with 'spread', because it follows the A-A-A invariant pattern.",
-      "Replace 'spreaded' with 'spred', modifying the vowel.",
-      "Replace 'spreaded' with 'spreaden' to mark the passive sense.",
-      "Keep 'spreaded' as it is an acceptable regular variant."
+      "Material و Purpose",
+      "Origin و Material",
+      "Origin و Purpose",
+      "Shape و Origin"
     ],
-    "answer": "Replace 'spreaded' with 'spread', because it follows the A-A-A invariant pattern.",
-    "explanation": "فعل spread در دستهٔ A-A-A قرار دارد و شکل گذشته و اسم مفعول آن بدون تغییر spread است."
+    "answer": "Origin و Purpose",
+    "explanation": "در این ترکیب، Persian نشان‌دهنده ملیت/مبدأ (Origin) و واژه tea در ترکیب tea set نشان‌دهنده کاربرد یا هدف استفاده از آن سرویس (Purpose) است که بلافاصله پیش از اسم (set) می‌آید."
   },
   {
     "id": 4,
     "level": "medium",
-    "type": "fill_blank",
-    "question": "In the A-B-A pattern of 'run', the present base form is 'run', the past simple is 'ran', and the past participle returns to _____.",
-    "options": [],
-    "answer": "run",
-    "explanation": "الگوی A-B-A مانند run-ran-run در حالت سوم دقیقاً به شکل پایه بازمی‌گردد."
+    "type": "multiple_choice",
+    "question": "اگر بخواهیم قیود «at the library»، «yesterday» و «silently» را در انتهای جمله «The students studied» قرار دهیم، کدام گزینه بر اساس الگوی MPT صحیح است؟",
+    "options": [
+      "The students studied at the library silently yesterday.",
+      "The students studied yesterday at the library silently.",
+      "The students studied silently at the library yesterday.",
+      "The students studied silently yesterday at the library."
+    ],
+    "answer": "The students studied silently at the library yesterday.",
+    "explanation": "بر اساس الگوی استاندارد MPT، قیود سه‌گانه در پایان جمله باید به ترتیب حالت (Manner: silently)، مکان (Place: at the library) و زمان (Time: yesterday) چیده شوند."
   },
   {
     "id": 5,
     "level": "medium",
-    "type": "multiple_choice",
-    "question": "Which sentence correctly demonstrates the A-B-A morphological return pattern for 'become'?",
-    "options": [
-      "He became a doctor last year, and he has now become the head of surgery.",
-      "He become a doctor last year, and he has now became the head of surgery.",
-      "He became a doctor last year, and he has now becomed the head of surgery.",
-      "He become a doctor last year, and he has now becomen the head of surgery."
-    ],
-    "answer": "He became a doctor last year, and he has now become the head of surgery.",
-    "explanation": "گذشتهٔ سادهٔ become به صورت became و اسم مفعول آن با بازگشت به شکل پایه become است."
+    "type": "fill_blank",
+    "question": "هنگام تبدیل الگوی جمله خبری SVOMPT به الگوی SAVOMPT، حرف A اضافه شده به معنای _____ است که جایگاه استاندارد آن میان فاعل و فعل اصلی می‌باشد.",
+    "options": [],
+    "answer": "قید تکرار",
+    "explanation": "حرف A در یادیار SAVOMPT مخفف Adverb of frequency (قید تکرار) مانند often و usually است که پیش از فعل اصلی قرار می‌گیرد."
   },
   {
     "id": 6,
     "level": "medium",
-    "type": "fill_blank",
-    "question": "The past simple form of 'bring' ending in the '-ought' pattern is _____.",
-    "options": [],
-    "answer": "brought",
-    "explanation": "فعل bring با الگوی -ought تغییر می‌کند و گذشتهٔ آن brought است."
+    "type": "multiple_choice",
+    "question": "در جمله «They usually play tennis enthusiastically in the park on Sundays»، عبارت «enthusiastically» و «usually» به ترتیب نقش کدام اجزای الگوی SAVOMPT را ایفا می‌کنند؟",
+    "options": [
+      "Adverb of frequency و Manner",
+      "Manner و Adverb of frequency",
+      "Place و Manner",
+      "Manner و Time"
+    ],
+    "answer": "Manner و Adverb of frequency",
+    "explanation": "واژه enthusiastically چگونگی انجام فعل (قید حالت - Manner) را بیان می‌کند و پس از مفعول (tennis) می‌آید، در حالی که usually قید تکرار (Adverb of frequency) است که میان فاعل و فعل اصلی نشسته است."
   },
   {
     "id": 7,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "Which pair of verbs forms both the past simple and past participle with '-aught' rather than '-ought'?",
+    "question": "کدام یک از جملات زیر به درستی از فرمول پرسش‌سازی QUASM تبعیت کرده است؟",
     "options": [
-      "catch / teach",
-      "fight / think",
-      "buy / bring",
-      "seek / think"
+      "Why she did leave the meeting early?",
+      "Why did she left the meeting early?",
+      "Why did she leave the meeting early?",
+      "Where lives your brother now?"
     ],
-    "answer": "catch / teach",
-    "explanation": "افعال catch (caught) و teach (taught) با پسوند -aught ساخته می‌شوند، در حالی که بقیه مانند thought، brought و fought با -ought هستند."
+    "answer": "Why did she leave the meeting early?",
+    "explanation": "فرمول QUASM شامل کلمه پرسشی (Why)، فعل کمکی (did)، فاعل (she) و شکل ساده فعل اصلی (leave) است؛ بنابراین «Why did she leave the meeting early?» ساختار صحیح را دارد. در «Why she did leave the meeting early?» و «Where lives your brother now?» جایگاه فاعل و فعل کمکی رعایت نشده است و در «Why did she left the meeting early?» فعل اصلی به صورت گذشته به کار رفته است."
   },
   {
     "id": 8,
     "level": "medium",
     "type": "fill_blank",
-    "question": "The verb 'sleep' shortens its double vowel and adds a 't', resulting in the past simple form _____.",
+    "question": "در جمله «Ouch! He accidentally dropped his hot coffee on the floor»، واژه «Ouch» در دسته‌بندی هشت‌گانه PAVPANIC در جایگاه _____ قرار می‌گیرد.",
     "options": [],
-    "answer": "slept",
-    "explanation": "فعل sleep بر اساس الگوی -eep به -ept به slept تبدیل می‌شود."
+    "answer": "صوت",
+    "explanation": "حرف I در یادیار PAVPANIC مخفف Interjection (صوت یا حرف ندا) است که برای بیان احساسات ناگهانی مانند Ouch یا Wow به کار می‌رود."
   },
   {
     "id": 9,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "Why does 'cost' remain 'cost' in 'The ticket cost 50 dollars yesterday', while 'sell' becomes 'sold'?",
+    "question": "تفاوت رویکرد آموزشی بین دو یادیار «PAVPANIC» و «VAN CAP PI» در چیست؟",
     "options": [
-      "'cost' belongs to the A-A-A invariant class, whereas 'sell' follows the -ell to -old A-B-B vowel shift.",
-      "'cost' is a regular verb while 'sell' is irregular.",
-      "'sell' is a stative verb while 'cost' is a dynamic verb.",
-      "Both are A-A-A verbs, but 'sell' has a phonetic exception."
+      "PAVPANIC تنها اجزای متغیر جمله را پوشش می‌دهد اما VAN CAP PI شامل حروف ربط نیز هست.",
+      "هر دو دقیقاً همان هشت نقش دستوری را پوشش می‌دهند، اما VAN CAP PI از تقطیع ریتمیک سه‌بخشی استفاده می‌کند.",
+      "VAN CAP PI مخصوص جملات مرکب است در حالی که PAVPANIC برای جملات ساده کاربرد دارد.",
+      "در VAN CAP PI نقش «حرف اضافه» به دلیل اهمیت کمتر حذف شده است."
     ],
-    "answer": "'cost' belongs to the A-A-A invariant class, whereas 'sell' follows the -ell to -old A-B-B vowel shift.",
-    "explanation": "فعل cost سه‌حالتهٔ یکسان (A-A-A) است و تغییری نمی‌کند، ولی sell با تبدیل واکه به sold (الگوی A-B-B) درمی‌آید."
+    "answer": "هر دو دقیقاً همان هشت نقش دستوری را پوشش می‌دهند، اما VAN CAP PI از تقطیع ریتمیک سه‌بخشی استفاده می‌کند.",
+    "explanation": "هر دو یادیار به عنوان ابزارهای به خاطر سپاری هشت نقش دستوری کلام (اجزای کلام هشت‌گانه) عمل می‌کنند و تفاوت آن‌ها صرفاً در ترتیب و الگوی ریتمیک (تقطیع به سه بخش VAN - CAP - PI) برای تثبیت ذهنی است."
   },
   {
     "id": 10,
     "level": "medium",
-    "type": "fill_blank",
-    "question": "The verb 'tell' mirrors 'sell' by changing its root vowel and ending to '-old'; its past form is _____.",
-    "options": [],
-    "answer": "told",
-    "explanation": "فعل tell طبق الگوی -ell به -old در گذشته و اسم مفعول به told تبدیل می‌شود."
+    "type": "multiple_choice",
+    "question": "در جمله «My sister often buys fresh organic vegetables at the local market»، کدام جزء از فرمول کامل SAVOMPT در جمله حضور ندارد؟",
+    "options": [
+      "Object (مفعول)",
+      "Place (قید مکان)",
+      "Manner (قید حالت)",
+      "Adverb of frequency (قید تکرار)"
+    ],
+    "answer": "Manner (قید حالت)",
+    "explanation": "در این جمله فاعل (My sister)، قید تکرار (often)، فعل (buys)، مفعول (fresh organic vegetables) و قید مکان (at the local market) وجود دارند، اما قید حالت (Manner) که چگونگی خرید را بیان کند، ذکر نشده است."
   },
   {
     "id": 11,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "Which sentence correctly reflects the historical irregular spelling rule for the verb 'pay'?",
+    "question": "در کدام یک از جملات زیر، قواعد نقطه‌گذاری مربوط به حروف ربط هم‌پایه (FANBOYS) به درستی رعایت شده است؟",
     "options": [
-      "He paid all his debts before leaving the country.",
-      "He payed all his debts before leaving the country.",
-      "He did payed all his debts before leaving the country.",
-      "He payd all his debts before leaving the country."
+      "The experiment failed yet, the researchers gathered valuable data.",
+      "The experiment failed, yet the researchers gathered valuable data.",
+      "The experiment failed; yet, the researchers gathered valuable data.",
+      "The experiment failed yet the researchers, gathered valuable data."
     ],
-    "answer": "He paid all his debts before leaving the country.",
-    "explanation": "گذشتهٔ مالی و رایج فعل pay به شکل paid نوشته می‌شود و شکل payed فقط در اصطلاحات ناتیکال/دریایی (مثل طناب دادن) کاربرد دارد."
+    "answer": "The experiment failed, yet the researchers gathered valuable data.",
+    "explanation": "هنگامی که یکی از حروف ربط هم‌پایه (FANBOYS مانند yet) دو بند مستقل را به هم پیوند می‌دهد، باید بلافاصله پیش از حرف ربط یک کاما (ویرگول) قرار گیرد و نیازی به نقطه‌ویرگول یا کامای بعد از آن نیست."
   },
   {
     "id": 12,
     "level": "medium",
     "type": "fill_blank",
-    "question": "The past simple of 'say' is spelled 'said' and pronounced with the vowel sound _____ (IPA: /sɛd/).",
+    "question": "تفاوت اساسی در نقطه‌گذاری بین پیوند دو جمله مستقل با اعضای گروه FANBOYS و اعضای گروه THAMOS این است که پیش از اعضای THAMOS از _____ و پس از آن‌ها از کاما استفاده می‌شود.",
     "options": [],
-    "answer": "/sɛd/",
-    "explanation": "نکته تلفظی مهم: واژه said بر خلاف say (/seɪ/) به صورت /sɛd/ تلفظ می‌شود."
+    "answer": "نقطه‌ویرگول",
+    "explanation": "قیود ربطی در گروه THAMOS (مانند therefore و however) برای اتصال منطقی دو جمله کامل مستقل به الگوی «نقطه‌ویرگول (;) + قید ربطی + کاما (,)» نیاز دارند، در حالی که پیش از FANBOYS تنها کاما می‌آید."
   },
   {
     "id": 13,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "How do verbs like 'meet', 'feed', and 'lead' form their past tenses?",
+    "question": "اگر بخواهیم با استفاده از یکی از کلمات گروه THAMOS دو جمله مستقل را به هم مرتبط کنیم، کدام گزینه از نظر ساختاری و نقطه‌گذاری صحیح است؟",
     "options": [
-      "By shortening the long vowel sound from /iː/ to /ɛ/ (met, fed, led).",
-      "By simply adding an '-ed' suffix to the root.",
-      "By keeping the long vowel and adding a final 't'.",
-      "By changing their initial consonant cluster."
+      "The flight was delayed, however; we arrived on time.",
+      "The flight was delayed; however, we arrived on time.",
+      "The flight was delayed, however, we arrived on time.",
+      "However the flight was delayed; we arrived on time."
     ],
-    "answer": "By shortening the long vowel sound from /iː/ to /ɛ/ (met, fed, led).",
-    "explanation": "افعال meet، feed و lead واکهٔ بلند /iː/ را کوتاه کرده و به /ɛ/ تبدیل می‌کنند (met, fed, led)."
+    "answer": "The flight was delayed; however, we arrived on time.",
+    "explanation": "قید ربطی however جزو گروه THAMOS است؛ طبق الگوی نقطه‌گذاری این گروه، هنگامی که میان دو بند مستقل قرار می‌گیرد باید قبل از آن نقطه‌ویرگول (;) و بعد از آن ویرگول (,) گذاشته شود."
   },
   {
     "id": 14,
     "level": "medium",
-    "type": "fill_blank",
-    "question": "The verb 'lead' becomes _____ in the past tense (often misspelled as 'lead' due to confusion with the metal).",
-    "options": [],
-    "answer": "led",
-    "explanation": "گذشتهٔ فعل lead به شکل led نوشته می‌شود؛ خطای املایی رایج نوشتن آن به صورت lead (مشابه فلز سرب) است."
+    "type": "multiple_choice",
+    "question": "کدام گزینه تفاوت کارکردی میان یادیار «SWABI» و یادیار «FANBOYS» را به درستی بیان می‌کند؟",
+    "options": [
+      "SWABI برای آغاز بندهای وابسته به کار می‌رود، اما FANBOYS دو بند مستقل و هم‌پایه را به هم متصل می‌کند.",
+      "SWABI همیشه نیازمند نقطه‌ویرگول است، در حالی که FANBOYS نیازی به علائم نقطه‌گذاری ندارد.",
+      "اعضای SWABI تنها در انتهای جمله می‌آیند، اما اعضای FANBOYS در ابتدای جمله قرار می‌گیرند.",
+      "SWABI برای بیان تضاد و FANBOYS منحصراً برای بیان علت و معلول استفاده می‌شود."
+    ],
+    "answer": "SWABI برای آغاز بندهای وابسته به کار می‌رود، اما FANBOYS دو بند مستقل و هم‌پایه را به هم متصل می‌کند.",
+    "explanation": "حروف ربط SWABI (Since, When, After, Because, If) وابسته‌ساز هستند و یک بند وابسته ایجاد می‌کنند، اما حروف ربط FANBOYS هم‌پایه‌ساز بوده و دو بند مستقل را به هم پیوند می‌دهند."
   },
   {
     "id": 15,
     "level": "medium",
-    "type": "multiple_choice",
-    "question": "Which group of verbs forms the past tense by simply converting a final '-d' into '-t'?",
-    "options": [
-      "send, spend, lend, build",
-      "mean, deal, dream, hear",
-      "sing, ring, spring, sink",
-      "blow, grow, know, throw"
-    ],
-    "answer": "send, spend, lend, build",
-    "explanation": "افعال send (sent)، spend (spent)، lend (lent) و build (built) با تبدیل حرف نهایی d به t شکل گذشته و مفعول را می‌سازند."
+    "type": "fill_blank",
+    "question": "طبق قواعد نقطه‌گذاری یادیار AAAWWUBBIS، هرگاه جمله‌ای با یکی از این واژگان وابسته‌ساز آغاز شود، در پایان _____ باید یک کاما قرار گیرد.",
+    "options": [],
+    "answer": "بند وابسته",
+    "explanation": "قرار گرفتن واژگان گروه AAAWWUBBIS در آغاز جمله باعث ایجاد یک بند وابسته مقدماتی می‌شود که برای تفکیک از بند اصلی، نیازمند قرار دادن کاما در انتهای بند وابسته است."
   },
   {
     "id": 16,
     "level": "medium",
-    "type": "fill_blank",
-    "question": "The past simple form of 'hear' adds a 'd' and alters the vowel pronunciation to /hɜːrd/; its spelling is _____.",
-    "options": [],
-    "answer": "heard",
-    "explanation": "گذشتهٔ hear به صورت heard نوشته می‌شود و واکهٔ آن کوتاه و مرکزی می‌شود."
+    "type": "multiple_choice",
+    "question": "در جمله «Until the storm passed the passengers waited inside the terminal»، برای اصلاح نقطه‌گذاری بر اساس قانون AAAWWUBBIS چه تغییری لازم است؟",
+    "options": [
+      "قرار دادن نقطه‌ویرگول پس از واژه passed",
+      "قرار دادن کاما پس از واژه Until",
+      "قرار دادن کاما پس از واژه passed",
+      "قرار دادن کاما پیش از واژه inside"
+    ],
+    "answer": "قرار دادن کاما پس از واژه passed",
+    "explanation": "واژه Until جزو گروه AAAWWUBBIS است و بند «Until the storm passed» یک بند وابسته آغازین محسوب می‌شود؛ بنابراین بلافاصله پس از پایان آن (بعد از passed) باید کاما قرار گیرد."
   },
   {
     "id": 17,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "What is unique about verbs such as 'learn' and 'dream' in modern English test contexts?",
+    "question": "کدام واژه در هر سه یادیار «SWABI»، «WABBITS» و «AAAWWUBBIS» به صورت مشترک حضور دارد؟",
     "options": [
-      "They accept both irregular forms (learnt, dreamt) and regular forms (learned, dreamed).",
-      "They must always be treated strictly as regular verbs.",
-      "They drop their root vowels completely in the participle.",
-      "Their past participle differs completely from their past simple."
+      "Although",
+      "Until",
+      "Because",
+      "Though"
     ],
-    "answer": "They accept both irregular forms (learnt, dreamt) and regular forms (learned, dreamed).",
-    "explanation": "افعالی مثل learn و dream هر دو حالت بی‌قاعده (-t) و باقاعده (-ed) را در کاربردهای استاندارد پذیرا هستند."
+    "answer": "Because",
+    "explanation": "واژه Because به عنوان یکی از پرکاربردترین حروف ربط وابسته‌ساز در هر سه یادیار SWABI (حرف B)، WABBITS (حرف B) و AAAWWUBBIS (حرف B اول) مشترک است؛ در حالی که Although و Until در WABBITS و SWABI نیستند و Though در SWABI وجود ندارد."
   },
   {
     "id": 18,
     "level": "medium",
     "type": "fill_blank",
-    "question": "The verb 'deal' changes its vowel in the past simple and participle to become _____.",
+    "question": "به‌کارگیری سازه‌های یادیار _____ در نگارش مقالات و پاراگراف‌ها به دلیل ارائه فهرستی جامع از وابسته‌سازها (مانند Unless و Even though)، از یکنواختی ساختار جملات جلوگیری می‌کند.",
     "options": [],
-    "answer": "dealt",
-    "explanation": "گذشتهٔ deal به صورت dealt نوشته و با واکهٔ کوتاه تلفظ می‌شود."
+    "answer": "A WHITE BUS",
+    "explanation": "یادیار A WHITE BUS فهرست جامع‌تری از وابسته‌سازها (شامل Although, Which/Where/When, However, If, Though, Even though, Because, Unless, Since) را در اختیار نویسنده می‌گذارد تا تنوع ساختاری جملات تقویت شود."
   },
   {
     "id": 19,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "Which of the following verbs follows the i → u vowel mutation in its past forms?",
+    "question": "در کدام یک از جملات زیر، از یک حرف ربط موجود در یادیار «A WHITE BUS» استفاده شده که در یادیار «SWABI» وجود ندارد؟",
     "options": [
-      "dig (dug)",
-      "drive (drove)",
-      "give (gave)",
-      "write (wrote)"
+      "Since you are here, let's start the discussion.",
+      "Unless we act immediately, the problem will escalate.",
+      "After the lecture ended, students asked several questions.",
+      "When the bell rings, everyone leaves the classroom."
     ],
-    "answer": "dig (dug)",
-    "explanation": "فعل dig با تبدیل واکهٔ i به u به dug تبدیل می‌شود، در حالی که بقیه الگوهای متفاوتی دارند."
+    "answer": "Unless we act immediately, the problem will escalate.",
+    "explanation": "واژه Unless (حرف U در BUS) در یادیار A WHITE BUS وجود دارد اما در فهرست پنج‌گانه SWABI (Since, When, After, Because, If) حضور ندارد."
   },
   {
     "id": 20,
     "level": "medium",
-    "type": "fill_blank",
-    "question": "The past simple form of 'win' shifts phonologically to /wʌn/ and is written as _____.",
-    "options": [],
-    "answer": "won",
-    "explanation": "گذشتهٔ win به صورت won نوشته می‌شود و هم‌صدا با one (/wʌn/) تلفظ می‌گردد."
+    "type": "multiple_choice",
+    "question": "اگر جمله‌ای با الگوی «بند مستقل + حرف ربط AAAWWUBBIS + بند وابسته» نوشته شود (مانند: We continued our work although it was late)، وضعیت کاما چگونه خواهد بود؟",
+    "options": [
+      "پیش از although حتماً باید نقطه‌ویرگول قرار گیرد.",
+      "پیش از although حتماً باید کاما قرار گیرد.",
+      "پس از although حتماً باید کاما قرار گیرد.",
+      "نیازی به قرار دادن کاما پیش از although نیست."
+    ],
+    "answer": "نیازی به قرار دادن کاما پیش از although نیست.",
+    "explanation": "طبق قانون AAAWWUBBIS، کاما زمانی ضروری است که جمله با بند وابسته آغاز شود (بند وابسته مقدماتی). هنگامی که بند اصلی در ابتدا می‌آید، نیازی به کاما پیش از حرف ربط وابسته‌ساز نیست."
   },
   {
     "id": 21,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "How does the verb 'wind' (/waɪnd/) meaning 'to twist or turn' differ in the past from the noun 'wind' (/wɪnd/)?",
+    "question": "طبق قانون املایی «i-before-e» و استثناهای رایج آن، در کدام گزینه تمام واژگان از نظر املایی به درستی نوشته شده‌اند؟",
     "options": [
-      "The verb 'wind' becomes 'wound' (/waʊnd/) in the past, matching the -ind to -ound pattern.",
-      "The verb 'wind' becomes 'winded' in all contexts.",
-      "The verb 'wind' is invariant and remains 'wind'.",
-      "The verb 'wind' becomes 'wound' pronounced as /wuːnd/."
+      "beleive · receive · neighbor · wierd",
+      "believe · recieve · neighbor · weird",
+      "believe · receive · neighbor · weird",
+      "believe · receive · nieghbor · weird"
     ],
-    "answer": "The verb 'wind' becomes 'wound' (/waʊnd/) in the past, matching the -ind to -ound pattern.",
-    "explanation": "فعل wind (/waɪnd/) طبق الگوی -ind به -ound به wound تبدیل می‌شود (با زخم wound /wuːnd/ اشتباه نشود)."
+    "answer": "believe · receive · neighbor · weird",
+    "explanation": "طبق قانون، حرف i پیش از e می‌آید (believe)، مگر بعد از حرف c (receive) یا زمانی که صدای /eɪ/ بدهد (neighbor)؛ همچنین واژه weird جزو استثناهای شناخته‌شده این قانون است."
   },
   {
     "id": 22,
     "level": "medium",
     "type": "fill_blank",
-    "question": "The verb 'find' transforms into the past form _____ according to the -ind → -ound pattern.",
+    "question": "بر اساس یادیار RAVEN، در جمله «The new policy will strongly _____ our budget, though its long-term _____ remains uncertain»، واژه نخست باید _____ باشد زیرا در جایگاه فعل قرار گرفته است.",
     "options": [],
-    "answer": "found",
-    "explanation": "فعل find در گذشته و اسم مفعول به صورت found تغییر شکل می‌دهد."
+    "answer": "affect",
+    "explanation": "طبق یادیار RAVEN (Remember: Affect = Verb, Effect = Noun)، چون جای خالی اول پس از فعل کمکی will و قید strongly نقش فعل جمله را دارد، باید از affect استفاده کرد."
   },
   {
     "id": 23,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "Which verb pairs both adopt the -and → -ood shift in their past simple forms?",
+    "question": "در کدام یک از جملات زیر، کاربرد دو واژه «principal» و «principle» بر اساس یادیار مربوطه به درستی رعایت شده است؟",
     "options": [
-      "stand (stood) / understand (understood)",
-      "bind (bound) / grind (ground)",
-      "hang (hung) / strike (struck)",
-      "hold (held) / shoot (shot)"
+      "The school principle refused to compromise on his moral principals.",
+      "The school principal refused to compromise on his moral principles.",
+      "Honesty is the main principal that our school principle values.",
+      "Our principle goal is to follow every basic principal of science."
     ],
-    "answer": "stand (stood) / understand (understood)",
-    "explanation": "افعال stand و understand هر دو طبق الگوی -and به -ood به stood و understood تبدیل می‌شوند."
+    "answer": "The school principal refused to compromise on his moral principles.",
+    "explanation": "طبق یادیار «Principal is your pal / Principle is a rule»، واژه principal (دارای pal به معنی دوست) برای اشاره به مدیر مدرسه یا چیز «اصلی» و واژه principle (منتهی به le مانند rule) برای «اصل و قاعده اخلاقی یا علمی» به کار می‌رود."
   },
   {
     "id": 24,
     "level": "medium",
-    "type": "fill_blank",
-    "question": "The past simple and past participle form of 'lose' with a single 'o' is _____.",
-    "options": [],
-    "answer": "lost",
-    "explanation": "گذشتهٔ lose به صورت lost است (با صفت loose با دو o اشتباه نشود)."
+    "type": "multiple_choice",
+    "question": "کدام جمله از نظر کاربرد سه واژه هم‌آوای «there»، «their» و «they're» کاملاً صحیح است؟",
+    "options": [
+      "There going to park their car over they're.",
+      "They're going to park there car over their.",
+      "They're going to park their car over there.",
+      "Their going to park they're car over there."
+    ],
+    "answer": "They're going to park their car over there.",
+    "explanation": "طبق راهنمای تشخیص، They're شکل کوتاه‌شده they are، واژه their (دارای heir) نشان‌دهنده مالکیت، و there (دارای here) بیانگر مکان است."
   },
   {
     "id": 25,
     "level": "medium",
-    "type": "multiple_choice",
-    "question": "A hunter shot at the target. What is the base infinitive form of 'shot'?",
-    "options": [
-      "shoot",
-      "shot",
-      "shut",
-      "sheet"
-    ],
-    "answer": "shoot",
-    "explanation": "شکل پایهٔ shot فعل shoot (الگوی A-B-B) است."
+    "type": "fill_blank",
+    "question": "برای جلوگیری از اشتباه گرفتن املای واژه _____ با واژه because، از جمله یادیار «A cat has claws at the ends of its paws» استفاده می‌شود تا الگوی نگارشی متفاوت آن در ذهن بماند.",
+    "options": [],
+    "answer": "claws",
+    "explanation": "با وجود تشابه آوایی بخش پایانی because و واژه claws، این یادیار کمک می‌کند تا ساختار نگارشی claws از پسوند cause در because تفکیک شود."
   },
   {
     "id": 26,
     "level": "medium",
-    "type": "fill_blank",
-    "question": "In the A-B-B group, the past form of 'hold' is _____.",
-    "options": [],
-    "answer": "held",
-    "explanation": "گذشته و اسم مفعول hold برابر با held است."
+    "type": "multiple_choice",
+    "question": "کارکرد اصلی یادیار «WE Do Not Eat Soup DAY» در آموزش املای واژه «Wednesday» چیست؟",
+    "options": [
+      "جلوگیری از جابه‌جایی حروف e و a در بخش پایانی کلمه",
+      "یادآوری حفظ حرف ناخوانای d نخست و حرف e میانی در نگارش",
+      "تشخیص تفاوت تلفظ آمریکایی و بریتانیایی روزهای هفته",
+      "جلوگیری از نوشتن دو حرف s در میانه کلمه"
+    ],
+    "answer": "یادآوری حفظ حرف ناخوانای d نخست و حرف e میانی در نگارش",
+    "explanation": "در تلفظ واژه Wednesday (/ˈwɛnz.deɪ/) حرف d اول و e دوم تلفظ نمی‌شوند؛ این سرواژه کمک می‌کند تا ترتیب دقیق حروف ناخوانا در املا فراموش نشود."
   },
   {
     "id": 27,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "Which verb sequence correctly represents the classic i → a → u gradation (A-B-C ablaut series)?",
+    "question": "در جمله «After walking across the dry _____, the travelers were delighted to be served sweet _____»، جای خالی اول و دوم به ترتیب با کدام واژگان پر می‌شوند؟",
     "options": [
-      "sing, sang, sung",
-      "bring, brought, brought",
-      "keep, kept, kept",
-      "fall, fell, fallen"
+      "dessert / desert",
+      "desert / dessert",
+      "desert / desert",
+      "dessert / dessert"
     ],
-    "answer": "sing, sang, sung",
-    "explanation": "سلسلهٔ i → a → u دقیقاً در sing-sang-sung، drink-drank-drunk و begin-began-begun پیاده می‌شود."
+    "answer": "desert / dessert",
+    "explanation": "طبق یادیار «ss = Strawberry Shortcake / Seconds»، واژه dessert به معنی دسر به دلیل شیرینی و تمایل به وعده دوم دو حرف s دارد، اما واژه desert به معنی بیابان تنها با یک s نوشته می‌شود."
   },
   {
     "id": 28,
     "level": "medium",
     "type": "fill_blank",
-    "question": "The past simple form of 'swim' according to the i → a → u pattern is _____.",
+    "question": "هدف از به کار بردن جمله یادیار «A Car Can Easily Lead Every Race» این است که زبان‌آموز هنگام نوشتن واژه _____، به جای یک c و دو l، آن را به درستی با دو c و یک l بنویسد.",
     "options": [],
-    "answer": "swam",
-    "explanation": "در الگوی i-a-u، گذشتهٔ swim به swam و اسم مفعول آن به swum تبدیل می‌شود."
+    "answer": "accelerate",
+    "explanation": "سرواژه‌های این عبارت حروف A-C-C-E-L-E-R-A-T-E را می‌سازند که از خطای رایج نوشتن یک c یا دو l در املای accelerate جلوگیری می‌کند."
   },
   {
     "id": 29,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "In the sentence 'The ship has _____ to the bottom of the sea', which form is grammatically mandatory?",
+    "question": "وجه اشتراک کارکردی دو یادیار «there is an arc in the Antarctic» و «Was Bach a bachelor?» در چیست؟",
     "options": [
-      "sunk (past participle)",
-      "sank (past simple)",
-      "sink (infinitive)",
-      "sinked (regularized form)"
+      "هر دو برای تشخیص جایگاه حروف صدادار ناخوانا در انتهای کلمه به کار می‌روند.",
+      "هر دو از یک واژه آشنای درونی استفاده می‌کنند تا از جا افتادن حرف c پیش از حرف صامت بعدی جلوگیری کنند.",
+      "هر دو برای تمایز میان اسم‌های خاص و اسم‌های عام طراحی شده‌اند.",
+      "هر دو برای جلوگیری از تکرار اشتباه حروف بی‌صدا در کلمات چندسیلابی استفاده می‌شوند."
     ],
-    "answer": "sunk (past participle)",
-    "explanation": "بعد از فعل کمکی has در زمان حال کامل، نیاز به اسم مفعول (sunk) است، در حالی که sank زمان گذشته ساده است."
+    "answer": "هر دو از یک واژه آشنای درونی استفاده می‌کنند تا از جا افتادن حرف c پیش از حرف صامت بعدی جلوگیری کنند.",
+    "explanation": "در واژه Antarctic وجود واژه arc مانع حذف حرف c پیش از t می‌شود و در واژه bachelor وجود نام Bach مانع جا افتادن حرف c پیش از h می‌گردد."
   },
   {
     "id": 30,
     "level": "medium",
-    "type": "fill_blank",
-    "question": "The past simple of 'begin' is 'began', and its past participle form is _____.",
-    "options": [],
-    "answer": "begun",
-    "explanation": "اسم مفعول فعل begin در الگوی i-a-u برابر با begun است."
+    "type": "multiple_choice",
+    "question": "اگر یک زبان‌آموز واژه «address» را به صورت «adress» بنویسد، کدام یادیار به طور مستقیم خطای املایی او را برطرف می‌کند؟",
+    "options": [
+      "Big Elephants Can Always Understand Small Elephants",
+      "add your address",
+      "A Car Can Easily Lead Every Race",
+      "Principal is your pal"
+    ],
+    "answer": "add your address",
+    "explanation": "عبارت «add your address» با یادآوری واژه add در ابتدای کلمه، نشان می‌دهد که واژه address باید با دو حرف d نوشته شود."
   },
   {
     "id": 31,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "Which of the following sentences correctly uses the A-B-C pattern for the verb 'eat'?",
+    "question": "با استناد به قواعد بزرگ‌نویسی حروف (MINTS)، در جمله «next tuesday, i will visit professor smith in london»، کدام واژگان باید حتماً با حرف بزرگ آغاز شوند؟",
     "options": [
-      "She ate breakfast early, and she has already eaten lunch.",
-      "She eaten breakfast early, and she has already ate lunch.",
-      "She eat breakfast early, and she has already eaten lunch.",
-      "She ate breakfast early, and she has already eat lunch."
+      "Next · Tuesday · I · Professor · Smith · London",
+      "Next · Tuesday · Professor · Smith · London",
+      "Next · Tuesday · I · Smith · London",
+      "Next · I · Professor · Smith · London"
     ],
-    "answer": "She ate breakfast early, and she has already eaten lunch.",
-    "explanation": "فعل eat جزو الگوی A-B-C است: شکل پایه eat، گذشته ساده ate، و اسم مفعول eaten است."
+    "answer": "Next · Tuesday · I · Professor · Smith · London",
+    "explanation": "طبق یادیار MINTS، آغاز جمله (Next)، روزهای هفته (Tuesday)، ضمیر من در هر جای جمله (I)، عناوین همراه با نام (Professor) و نام‌های خاص (Smith, London) باید با حرف بزرگ نوشته شوند."
   },
   {
     "id": 32,
     "level": "medium",
     "type": "fill_blank",
-    "question": "In the sentence 'He _____ his car into the garage yesterday', the past simple of 'drive' is _____.",
+    "question": "تفاوت محوری میان دو چک‌لیست ویرایشی CUPS و COPS در جایگزینی بخش Usage با بخش _____ است که تمرکز را بر نظم ساختاری و چیدمان پاراگراف‌ها معطوف می‌کند.",
     "options": [],
-    "answer": "drove",
-    "explanation": "گذشته سادهٔ فعل drive در الگوی A-B-C برابر با drove است (و اسم مفعول آن driven است)."
+    "answer": "Organization",
+    "explanation": "در یادیار CUPS حرف U به کاربرد دستوری واژگان (Usage) اشاره دارد، اما در یادیار COPS حرف O جایگزین آن شده که مخفف Organization (نظم ساختاری متن) است."
   },
   {
     "id": 33,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "What is the crucial spelling difference in the past participle form between 'ride' (ridden) and 'write' (written)?",
+    "question": "دانشجویی در بازخوانی مقاله خود متوجه می‌شود که ارتباط منطقی میان جملات یک پاراگراف ضعیف است و ترتیب ایده‌ها نیاز به بازچینی دارد. کدام چک‌لیست ویرایشی مستقیماً به این مشکل می‌پردازد؟",
     "options": [
-      "'ridden' doubles the 'd' before '-en', whereas 'written' doubles the 't' before '-en'.",
-      "Both double the letter 'n' at the end.",
-      "Neither changes its middle consonant.",
-      "'written' doubles the 'r' while 'ridden' doubles the 'd'."
+      "MINTS",
+      "CUPS",
+      "COPS",
+      "PIZZA"
     ],
-    "answer": "'ridden' doubles the 'd' before '-en', whereas 'written' doubles the 't' before '-en'.",
-    "explanation": "نکته املایی مهم: در اسم مفعول ride حرف d دوتا می‌شود (ridden) و در write حرف t دوتا می‌شود (written)."
+    "answer": "COPS",
+    "explanation": "چک‌لیست COPS (Capitalization, Organization, Punctuation, Spelling) به طور ویژه بخش Organization را برای بررسی و اصلاح نظم ساختاری و انسجام پاراگراف‌ها در خود جای داده است."
   },
   {
     "id": 34,
     "level": "medium",
-    "type": "fill_blank",
-    "question": "When stating that someone gave a presentation, the past simple form of 'give' is _____.",
-    "options": [],
-    "answer": "gave",
-    "explanation": "فعل give در زمان گذشته ساده به gave و در اسم مفعول به given تبدیل می‌شود."
+    "type": "multiple_choice",
+    "question": "طبق قانون نگارش استاندارد آمریکایی که با یادیار «PIZZA» به خاطر سپرده می‌شود، کدام گزینه از نظر نقطه‌گذاری نقل‌قول کاملاً صحیح است؟",
+    "options": [
+      "The teacher asked, \"Did you finish the assignment\"?",
+      "\"Please submit your reports by Friday\", the manager said.",
+      "\"Please submit your reports by Friday,\" the manager said.",
+      "She whispered, \"I found the key\"."
+    ],
+    "answer": "\"Please submit your reports by Friday,\" the manager said.",
+    "explanation": "بر اساس یادیار PIZZA (Punctuation Inside Quotes Always)، در نگارش آمریکایی علائم نقطه‌گذاری مانند نقطه و ویرگول همواره باید درون گیومه بسته (قبل از علامت \") قرار گیرند."
   },
   {
     "id": 35,
     "level": "medium",
-    "type": "multiple_choice",
-    "question": "A learner writes: 'The glass was broke during the move.' What is the precise grammatical and morphological correction needed here?",
-    "options": [
-      "Change 'broke' to 'broken' because passive voice requires the past participle form.",
-      "Change 'broke' to 'brake' as it's a regular past tense.",
-      "Change 'was' to 'were' and keep 'broke'.",
-      "No correction is needed; 'broke' is correct in passive voice."
-    ],
-    "answer": "Change 'broke' to 'broken' because passive voice requires the past participle form.",
-    "explanation": "ساختار مجهول (was ...) به اسم مفعول (past participle) نیاز دارد؛ شکل مناسب برای break در این جایگاه broken است نه گذشته سادهٔ broke."
+    "type": "fill_blank",
+    "question": "پیش از شروع پاسخ‌دهی به سؤالات درک مطلب یک متن ناآشنا، بررسی عنوان، نویسنده، سرنخ‌ها و ساختار کلی متن بر اساس راهبرد پنج‌مرحله‌ای _____ انجام می‌شود.",
+    "options": [],
+    "answer": "TACOS",
+    "explanation": "یادیار TACOS (Title, Author, Clues, Organization, Structure) یک راهبرد پیش‌مطالعه و اسکن سریع برای تحلیل ساختار کلی متن و صورت پرسش‌ها پیش از پاسخ‌دهی است."
   },
   {
     "id": 36,
     "level": "medium",
-    "type": "fill_blank",
-    "question": "The verb 'speak' changes its vowel in the past simple to 'spoke' and its past participle with the '-en' suffix becomes _____.",
-    "options": [],
-    "answer": "spoken",
-    "explanation": "اسم مفعول speak پس از تغییر واکه و افزودن پسوند en به spoken تبدیل می‌شود."
+    "type": "multiple_choice",
+    "question": "تفاوت کارکردی میان یادیار «TACOS» و یادیار «CUPS» در فرآیند کار با متون چیست؟",
+    "options": [
+      "TACOS ابزاری برای پیش‌مطالعه و تحلیل ساختار متن یا سؤال است، در حالی که CUPS چک‌لیستی برای ویرایش و اصلاح نهایی نوشته است.",
+      "TACOS برای اصلاح املای کلمات دشوار به کار می‌رود و CUPS برای بررسی قواعد بزرگ‌نویسی حروف استفاده می‌شود.",
+      "TACOS مخصوص نگارش پاراگراف‌های استدلالی است و CUPS برای خلاصه‌نویسی متون علمی کاربرد دارد.",
+      "هر دو ابزارهای ویرایشی هستند با این تفاوت که TACOS بر علائم نقطه‌گذاری تمرکز دارد."
+    ],
+    "answer": "TACOS ابزاری برای پیش‌مطالعه و تحلیل ساختار متن یا سؤال است، در حالی که CUPS چک‌لیستی برای ویرایش و اصلاح نهایی نوشته است.",
+    "explanation": "TACOS (Title, Author, Clues, Organization, Structure) پیش از پاسخ‌دهی برای بررسی ساختار متن/پرسش استفاده می‌شود، اما CUPS (Capitalization, Usage, Punctuation, Spelling) در پایان نگارش برای بازخوانی و رفع خطاهای نگارشی به کار می‌رود."
   },
   {
     "id": 37,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "Which of the following verb sets all belong to the A-B-C pattern featuring a vowel shift and the '-en' / '-n' suffix in their past participle?",
+    "question": "در ساختار پاراگراف تحلیلی «PEEL»، وظیفه بخش پایانی یعنی «Link» چیست؟",
     "options": [
-      "speak, break, choose, freeze",
-      "cut, put, let, shut",
-      "bring, buy, catch, teach",
-      "send, spend, build, lend"
+      "ارائه آمار و ارقام جدید برای اثبات ادعای مطرح‌شده در جمله اول",
+      "متصل کردن مجدد ایده و نتیجه‌گیری پاراگراف به موضوع اصلی یا تز کلی مقاله",
+      "بیان تعریف لغوی کلیدواژه‌های تخصصی به کار رفته در پاراگراف",
+      "معرفی منابع و مآخذی که شواهد پاراگراف از آن‌ها استخراج شده است"
     ],
-    "answer": "speak, break, choose, freeze",
-    "explanation": "افعال speak، break، choose و freeze همگی جزو افعال سه‌شکلی A-B-C هستند که با تغییر واکه و پسوند -en/-n ساخته می‌شوند."
+    "answer": "متصل کردن مجدد ایده و نتیجه‌گیری پاراگراف به موضوع اصلی یا تز کلی مقاله",
+    "explanation": "در الگوی PEEL (Point, Evidence, Explanation, Link)، بخش Link در انتهای پاراگراف قرار می‌گیرد تا پیوند منطقی میان استدلال آن پاراگراف و موضوع یا تز اصلی مقاله را برقرار سازد."
   },
   {
     "id": 38,
     "level": "medium",
     "type": "fill_blank",
-    "question": "In the sentence 'She _____ up early this morning', the past simple of 'wake' is _____.",
+    "question": "در نگارش یک پاراگراف استدلالی به روش PEEL، پس از بیان ادعای اصلی (Point) و ارائه شواهد مستند (Evidence)، نویسنده باید در مرحله _____ چرایی ارتباط این شواهد با ادعای خود را تشریح کند.",
     "options": [],
-    "answer": "woke",
-    "explanation": "گذشتهٔ سادهٔ فعل wake برابر با woke است (و اسم مفعول آن woken می‌شود)."
+    "answer": "Explanation",
+    "explanation": "مرحله سوم در الگوی PEEL یعنی Explanation به تبیین و تحلیل این موضوع می‌پردازد که چگونه شواهد ارائه‌شده از ادعای اولیه حمایت می‌کنند."
   },
   {
     "id": 39,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "Why is 'shake' considered an A-B-C verb rather than A-B-B?",
+    "question": "اگر جمله‌ای از یک متن را به ترتیب اجزای «PEEL» بررسی کنیم، جمله «Consequently, implementing strict screen-time guidelines is essential for improving academic performance» در کدام بخش قرار می‌گیرد؟",
     "options": [
-      "Because its past simple is 'shook' and its past participle is 'shaken', with all three forms being entirely distinct.",
-      "Because all three forms (shake, shake, shake) are identical.",
-      "Because its past simple and past participle are both 'shook'.",
-      "Because it takes a regular '-ed' suffix."
+      "Point",
+      "Evidence",
+      "Explanation",
+      "Link"
     ],
-    "answer": "Because its past simple is 'shook' and its past participle is 'shaken', with all three forms being entirely distinct.",
-    "explanation": "فعل shake سه شکل متمایز دارد: shake (پایه)، shook (گذشته) و shaken (اسم مفعول)، بنابراین در دستهٔ A-B-C قرار می‌گیرد."
+    "answer": "Link",
+    "explanation": "این جمله با استفاده از قید نتیجه‌گیری Consequently، بحث پاراگراف را جمع‌بندی کرده و به موضوع کلان‌تر (بهبود عملکرد تحصیلی / تز مقاله) پیوند می‌دهد که دقیقاً نقش بخش Link است."
   },
   {
     "id": 40,
     "level": "medium",
-    "type": "fill_blank",
-    "question": "The verb 'fall' changes to 'fell' in the past tense, and its past participle takes an '-en' suffix to become _____.",
-    "options": [],
-    "answer": "fallen",
-    "explanation": "اسم مفعول فعل fall با گرفتن پسوند en به fallen تبدیل می‌شود."
+    "type": "multiple_choice",
+    "question": "در جمله «during the winter olympics, i watched several matches on friday»، بر اساس یادیار MINTS چند مورد خطای بزرگ‌نویسی (Capitalization) وجود دارد؟",
+    "options": [
+      "۳ مورد",
+      "۴ مورد",
+      "۵ مورد",
+      "۶ مورد"
+    ],
+    "answer": "۵ مورد",
+    "explanation": "پنج مورد نیازمند حرف بزرگ عبارت‌اند از: آغاز جمله (During)، نام رویداد خاص (Winter و Olympics)، ضمیر من (I) و روز هفته (Friday)."
   },
   {
     "id": 41,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "Which of the following sentences correctly applies the -ew / -own pattern for the verb 'fly'?",
+    "question": "تفاوت اصلی میان دو الگوی «RACE» و «OREO» در چیست؟",
     "options": [
-      "The bird flew away, and many birds have flown south for the winter.",
-      "The bird flyed away, and many birds have flyed south.",
-      "The bird flown away, and many birds have flew south.",
-      "The bird flew away, and many birds have flyn south."
+      "RACE برای پاسخ مستند به پرسش‌های درک مطلب و تشریحی به کار می‌رود، در حالی که OREO برای نگارش متون اقناعی و بیان دیدگاه شخصی طراحی شده است.",
+      "RACE مخصوص خلاصه‌نویسی کتاب‌های درسی است و OREO برای ویرایش نهایی مقالات علمی استفاده می‌شود.",
+      "در RACE نیازی به استناد به متن نیست، اما در OREO ارائه نقل‌قول مستقیم از منابع علمی الزامی است.",
+      "RACE تنها برای سؤالات چندگزینه‌ای کاربرد دارد و OREO مخصوص سؤالات جای خالی است."
     ],
-    "answer": "The bird flew away, and many birds have flown south for the winter.",
-    "explanation": "فعل fly در گذشته ساده flew و در اسم مفعول flown می‌شود (الگوی -ew به -own)."
+    "answer": "RACE برای پاسخ مستند به پرسش‌های درک مطلب و تشریحی به کار می‌رود، در حالی که OREO برای نگارش متون اقناعی و بیان دیدگاه شخصی طراحی شده است.",
+    "explanation": "الگوی RACE (Restate, Answer, Cite, Explain) ابزاری برای پاسخ‌دهی دقیق و مبتنی بر شواهد متن به سؤالات تشریحی است، در حالی که OREO (Opinion, Reason, Example, Opinion restated) ساختاری برای نوشتن پاراگراف‌های بیان عقیده و متقاعدسازی خواننده است."
   },
   {
     "id": 42,
     "level": "medium",
     "type": "fill_blank",
-    "question": "In the sentence 'He _____ a beautiful picture in art class yesterday', the past simple of 'draw' is _____.",
+    "question": "در پاسخ‌دهی به یک سؤال تشریحی درک مطلب با استفاده از روش RACE، پس از بازنویسی سؤال (Restate) و ارائه پاسخ مستقیم (Answer)، دانش‌آموز باید در گام _____ به داده یا نقل‌قولی از متن اصلی استناد کند.",
     "options": [],
-    "answer": "drew",
-    "explanation": "فعل draw در گذشته ساده به drew (و در اسم مفعول به drawn) تبدیل می‌شود."
+    "answer": "Cite",
+    "explanation": "حرف C در یادیار RACE مخفف Cite به معنای استناد کردن به شواهد، داده‌ها یا جملات متن اصلی برای پشتیبانی از پاسخ است."
   },
   {
     "id": 43,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "A student writes: 'I knew the answer yesterday.' Why is 'knew' correct according to the -ew / -own pattern of 'know'?",
+    "question": "در نگارش پاراگراف بیان دیدگاه بر اساس ساختار «OREO»، ویژگی کلیدی بخش پایانی یعنی «Opinion restated» چیست؟",
     "options": [
-      "Because 'know' changes its vowel sound and takes the '-ew' form (knew) in the past simple.",
-      "Because 'know' is a regular verb taking '-ed'.",
-      "Because 'know' belongs to the A-A-A identical pattern.",
-      "Because 'knew' is the past participle form."
+      "معرفی یک مثال کاملاً جدید که در بدنه پاراگراف به آن اشاره نشده است",
+      "تکرار عین جمله اول پاراگراف بدون تغییر در واژگان برای تأکید بیشتر",
+      "بیان مجدد دیدگاه اولیه نویسنده با واژگان و عبارتی متفاوت در پایان پاراگراف",
+      "طرح یک پرسش بی‌پاسخ برای به چالش کشیدن نظر خواننده"
     ],
-    "answer": "Because 'know' changes its vowel sound and takes the '-ew' form (knew) in the past simple.",
-    "explanation": "فعل know در گذشته ساده به knew (با پسوند -ew) و در اسم مفعول به known (با پسوند -own) تبدیل می‌شود."
+    "answer": "بیان مجدد دیدگاه اولیه نویسنده با واژگان و عبارتی متفاوت در پایان پاراگراف",
+    "explanation": "در الگوی OREO، حرف O پایانی (Opinion restated) به این معناست که نویسنده در پایان پاراگراف، دیدگاه خود را مجدداً اما با بیانی متفاوت (Paraphrase) برای جمع‌بندی و تثبیت در ذهن خواننده مطرح می‌کند."
   },
   {
     "id": 44,
     "level": "medium",
-    "type": "fill_blank",
-    "question": "The auxiliary/modal verb 'be' in the past simple has two forms depending on the subject (singular/plural), which are _____ and _____.",
-    "options": [],
-    "answer": "was / were",
-    "explanation": "فعل be در زمان گذشته برای مفرد was و برای جمع (و ضمایر you/we/they) were است."
+    "type": "multiple_choice",
+    "question": "کدام بخش از ساختار پاراگراف تفصیلی و پژوهشی «TEXAS» به عنوان قلب این مدل برای تفسیر شواهد و تبیین چرایی نتایج شناخته می‌شود؟",
+    "options": [
+      "Topic",
+      "Expand",
+      "eXample",
+      "Analyze"
+    ],
+    "answer": "Analyze",
+    "explanation": "در مدل TEXAS (Topic, Expand, eXample, Analyze, Summary)، مرحله Analyze نقش محوری و قلب پاراگراف را دارد زیرا داده‌ها و مثال‌های ارائه‌شده را تفسیر کرده و چرایی نتایج را روشن می‌سازد."
   },
   {
     "id": 45,
     "level": "medium",
-    "type": "multiple_choice",
-    "question": "Which of the following sentences highlights the exact past and participle forms of the foundational verb 'go'?",
-    "options": [
-      "She went to the library yesterday and has already gone home.",
-      "She goed to the library yesterday and has already goed home.",
-      "She went to the library yesterday and has already went home.",
-      "She gone to the library yesterday and has already went home."
-    ],
-    "answer": "She went to the library yesterday and has already gone home.",
-    "explanation": "گذشتهٔ فعل go برابر با went و اسم مفعول آن gone است (برخلاف گذشتهٔ کاذب goed)."
+    "type": "fill_blank",
+    "question": "در فرآیند شش‌مرحله‌ای نگارش مقاله با یادیار _____، نویسنده پیش از نوشتن پیش‌نویس (Draft)، سه گام مقدماتی یادداشت‌برداری، سازمان‌دهی ایده‌ها و طراحی طرح کلی (Outline) را طی می‌کند.",
+    "options": [],
+    "answer": "NOODLE",
+    "explanation": "یادیار NOODLE شامل شش مرحله Note, Organize, Outline, Draft, Look over, Edit است که سه مرحله نخست آن به برنامه‌ریزی پیش از نگارش متن اولیه اختصاص دارد."
   },
   {
     "id": 46,
     "level": "medium",
-    "type": "fill_blank",
-    "question": "When referring to giving birth (e.g., she was _____ in Tehran), the correct past participle form 'born' differs by lacking the letter 'e' compared to the past participle of 'bear' (which means تحمل کردن) -> _____.",
-    "options": [],
-    "answer": "borne",
-    "explanation": "برای معنای تحمل کردن از borne (با e) و برای تولد از born (بدون e) استفاده می‌شود."
+    "type": "multiple_choice",
+    "question": "تفاوت وظیفه نویسنده در دو گام پایانی فرآیند «NOODLE» یعنی «Look over» و «Edit» چیست؟",
+    "options": [
+      "در Look over ایده‌های اولیه یادداشت می‌شوند و در Edit طرح کلی مقاله رسم می‌گردد.",
+      "Look over به بازبینی کلی محتوا و جریان متن می‌پردازد، در حالی که Edit بر اصلاح دقیق خطاهای املایی و دستوری تمرکز دارد.",
+      "Look over مخصوص بررسی منابع است و Edit تنها برای تغییر عنوان مقاله استفاده می‌شود.",
+      "هیچ تفاوتی وجود ندارد و هر دو به معنای نوشتن مجدد پیش‌نویس از ابتدا هستند."
+    ],
+    "answer": "Look over به بازبینی کلی محتوا و جریان متن می‌پردازد، در حالی که Edit بر اصلاح دقیق خطاهای املایی و دستوری تمرکز دارد.",
+    "explanation": "مدل NOODLE مرحله بازبینی محتوایی و ساختاری پیش‌نویس (Look over) را از مرحله ویرایش فنی، املایی و نگارشی نهایی (Edit) تفکیک می‌کند."
   },
   {
     "id": 47,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "What is the key lexical distinction between 'lay' (laid) and 'lie' (lay / lain) meaning 'to recline'?",
+    "question": "در روش مطالعه فعال «SQ3R»، اقدام صحیح دانش‌آموز در گام دوم (Question) کدام است؟",
     "options": [
-      "'lay' is a transitive verb meaning to place/put (past: laid), whereas 'lie' is an intransitive verb meaning to recline (past: lay, participle: lain).",
-      "Both are identical verbs with no difference in meaning.",
-      "'lay' is regular while 'lie' means to tell an untruth with irregular forms.",
-      "'lie' always takes the past simple 'lied'."
+      "مرور سریع تیترها و تصاویر فصل پیش از شروع مطالعه عمیق",
+      "تبدیل تیترها و سرفصل‌های متن به پرسش‌هایی برای هدفمند کردن مطالعه",
+      "بازگویی شفاهی نکات کلیدی فصل بدون نگاه کردن به کتاب",
+      "حل کردن نمونه سؤالات امتحانی سال‌های گذشته در پایان هفته"
     ],
-    "answer": "'lay' is a transitive verb meaning to place/put (past: laid), whereas 'lie' is an intransitive verb meaning to recline (past: lay, participle: lain).",
-    "explanation": "فعل lay (قراردادن) متعدی است و گذشتهٔ آن laid است، در حالی که lie (دراز کشیدن) لازم است و گذشتهٔ آن lay و اسم مفعولش lain است."
+    "answer": "تبدیل تیترها و سرفصل‌های متن به پرسش‌هایی برای هدفمند کردن مطالعه",
+    "explanation": "در روش SQ3R (Survey, Question, Read, Recite, Review)، پس از پیش‌مطالعه اجمالی (Survey)، دانش‌آموز در گام Question سرفصل‌ها را به سؤال تبدیل می‌کند تا هنگام خواندن (Read) به دنبال پاسخ آن‌ها باشد."
   },
   {
     "id": 48,
     "level": "medium",
     "type": "fill_blank",
-    "question": "In American English, the past participle of 'get' is frequently rendered as _____ (whereas British English typically uses 'got').",
+    "question": "تفاوت کارکردی دو یادیار SQ3R و KWL در این است که SQ3R یک روش پنج‌مرحله‌ای برای _____ است، در حالی که KWL یک جدول سه‌ستونه برای خودارزیابی مسیر یادگیری پیش، حین و پس از مطالعه محسوب می‌شود.",
     "options": [],
-    "answer": "gotten",
-    "explanation": "اسم مفعول get در انگلیسی آمریکایی gotten و در انگلیسی بریتانیایی got است."
+    "answer": "مطالعه فعال و درک عمیق متن",
+    "explanation": "SQ3R یک متد گام‌به‌گام برای مطالعه عمیق و تثبیت مطالب درسی است، اما جدول KWL (Know, Want to know, Learned) ابزاری برای ردیابی و خودارزیابی دانش قبلی، اهداف یادگیری و آموخته‌های نهایی است."
   },
   {
     "id": 49,
     "level": "medium",
     "type": "multiple_choice",
-    "question": "Which of the following sentences correctly utilizes the past form of 'wear'?",
+    "question": "دانش‌آموزی پیش از شروع یک فصل جدید، دانه‌های اطلاعاتی قبلی خود را در ستون اول می‌نویسد، سؤالاتش را در ستون دوم یادداشت می‌کند و پس از پایان مطالعه، آموخته‌های جدیدش را در ستون سوم ثبت می‌نماید. او از کدام ابزار استفاده کرده است؟",
     "options": [
-      "She wore a beautiful blue dress to the party last night.",
-      "She weared a beautiful blue dress to the party last night.",
-      "She worn a beautiful blue dress to the party last night.",
-      "She wear a beautiful blue dress to the party last night."
+      "SQ3R",
+      "KWL",
+      "TEXAS",
+      "RACE"
     ],
-    "answer": "She wore a beautiful blue dress to the party last night.",
-    "explanation": "گذشتهٔ سادهٔ فعل wear برابر با wore است (و اسم مفعول آن worn می‌باشد)."
+    "answer": "KWL",
+    "explanation": "این فرآیند دقیقاً منطبق بر ستون‌های سه‌گانه جدول خودارزیابی KWL است: آنچه می‌دانم (Know)، آنچه می‌خواهم بدانم (Want to know) و آنچه یاد گرفتم (Learned)."
   },
   {
     "id": 50,
     "level": "medium",
-    "type": "fill_blank",
-    "question": "The verb 'see' changes in the past simple to 'saw' and in the past participle to _____.",
-    "options": [],
-    "answer": "seen",
-    "explanation": "اسم مفعول فعل see برابر با seen است."
+    "type": "multiple_choice",
+    "question": "در روش «SQ3R»، تفاوت دو مرحله «Recite» و «Review» در چیست؟",
+    "options": [
+      "Recite به معنای یادداشت‌برداری حین خواندن است و Review به معنای بلندخوانی کل متن از روی کتاب است.",
+      "Recite بازگویی فعال نکات کلیدی از حافظه بلافاصله پس از خواندن است، در حالی که Review مرور دوره‌ای کل مطالب برای تثبیت طولانی‌مدت است.",
+      "Recite پیش از خواندن متن انجام می‌شود و Review بلافاصله پس از مرحله Survey قرار دارد.",
+      "Recite تنها برای فرمول‌های ریاضی کاربرد دارد و Review مخصوص متون ادبی است."
+    ],
+    "answer": "Recite بازگویی فعال نکات کلیدی از حافظه بلافاصله پس از خواندن است، در حالی که Review مرور دوره‌ای کل مطالب برای تثبیت طولانی‌مدت است.",
+    "explanation": "در چرخه SQ3R، مرحله چهارم (Recite) شامل بازیابی و بازگویی نکات مهم به زبان خود برای سنجش درک مطلب است و مرحله پنجم (Review) مرور نهایی و منظم برای جلوگیری از فراموشی است."
   }
 ]

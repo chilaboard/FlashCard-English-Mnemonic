@@ -3,590 +3,635 @@
     "id": 1,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "در گزارش آمده است: “By noon, the team had ___ the leak, but the pipe had ___ again by evening.” کدام جفت هر دو جای خالی را درست کامل می‌کند؟",
+    "question": "در بازسازی جملهٔ فارسی «آن جعبه‌های نگهداری پلاستیکی آبی‌رنگ مربع‌شکل قدیمی بزرگ دوست‌داشتنی» به انگلیسی، کدام گزینه دقیقاً مطابق با الگوی استاندارد DOSASCOMP تنظیم شده است؟",
     "options": [
-      "found / sprang",
-      "found / sprung",
-      "find / sprang",
-      "found / spring"
+      "those lovely large old square blue plastic storage boxes",
+      "those lovely old large square blue plastic storage boxes",
+      "those large lovely old square blue storage plastic boxes",
+      "those lovely large square old blue plastic storage boxes"
     ],
-    "answer": "found / sprung",
-    "explanation": "پس از had به اسم مفعول نیاز است: find → found؛ در جمله دوم هم had از sprung پشتیبانی می‌کند. sprang گذشته سادهٔ spring است، نه اسم مفعول."
+    "answer": "those lovely large old square blue plastic storage boxes",
+    "explanation": "طبق الگوی DOSASCOMP، ترتیب دقیق اجزا عبارت است از: Determiner (those) -> Opinion (lovely) -> Size (large) -> Age (old) -> Shape (square) -> Color (blue) -> Material (plastic) -> Purpose (storage) و در نهایت اسم (boxes). در گزینه «those lovely old large square blue plastic storage boxes» Age قبل از Size آمده، در گزینه «those large lovely old square blue storage plastic boxes» Size قبل از Opinion و Purpose قبل از Material قرار گرفته، و در گزینه «those lovely large square old blue plastic storage boxes» Shape پیش از Age نشسته است که همگی نقض ترتیب استاندارد هستند."
   },
   {
     "id": 2,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "کدام جمله فعل «دراز کشیدن» را با شکل‌های درست به کار می‌برد؟",
+    "question": "درباره تفاوت های میان یادیار انگلیسی «OSASCOMP» و معادل فارسی آن «شکاس شرمجا» کدام گزینه غلط است؟",
     "options": [
-      "Yesterday she lay down; she has lain there for an hour.",
-      "Yesterday she laid down; she has laid there for an hour.",
-      "Yesterday she lay down; she has laid there for an hour.",
-      "Yesterday she lied down; she has lain there for an hour."
+      "در OSASCOMP اسم خارج از مخفف و پس از همه صفت‌ها می‌آید، اما در شکاس شرمجا حرف «ا» در انتها نمایندهٔ اسم است.",
+      "در OSASCOMP صفت هدف (Purpose) وجود دارد، در حالی که در شکاس شرمجا این جزء حذف شده است.",
+      "در شکاس شرمجا رکن شمارش/اشاره (Determiner) در ابتدای مخفف ادغام شده، اما در OSASCOMP خارج از مخفف است.",
+      "در OSASCOMP ترتیب صفت‌ها از کل به جزء است، اما در شکاس شرمجا ترتیب از جنس به کیفیت معکوس می‌شود."
     ],
-    "answer": "Yesterday she lay down; she has lain there for an hour.",
-    "explanation": "lie به معنی دراز کشیدن در گذشته lay و اسم مفعولش lain است. laid شکل‌های lay به معنی گذاشتن است و lied یعنی دروغ گفت."
+    "answer": "در OSASCOMP ترتیب صفت‌ها از کل به جزء است، اما در شکاس شرمجا ترتیب از جنس به کیفیت معکوس می‌شود.",
+    "explanation": "گزینه «در OSASCOMP ترتیب صفت‌ها از کل به جزء است، اما در شکاس شرمجا ترتیب از جنس به کیفیت معکوس می‌شود.» معکوس‌شدن ترتیب، صرفاً در ترجمه جمله رخ می‌دهد، نه در ساختار خود مخفف!"
   },
   {
     "id": 3,
     "level": "hard",
-    "type": "multiple_choice",
-    "question": "کدام گزینه در جملهٔ مجهول درست است؟ “The documents were ___ before the meeting.”",
-    "options": [
-      "wrote",
-      "written",
-      "wrote down",
-      "writing"
-    ],
-    "answer": "written",
-    "explanation": "مجهول با be + اسم مفعول ساخته می‌شود: write–wrote–written. Wrote گذشتهٔ ساده است و پس از were در این ساختار نمی‌آید."
+    "type": "fill_blank",
+    "question": "در عبارت «a beautiful small old round red Italian wooden dining table»، حذف صفت «dining» و جایگزینی آن با «reading» موجب تغییر در رکن _____ از الگوی OSASCOMP می‌شود، در حالی که اگر «Italian» حذف شود رکن _____ حذف شده است.",
+    "options": [],
+    "answer": "Purpose / Origin",
+    "explanation": "در الگوی OSASCOMP، واژهٔ dining کارکرد یا هدف استفاده از میز (Purpose) را مشخص می‌کند که با reading نیز همین نقش حفظ می‌شود. همچنین واژهٔ Italian بیانگر خاستگاه یا ملیت (Origin) اسم است که دقیقاً پیش از Material (wooden) قرار می‌گیرد."
   },
   {
     "id": 4,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "ویرایشگر می‌گوید «او دو بار گفت و یک بار هم حرفش را تکرار کرده بود». کدام عبارت درست است؟",
+    "question": "کدام جمله از نظر چیدمان قیود سه‌گانه در انتهای جمله (MPT) و جانمایی قید تکرار (SAVOMPT) هیچ‌گونه خطای ساختاری ندارد؟",
     "options": [
-      "He said it twice and had say it once before.",
-      "He said it twice and had said it once before.",
-      "He said it twice and had told it once before.",
-      "He has say it twice and had said it once before."
+      "She usually reads books quietly at home every night.",
+      "She reads usually books quietly every night at home.",
+      "She usually reads books at home quietly every night.",
+      "Usually she reads books every night quietly at home."
     ],
-    "answer": "He said it twice and had said it once before.",
-    "explanation": "say به said/said می‌رود؛ بعد از had اسم مفعول said می‌آید. tell معمولاً مفعول شخص می‌گیرد یا در ساختاری مثل tell a story استفاده می‌شود."
+    "answer": "She usually reads books quietly at home every night.",
+    "explanation": "طبق ترکیب دو الگوی SAVOMPT و MPT، قید تکرار (usually) باید میان فاعل (She) و فعل اصلی (reads) بنشیند و قیود انتهایی به ترتیب حالت (quietly = Manner)، مکان (at home = Place) و زمان (every night = Time) بیایند. در گزینه «She reads usually books quietly every night at home.» قید تکرار پس از فعل اصلی آمده و ترتیب Place و Time جابه‌جا شده است؛ در گزینه «She usually reads books at home quietly every night.» Place قبل از Manner آمده و در گزینه «Usually she reads books every night quietly at home.» ترتیب MPT به TMP تبدیل شده است."
   },
   {
     "id": 5,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "کدام جمله برای «او کتاب را روی میز گذاشت و آنجا باقی مانده است» درست است؟",
+    "question": "در جملهٔ «He worked carefully at school yesterday»، اگر بخواهیم عبارت «always» را به جمله اضافه کرده و مکان را به «in the library» تغییر دهیم، کدام ساختار با قواعد SAVOMPT سازگار است؟",
     "options": [
-      "She laid the book there, and it has lain there ever since.",
-      "She lay the book there, and it has laid there ever since.",
-      "She laid the book there, and it has laid there ever since.",
-      "She has laid there the book yesterday."
+      "He always worked carefully in the library yesterday.",
+      "He worked always carefully in the library yesterday.",
+      "He always worked in the library carefully yesterday.",
+      "He always worked carefully yesterday in the library."
     ],
-    "answer": "She laid the book there, and it has lain there ever since.",
-    "explanation": "lay به معنی گذاشتن: laid/laid؛ lie به معنی قرار داشتن یا دراز کشیدن: lay/lain. فاعل کتاب خودش در جای خود قرار دارد، پس در بخش دوم lie لازم است."
+    "answer": "He always worked carefully in the library yesterday.",
+    "explanation": "مطابق یادداشت مربوط به SAVOMPT، قیود تکرار نظیر always پیش از فعل اصلی (worked) قرار می‌گیرند و ترتیب قیود انتهایی طبق MPT باید Manner (carefully) -> Place (in the library) -> Time (yesterday) باشد. سایر گزینه‌ها یا قید تکرار را پس از فعل آورده‌اند یا توالی MPT را بر هم زده‌اند."
   },
   {
     "id": 6,
     "level": "hard",
-    "type": "multiple_choice",
-    "question": "کدام جفت در بافت جمله‌ها درست است؟ “I ___ the bell once, then it ___ again.”",
-    "options": [
-      "rang / rung",
-      "rung / rang",
-      "rang / rang",
-      "ringed / rang"
-    ],
-    "answer": "rang / rang",
-    "explanation": "گذشتهٔ سادهٔ ring برابر rang است. rung اسم مفعول است و برای perfect یا مجهول به کار می‌رود؛ تکرار رخداد در گذشتهٔ ساده rang می‌خواهد."
+    "type": "fill_blank",
+    "question": "در الگوی DOSASCOMP، اگر یک عبارت اسمی با ضمیر ملکی «my» آغاز شود، این واژه در جایگاه _____ قرار می‌گیرد و بلافاصله پس از آن باید صفت مربوط به _____ آورده شود.",
+    "options": [],
+    "answer": "Determiner (معرف) / Opinion (کیفیت یا نظر)",
+    "explanation": "حرف D در ابتدای DOSASCOMP نشان‌دهنده Determiner (معرف) است که شامل مواردی نظیر those, the, a و ضمایر ملکی مانند my می‌شود و بلافاصله پس از آن حرف O یعنی Opinion (نظر/کیفیت) قرار می‌گیرد."
   },
   {
     "id": 7,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "کدام جمله با معنای «تا پیش از رسیدن ما، غذا را خورده بودند» درست است؟",
+    "question": "در بررسی تطبیقی عبارت فارسی «یک میز چوبی ایتالیایی قرمز گرد قدیمی کوچک زیبا» با ترتیب عناصر یادیار «شکاس شرمجا»، کدام تطابق زیر نادرست است؟",
     "options": [
-      "They had ate before we arrived.",
-      "They had eaten before we arrived.",
-      "They have ate before we arrived.",
-      "They had eat before we arrived."
+      "واژهٔ «کوچک» متناظر با حرف «ک» (کیفیت) و واژهٔ «زیبا» متناظر با حرف «ا» (اندازه) است.",
+      "واژهٔ «چوبی» متناظر با حرف «ج» (جنس) و واژهٔ «ایتالیایی» متناظر با حرف «م» (ملیت) است.",
+      "واژهٔ «گرد» متناظر با حرف «ش» دوم (شکل) و واژهٔ «قرمز» متناظر با حرف «ر» (رنگ) است.",
+      "واژهٔ «یک» متناظر با حرف «ش» اول (شمارش/اشاره) و «میز» متناظر با حرف «ا» پایانی (اسم) است."
     ],
-    "answer": "They had eaten before we arrived.",
-    "explanation": "ساختار گذشتهٔ کامل had + اسم مفعول است؛ eat–ate–eaten. Ate گذشتهٔ ساده است."
+    "answer": "واژهٔ «کوچک» متناظر با حرف «ک» (کیفیت) و واژهٔ «زیبا» متناظر با حرف «ا» (اندازه) است.",
+    "explanation": "در فارسی، صفت‌ها به صورت معکوس نسبت به انگلیسی پس از اسم قرار می‌گیرند؛ بنابراین در عبارت «یک میز چوبی ایتالیایی قرمز گرد قدیمی کوچک زیبا»، «یک» شمارش، «میز» اسم، «چوبی» جنس، «ایتالیایی» ملیت، «قرمز» رنگ، «گرد» شکل، «قدیمی» سن، «کوچک» اندازه و «زیبا» کیفیت است. در گزینه «واژهٔ «کوچک» متناظر با حرف «ک» (کیفیت) و واژهٔ «زیبا» متناظر با حرف «ا» (اندازه) است.» جایگاه معنایی «کوچک» و «زیبا» برعکس بیان شده است."
   },
   {
     "id": 8,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "کدام جمله تفاوت «دزدیدن» و «گفتن» را درست نشان می‌دهد؟",
+    "question": "کدام تغییر در جملهٔ «She reads books quietly at home every night» ساختار را از الگوی SVOMPT خارج کرده و با قاعدهٔ MPT در تضاد قرار می‌دهد؟",
     "options": [
-      "The watch was stole, and the witness spoke.",
-      "The watch was stolen, and the witness spoke.",
-      "The watch was stolen, and the witness spoken.",
-      "The watch was steal, and the witness spoke."
+      "جابه‌جایی جایگاه «at home» با «quietly» در انتهای جمله",
+      "افزودن قید تکرار «often» میان «She» و «reads»",
+      "تبدیل زمان فعل از حال ساده به گذشته ساده «read»",
+      "حذف مفعول «books» و تبدیل فعل به حالت لازم"
     ],
-    "answer": "The watch was stolen, and the witness spoke.",
-    "explanation": "مجهول steal به stolen نیاز دارد؛ spoke گذشتهٔ سادهٔ speak است و در جملهٔ معلوم درست است."
+    "answer": "جابه‌جایی جایگاه «at home» با «quietly» در انتهای جمله",
+    "explanation": "قانون MPT تصریح می‌کند که ترتیب نشستن قیود سه‌گانه در انتهای عبارت باید به صورت Manner (حالت: quietly) -> Place (مکان: at home) -> Time (زمان: every night) باشد. جابه‌جایی مکان (at home) با حالت (quietly) این توالی الزامی را نقض می‌کند، در حالی که افزودن often ساختار را به SAVOMPT تبدیل می‌کند که همچنان استاندارد است."
   },
   {
     "id": 9,
     "level": "hard",
-    "type": "multiple_choice",
-    "question": "در جملهٔ “She ___ the parcel yesterday and has ___ it safely ever since”، کدام پاسخ درست است؟",
-    "options": [
-      "held / held",
-      "hold / hold",
-      "held / hold",
-      "hold / held"
-    ],
-    "answer": "held / held",
-    "explanation": "hold در گذشته و اسم مفعول هر دو held است. قید yesterday گذشتهٔ ساده می‌طلبد و has اسم مفعول."
+    "type": "fill_blank",
+    "question": "در ساخت جملات خبری دارای قید تکرار، تفاوت ساختاری بین فرمول SVOMPT و فرمول SAVOMPT در اضافه شدن جزء _____ دقیقاً میان _____ و _____ است.",
+    "options": [],
+    "answer": "Adverb of frequency (قید تکرار) / Subject (فاعل) / Verb (فعل اصلی)",
+    "explanation": "فرمول SAVOMPT نسخه بسط‌یافته SVOMPT است که در آن حرف A (Adverb of frequency) برای نشان دادن جانمایی قید تکرار میان فاعل (Subject) و فعل اصلی (Verb) افزوده شده است."
   },
   {
     "id": 10,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "کدام مورد دو شکل متفاوت برای فعل «آویختن» و معنای گمراه‌کنندهٔ «اعدام کردن» را رعایت می‌کند؟",
+    "question": "اگر در عبارت «those lovely large old square blue French plastic storage boxes» بخواهیم یک صفت مربوط به «ملیت» (Origin) را با صفت «جنس» (Material) جابه‌جا کنیم، کدام عبارت حاصل می‌شود و چرا نادرست است؟",
     "options": [
-      "He hanged the picture; the criminal was hung.",
-      "He hung the picture; the criminal was hanged.",
-      "He hung the picture; the criminal was hung.",
-      "He hanged the picture; the criminal was hanged."
+      "... blue plastic French storage boxes — زیرا طبق OSASCOMP منشأ (Origin) باید پیش از ماده (Material) بیاید.",
+      "... French blue plastic storage boxes — زیرا طبق OSASCOMP رنگ (Color) باید پس از منشأ (Origin) بیاید.",
+      "... blue French storage plastic boxes — زیرا طبق OSASCOMP هدف (Purpose) باید پیش از ماده (Material) بیاید.",
+      "... square French blue plastic storage boxes — زیرا طبق OSASCOMP شکل (Shape) باید پس از رنگ (Color) بیاید."
     ],
-    "answer": "He hung the picture; the criminal was hanged.",
-    "explanation": "برای آویختن شیء، صورت معمول hang–hung–hung است؛ در معنای اعدام کردن، صورت معیار سنتی hanged به کار می‌رود. کارت ورودی صورت آویختن را می‌آورد."
+    "answer": "... blue plastic French storage boxes — زیرا طبق OSASCOMP منشأ (Origin) باید پیش از ماده (Material) بیاید.",
+    "explanation": "در عبارت اصلی، French بیانگر Origin و plastic بیانگر Material است. جابه‌جایی این دو عبارت را به «... blue plastic French storage boxes» تبدیل می‌کند که نادرست است، زیرا در الگوی DOSASCOMP حرف O (Origin) قبل از M (Material) قرار دارد."
   },
   {
     "id": 11,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "کدام جمله کاربرد درست اسم مفعول‌های bear را نشان می‌دهد؟",
+    "question": "در تبدیل جملهٔ خبری «She lived in Paris» به یک جملهٔ پرسشی Wh-question با الگوی «QUASM»، کدام ساختار کاملاً منطبق بر قواعد یادداشت کارت ۲ است؟",
     "options": [
-      "She was born in May, and has borne the burden well.",
-      "She was borne in May, and has born the burden well.",
-      "She was born in May, and has born the burden well.",
-      "She was bore in May, and has borne the burden well."
+      "Where did she live?",
+      "Where did she lived?",
+      "Where she did live?",
+      "Where lived she?"
     ],
-    "answer": "She was born in May, and has borne the burden well.",
-    "explanation": "born صورت تثبیت‌شده برای تولد است؛ borne برای حمل یا تحمل کردن. پس از has اسم مفعول borne لازم است."
+    "answer": "Where did she live?",
+    "explanation": "طبق الگوی QUASM (Question word · Auxiliary · Subject · Main verb) و یادداشت کارت ۲، در زمان‌های ساده از فعل کمکی do/does/did همراه شکل ساده فعل اصلی استفاده می‌شود. گزینه «Where did she lived?» فعل اصلی را به صورت گذشته آورده، گزینه «Where she did live?» جای فاعل و فعل کمکی را برعکس کرده و گزینه «Where lived she?» فاقد فعل کمکی است."
   },
   {
     "id": 12,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "کدام گزینه بهترین تکمیل جمله است؟ “The glass ___, but no one was hurt.”",
+    "question": "در جملهٔ نمونهٔ «Wow, she quickly read the interesting book» از یادیار «PAVPANIC»، کدام نقش دستوری از میان اجزای کلام هشت‌گانه در این جملهٔ خاص غایب است؟",
     "options": [
-      "break",
-      "broke",
-      "broken",
-      "was broke"
+      "Preposition (حرف اضافه) و Conjunction (حرف ربط)",
+      "Interjection (صوت) و Adverb (قید)",
+      "Pronoun (ضمیر) و Adjective (صفت)",
+      "Verb (فعل) و Noun (اسم)"
     ],
-    "answer": "broke",
-    "explanation": "جمله معلوم و گذشتهٔ ساده است؛ break–broke–broken. Broken به فعل کمکی نیاز دارد، مانند was broken."
+    "answer": "Preposition (حرف اضافه) و Conjunction (حرف ربط)",
+    "explanation": "در جملهٔ «Wow, she quickly read the interesting book»، واژگان به ترتیب عبارت‌اند از: Wow (Interjection)، she (Pronoun)، quickly (Adverb)، read (Verb)، interesting (Adjective) و book (Noun). بنابراین از میان اجزای هشت‌گانه PAVPANIC، حرف اضافه (Preposition) و حرف ربط (Conjunction) در این جمله حضور ندارند."
   },
   {
     "id": 13,
     "level": "hard",
-    "type": "multiple_choice",
-    "question": "کدام عبارت را باید برای معنی «تا حالا سه نامه نوشته‌ام» انتخاب کرد؟",
-    "options": [
-      "I wrote three letters so far.",
-      "I have wrote three letters so far.",
-      "I have written three letters so far.",
-      "I had written three letters so far."
-    ],
-    "answer": "I have written three letters so far.",
-    "explanation": "با have و بازه‌ای که تا اکنون امتداد دارد، اسم مفعول written می‌آید؛ wrote گذشتهٔ ساده است."
+    "type": "fill_blank",
+    "question": "دو یادیار «PAVPANIC» و «VAN CAP PI» هر دو برای به‌خاطرسپاری _____ طراحی شده‌اند، با این تفاوت که «VAN CAP PI» با تقطیع سرواژه‌ها به سه بخش از یک رویکرد _____ برای تثبیت ذهنی استفاده می‌کند.",
+    "options": [],
+    "answer": "اجزای کلام هشت‌گانه / ریتمیک",
+    "explanation": "مطابق کارت ۲، هم PAVPANIC و هم VAN CAP PI هشت نقش دستوری کلمات در زبان انگلیسی (Verb, Adverb, Noun, Conjunction, Adjective, Pronoun, Preposition, Interjection) را پوشش می‌دهند، اما VAN CAP PI با تقطیع به سه بخش VAN - CAP - PI یک الگوی ریتمیک جایگزین ارائه می‌دهد."
   },
   {
     "id": 14,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "کدام جفت شکل برای «کوک کردن ساعت» در دو جمله درست است؟ “He ___ the clock yesterday; he has ___ it every morning.”",
+    "question": "در جملهٔ «Oh, they quickly run, and the dog follows» از یادیار «VAN CAP PI»، واژهٔ «and» نمایندهٔ کدام بخش از تقطیع سه‌گانه و دقیقاً کدام حرف در این یادیار است؟",
     "options": [
-      "winded / winded",
-      "wound / wound",
-      "wound / winded",
-      "wind / wound"
+      "بخش میانی (CAP) — حرف C (Conjunction)",
+      "بخش اول (VAN) — حرف A (Adverb)",
+      "بخش میانی (CAP) — حرف A (Adjective)",
+      "بخش پایانی (PI) — حرف P (Preposition)"
     ],
-    "answer": "wound / wound",
-    "explanation": "wind به معنی پیچیدن یا کوک کردن، گذشته و اسم مفعول wound دارد؛ املایش با wound به معنی زخم یکسان است اما تلفظ متفاوت است."
+    "answer": "بخش میانی (CAP) — حرف C (Conjunction)",
+    "explanation": "در یادیار VAN CAP PI، اجزا به صورت Verb · Adverb · Noun (VAN) · Conjunction · Adjective · Pronoun (CAP) · Preposition · Interjection (PI) چیده شده‌اند. واژهٔ and یک حرف ربط (Conjunction) است که با حرف C در ابتدای بخش میانی (CAP) مطابقت دارد."
   },
   {
     "id": 15,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "کدام گزینه در جملهٔ مجهول درست است؟ “The prize was ___ to the youngest finalist.”",
+    "question": "کدام تحلیل دربارهٔ نحوهٔ کاربرد «FANBOYS» در پیوند دو بند مستقل (Independent Clauses) بر اساس قواعد کارت ۳ کاملاً دقیق است؟",
     "options": [
-      "gave",
-      "given",
-      "give",
-      "giving"
+      "پیش از حرف ربط هم‌پایه مانند but یا so در صورت پیوند دو بند مستقل، حتماً باید از ویرگول (کاما) استفاده شود.",
+      "اگر بند دوم کوتاه باشد، ویرگول باید بلافاصله پس از حرف ربط FANBOYS و پیش از فاعل دوم قرار گیرد.",
+      "حروف ربط FANBOYS بندهای وابسته را به بند مستقل متصل می‌کنند و نیازمند سمی‌کالن پیش از خود هستند.",
+      "تنها سه حرف For، Nor و Yet نیازمند ویرگول هستند و سایر اعضا بدون علامت نقطه‌گذاری به کار می‌روند."
     ],
-    "answer": "given",
-    "explanation": "ساخت مجهول was + اسم مفعول لازم دارد: give–gave–given. Gave گذشتهٔ ساده است."
+    "answer": "پیش از حرف ربط هم‌پایه مانند but یا so در صورت پیوند دو بند مستقل، حتماً باید از ویرگول (کاما) استفاده شود.",
+    "explanation": "طبق یادداشت item_3_1 در کارت ۳، یادیار FANBOYS (For · And · Nor · But · Or · Yet · So) برای پیوند دو بند هم‌پایه و مستقل به کار می‌رود و در صورت پیوند دو بند مستقل، حتماً پیش از حرف ربط از کاما استفاده می‌شود (مانند: I was tired, but I finished)."
   },
   {
     "id": 16,
     "level": "hard",
-    "type": "multiple_choice",
-    "question": "کدام عبارت شکل‌های drive را در هر دو زمان درست به کار می‌برد؟",
-    "options": [
-      "She drove home and has driven this route before.",
-      "She driven home and has drove this route before.",
-      "She drove home and has drove this route before.",
-      "She drived home and has driven this route before."
-    ],
-    "answer": "She drove home and has driven this route before.",
-    "explanation": "drove گذشتهٔ ساده و driven اسم مفعول است. پس از has باید driven بیاید."
+    "type": "fill_blank",
+    "question": "در یادیار حروف ربط هم‌پایه «FANBOYS»، حرف N نمایندهٔ واژهٔ _____ و حرف Y نمایندهٔ واژهٔ _____ است که برای پیوند دو بند مستقل به کار می‌روند.",
+    "options": [],
+    "answer": "Nor / Yet",
+    "explanation": "اجزای یادیار FANBOYS عبارت‌اند از: For · And · Nor · But · Or · Yet · So؛ بنابراین حرف N متناظر با Nor و حرف Y متناظر با Yet است."
   },
   {
     "id": 17,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "کدام گزینه دقیقاً جملهٔ درست را می‌سازد؟ “The alarm ___ me, and I ___ awake immediately.”",
+    "question": "تفاوت اصلی میان یادیار «SWABI» و یادیار «AAAWWUBBIS» از نظر دامنهٔ پوشش و کاربرد ساختاری در جملات پیچیده چیست؟",
     "options": [
-      "woke / woke",
-      "woken / woke",
-      "woke / woken",
-      "waked / woken"
+      "تمامی ۵ حرف ربط وابسته‌ساز SWABI درون فهرست ۱۰گانه AAAWWUBBIS قرار دارند و هر دو در صورت آغاز جمله با بند وابسته، نیازمند کاما در پایان آن بند هستند.",
+      "یادیار SWABI مخصوص بندهای هم‌پایه با کاما پیش از حرف ربط است، اما AAAWWUBBIS مخصوص بندهای وابسته با سمی‌کالن است.",
+      "واژگان While و Until در SWABI حضور دارند، در حالی که Since و Because منحصراً در AAAWWUBBIS یافت می‌شوند.",
+      "در جملات آغازشده با AAAWWUBBIS برخلاف SWABI، گذاشتن کاما در انتهای بند وابسته اختیاری است."
     ],
-    "answer": "woke / woke",
-    "explanation": "هر دو رخداد گذشتهٔ ساده‌اند: wake–woke–woken. Woken تنها به عنوان اسم مفعول در perfect یا مجهول می‌آید."
+    "answer": "تمامی ۵ حرف ربط وابسته‌ساز SWABI درون فهرست ۱۰گانه AAAWWUBBIS قرار دارند و هر دو در صورت آغاز جمله با بند وابسته، نیازمند کاما در پایان آن بند هستند.",
+    "explanation": "یادیار SWABI شامل Since, When, After, Because, If است که همگی در فهرست ده‌گانه AAAWWUBBIS (As, Although, After, While, When, Until, Because, Before, If, Since) حضور دارند. در هر دو الگو، قرار گرفتن این واژگان در آغاز جمله (شروع جمله با بند وابسته) وجود کاما را در پایان بند وابسته الزامی می‌کند."
   },
   {
     "id": 18,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "کدام جمله به‌درستی از «ضربه زدن» و «شکست دادن» استفاده می‌کند؟",
+    "question": "در جملهٔ «Before the trial began, all samples were labeled» از کارت ۳، چرا استفاده از ویرگول پس از واژهٔ «began» الزامی است و تکرار «AAAWWUBBIS» در این کارت بر چه نکته‌ای تأکید دارد؟",
     "options": [
-      "They beat the champions, and the record has been beaten.",
-      "They beaten the champions, and the record has been beat.",
-      "They beat the champions, and the record has been beat.",
-      "They beat the champions, and the record was beat."
+      "زیرا بند وابسته با واژهٔ Before در آغاز جمله آمده است؛ تکرار این الگو بر کاربرد آن در آغاز جملات پژوهشی و علمی تأکید دارد.",
+      "زیرا واژهٔ Before یک قید ربطی انتقالی است؛ تکرار این الگو بر حذف بند مستقل در متون آزمایشگاهی تأکید دارد.",
+      "زیرا دو بند مستقل هم‌پایه به یکدیگر متصل شده‌اند؛ تکرار این الگو بر جایگزینی ویرگول با سمی‌کالن تأکید دارد.",
+      "زیرا فاعل جمله جمع (all samples) است؛ تکرار این الگو بر مطابقت فعل و فاعل در زمان گذشته تأکید دارد."
     ],
-    "answer": "They beat the champions, and the record has been beaten.",
-    "explanation": "گذشتهٔ سادهٔ beat همچنان beat است؛ اما اسم مفعول beaten است. در perfect مجهول، has been beaten لازم است."
+    "answer": "زیرا بند وابسته با واژهٔ Before در آغاز جمله آمده است؛ تکرار این الگو بر کاربرد آن در آغاز جملات پژوهشی و علمی تأکید دارد.",
+    "explanation": "طبق یادداشت item_3_3 و item_3_7، قرار گرفتن واژگان AAAWWUBBIS (مانند Before) در آغاز جمله نشان‌دهنده شروع بند وابسته و لزوم کاما در پایان آن است، و تکرار این الگو در متن منبع بر کاربرد آن در آغاز جملات پژوهشی و علمی تأکید دارد."
   },
   {
     "id": 19,
     "level": "hard",
-    "type": "multiple_choice",
-    "question": "کدام جمله دربارهٔ فعل read درست است؟",
-    "options": [
-      "I read it yesterday and have read it twice since.",
-      "I read it yesterday and have readed it twice since.",
-      "I have read it yesterday and read it twice since.",
-      "I red it yesterday and have read it twice since."
-    ],
-    "answer": "I read it yesterday and have read it twice since.",
-    "explanation": "نوشتار هر سه شکل read یکسان است، اما گذشته و اسم مفعول با تلفظ /red/ هستند. در جملهٔ نخست، yesterday با گذشتهٔ ساده و since با حال کامل هماهنگ است."
+    "type": "fill_blank",
+    "question": "در یادیار حروف ربط وابسته‌ساز ده‌گانه «AAAWWUBBIS»، سه حرف A ابتدایی به ترتیب نمایندهٔ واژگان _____، _____ و _____ هستند.",
+    "options": [],
+    "answer": "As / Although / After",
+    "explanation": "بر اساس کارت ۳، اجزای یادیار AAAWWUBBIS به ترتیب عبارت‌اند از: As · Although · After · While · When · Until · Because · Before · If · Since."
   },
   {
     "id": 20,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "کدام گزینه تفاوت‌های choose و freeze را درست حفظ می‌کند؟",
+    "question": "کدام جملهٔ زیر به دلیل خطا در تشخیص نوع حرف ربط (هم‌پایه در برابر وابسته‌ساز) دچار اشکال نقطه‌گذاری شده است؟",
     "options": [
-      "chose/chosen و froze/frozen",
-      "chose/chose و froze/froze",
-      "chosen/chose و frozen/froze",
-      "choosed/chosen و freezed/frozen"
+      "Although it was late; we continued working.",
+      "Because it rained, we stayed inside.",
+      "I was tired, yet I finished the report.",
+      "Since you asked, I will explain the rule."
     ],
-    "answer": "chose/chosen و froze/frozen",
-    "explanation": "گذشتهٔ ساده و اسم مفعول این دو یکسان نیستند: choose–chose–chosen و freeze–froze–frozen."
+    "answer": "Although it was late; we continued working.",
+    "explanation": "واژهٔ Although عضو یادیار AAAWWUBBIS (حرف ربط وابسته‌ساز) است و هنگامی که بند وابسته در آغاز جمله قرار می‌گیرد، باید در پایان آن از ویرگول (کاما) استفاده شود نه سمی‌کالن (Although it was late, we continued working). سایر گزینه‌ها از قواعد SWABI و FANBOYS به درستی پیروی کرده‌اند."
   },
   {
     "id": 21,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "گزارش می‌گوید: “The river ___ overnight, and the water has ___ solid.” کدام گزینه درست است؟",
+    "question": "تفاوت بنیادین در الگوی نقطه‌گذاری میان جملات ساخته‌شده با یادیار «THAMOS» و جملات آغازشده با یادیار «WABBITS» کدام است؟",
     "options": [
-      "froze / frozen",
-      "frozen / froze",
-      "froze / froze",
-      "freeze / frozen"
+      "در THAMOS قید ربطی میان دو جمله کامل مستقل با سمی‌کالن قبل و کاما بعد از خود می‌نشیند، اما در WABBITS کاما در پایان بند وابستهٔ آغازین قرار می‌گیرد.",
+      "در THAMOS پیش از قید ربطی تنها یک ویرگول قرار می‌گیرد، در حالی که در WABBITS سمی‌کالن پیش از حرف ربط الزامی است.",
+      "در WABBITS بلافاصله بعد از حرف ربط وابسته‌ساز کاما گذاشته می‌شود، اما در THAMOS هیچ‌گونه علامت نقطه‌گذاری به کار نمی‌رود.",
+      "هر دو یادیار برای اتصال دو بند وابسته به کار می‌روند و در میانهٔ جمله نیازمند دو ویرگول در طرفین واژهٔ ربط هستند."
     ],
-    "answer": "froze / frozen",
-    "explanation": "رخداد نخست در گذشتهٔ ساده froze است؛ پس از has باید اسم مفعول frozen بیاید."
+    "answer": "در THAMOS قید ربطی میان دو جمله کامل مستقل با سمی‌کالن قبل و کاما بعد از خود می‌نشیند، اما در WABBITS کاما در پایان بند وابستهٔ آغازین قرار می‌گیرد.",
+    "explanation": "طبق کارت ۳، THAMOS شامل قیود ربطی و انتقالی (Therefore, However, Also, Meanwhile, Otherwise, Sometimes) است که میان دو جمله کامل مستقل قرار می‌گیرند و الگوی نقطه‌گذاری آن‌ها سمی‌کالن قبل و کاما بعد از قید است (مانند: It was raining; therefore, we stayed home). در مقابل، WABBITS حروف ربط وابسته‌ساز (When, As, Because, Before, If, Though, Since) را شامل می‌شود که با شروع بند وابسته، کاما را در انتهای آن بند می‌طلبند."
   },
   {
     "id": 22,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "کدام جمله برای «او نامه را فرستاد و من آن را دریافت کردم» درست است؟",
+    "question": "در جملهٔ «It was raining; therefore, we stayed home»، اگر بخواهیم ساختار را با حفظ معنا و با استفاده از یکی از اعضای یادیار «WABBITS» بازنویسی کنیم، کدام گزینه از نظر ساختاری و نقطه‌گذاری کاملاً صحیح است؟",
     "options": [
-      "She sent it, and I received it.",
-      "She sended it, and I received it.",
-      "She sent it, and I receiven it.",
-      "She send it, and I received it."
+      "Because it was raining, we stayed home.",
+      "Because it was raining; we stayed home.",
+      "Because, it was raining we stayed home.",
+      "It was raining; because, we stayed home."
     ],
-    "answer": "She sent it, and I received it.",
-    "explanation": "send در گذشته sent می‌شود؛ شکل آن با اسم مفعول نیز یکی است. فعل دوم با قاعدهٔ معمول ساخته شده است."
+    "answer": "Because it was raining, we stayed home.",
+    "explanation": "واژهٔ therefore در THAMOS برای اتصال دو جمله مستقل با سمی‌کالن و کاما به کار رفته است. با جایگزینی آن با Because (عضو WABBITS)، جمله اول به بند وابسته تبدیل می‌شود؛ بنابراین باید در آغاز جمله قرار گرفته و در پایان بند وابسته با یک کاما از بند مستقل جدا شود. استفاده از سمی‌کالن (گزینه‌های «Because it was raining; we stayed home.» و «It was raining; because, we stayed home.») یا گذاشتن کاما بلافاصله پس از Because (گزینه «Because, it was raining we stayed home.») خطای نقطه‌گذاری است."
   },
   {
     "id": 23,
     "level": "hard",
-    "type": "multiple_choice",
-    "question": "در کدام گزینه هر سه صورت فعل «سقوط کردن» به ترتیب پایه، گذشته، اسم مفعول آمده‌اند؟",
-    "options": [
-      "fall–fell–fallen",
-      "fall–fallen–fell",
-      "fell–fall–fallen",
-      "fall–fell–fell"
-    ],
-    "answer": "fall–fell–fallen",
-    "explanation": "fall فعل پایه است، fell گذشتهٔ ساده و fallen اسم مفعول؛ جابه‌جایی دو صورت آخر خطای رایج است."
+    "type": "fill_blank",
+    "question": "در یادیار جامع «A WHITE BUS»، حرف H نمایندهٔ واژهٔ _____ و حرف U نمایندهٔ واژهٔ _____ است که برای تقویت تنوع ساختاری جملات و جلوگیری از یکنواختی پاراگراف به کار می‌روند.",
+    "options": [],
+    "answer": "However / Unless",
+    "explanation": "اجزای یادیار A WHITE BUS عبارت‌اند از: Although · Which/Where/When · However · If · Though · Even though · Because · Unless · Since. بنابراین حرف H متناظر با However و حرف U متناظر با Unless است."
   },
   {
     "id": 24,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "کدام گزینه «ترک کردن» را درست در گذشتهٔ ساده و «از دست دادن» را درست پس از have می‌آورد؟",
+    "question": "کدام مقایسه میان دو یادیار «WABBITS» و «A WHITE BUS» بر اساس داده‌های کارت ۳ کاملاً دقیق است؟",
     "options": [
-      "He left early and has lost his key.",
-      "He leaved early and has lost his key.",
-      "He left early and has lose his key.",
-      "He left early and has losed his key."
+      "واژگان When, Because, If, Though و Since در هر دو یادیار مشترک‌اند، اما Unless و Even though تنها در A WHITE BUS حضور دارند.",
+      "واژهٔ Before در A WHITE BUS وجود دارد، در حالی که این واژه از فهرست WABBITS حذف شده است.",
+      "یادیار WABBITS برای اتصال دو جمله مستقل با سمی‌کالن طراحی شده، اما A WHITE BUS مخصوص بندهای هم‌پایه است.",
+      "هر دو یادیار دقیقاً تعداد برابری از حروف ربط وابسته‌ساز را پوشش می‌دهند و تنها در ترتیب حروف تفاوت دارند."
     ],
-    "answer": "He left early and has lost his key.",
-    "explanation": "leave–left–left و lose–lost–lost؛ قید زمانی رخداد اول گذشتهٔ ساده می‌خواهد و have پیش از اسم مفعول lost می‌آید."
+    "answer": "واژگان When, Because, If, Though و Since در هر دو یادیار مشترک‌اند، اما Unless و Even though تنها در A WHITE BUS حضور دارند.",
+    "explanation": "با تطبیق اجزای WABBITS (When, As, Because, Before, If, Though, Since) و A WHITE BUS (Although, Which/Where/When, However, If, Though, Even though, Because, Unless, Since)، پنج واژهٔ When, Because, If, Though و Since مشترک هستند؛ اما Unless و Even though مختص فهرست جامع‌تر A WHITE BUS هستند. گزینه «واژهٔ Before در A WHITE BUS وجود دارد، در حالی که این واژه از فهرست WABBITS حذف شده است.» برعکس است زیرا Before در WABBITS هست و در A WHITE BUS نیست."
   },
   {
     "id": 25,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "کدام جمله صورت درست «یاد گرفتن» را طبق الگوی کارت نشان می‌دهد؟",
+    "question": "کدام خطای املایی یا آوایی در جملات زیر، با بهره‌گیری از یادیارهای کارت ۴ قابل شناسایی و اصلاح است و تشخیص آن دقیقاً مطابق با قواعد ذکرشده است؟",
     "options": [
-      "She learnt the rule and has learnt it well.",
-      "She learn the rule and has learnt it well.",
-      "She learnt the rule and has learn it well.",
-      "She learned the rule and has learn it well."
+      "در واژهٔ «Antartic»، حرف c پیش از t جا افتاده است که با عبارت «there is an arc in the Antarctic» اصلاح می‌شود.",
+      "در واژهٔ «Wensday»، حرف d میان n و e حذف شده است که با عبارت «WE Do Not Eat Soup DAY» اصلاح می‌شود.",
+      "در واژهٔ «adress»، حرف s پایانی تکرار نشده است که با عبارت «add your address» اصلاح می‌شود.",
+      "در واژهٔ «becaus»، به دلیل شباهت آوایی با «claws»، حرف w پیش از s حذف شده است."
     ],
-    "answer": "She learnt the rule and has learnt it well.",
-    "explanation": "در دادهٔ کارت، شکل بریتانیایی learnt هم برای گذشته و هم اسم مفعول ثبت شده است. learned نیز گونهٔ رایج دیگری است، اما انتخاب‌های دیگر در فعل کمکی نادرست‌اند."
+    "answer": "در واژهٔ «Antartic»، حرف c پیش از t جا افتاده است که با عبارت «there is an arc in the Antarctic» اصلاح می‌شود.",
+    "explanation": "مطابق کارت ۴، عبارت «there is an arc in the Antarctic» یادآور وجود ترکیب arc در میانهٔ کلمه و جلوگیری از جا افتادن حرف c پیش از t است. گزینه «در واژهٔ «Wensday»، حرف d میان n و e حذف شده است که با عبارت «WE Do Not Eat Soup DAY» اصلاح می‌شود.» نادرست است زیرا در Wednesday حرف ناخوانای d میان e و n (در بخش Do از WE Do Not Eat Soup DAY) قرار دارد نه میان n و e؛ گزینه «در واژهٔ «adress»، حرف s پایانی تکرار نشده است که با عبارت «add your address» اصلاح می‌شود.» نادرست است زیرا add در «add your address» ناظر بر دو حرف d است نه s؛ و گزینه «در واژهٔ «becaus»، به دلیل شباهت آوایی با «claws»، حرف w پیش از s حذف شده است.» نادرست است زیرا becaus یک غلط املایی رایج نیست و اصلاح becaus به because با یادیار «Big Elephants Can Always Understand Small Elephants» یا مشابه آن انجام می‌شود، نه با «claws»."
   },
   {
     "id": 26,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "کدام جفت جمله برای «آغاز کردن» درست است؟",
+    "question": "در عبارت اسمی زیر، کدام گزینه ترتیب صفت‌ها را دقیقاً مطابق الگوی DOSASCOMP حفظ کرده است؟",
     "options": [
-      "The show began late; it has begun now.",
-      "The show begun late; it has began now.",
-      "The show began late; it has began now.",
-      "The show begin late; it has begun now."
+      "a charming little old oval green Venetian glass serving dish",
+      "a charming little old green oval Venetian glass serving dish",
+      "a charming old little oval green Venetian glass serving dish",
+      "a charming little oval old green Venetian glass serving dish"
     ],
-    "answer": "The show began late; it has begun now.",
-    "explanation": "begin–began–begun: گذشتهٔ ساده began است و پس از has اسم مفعول begun می‌آید."
+    "answer": "a charming little old oval green Venetian glass serving dish",
+    "explanation": "ترتیب صحیح DOSASCOMP در این عبارت چنین است: charming = Opinion، little = Size، old = Age، oval = Shape، green = Color، Venetian = Origin، glass = Material، serving = Purpose و dish = Noun. در گزینه دوم Color پیش از Shape آمده، در گزینه سوم Age پیش از Size قرار گرفته و در گزینه چهارم Shape پیش از Age نشسته است؛ هر سه، ترتیب استاندارد را نقض می‌کنند."
   },
   {
     "id": 27,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "کدام عبارت برای «آن‌ها از پل گذشتند، اما پیش‌تر از رودخانه عبور کرده بودند» درست است؟",
+    "question": "در کدام گزینه تنها مرز Purpose و Material در الگوی DOSASCOMP جابه‌جا شده و سایر جایگاه‌ها درست مانده‌اند؟",
     "options": [
-      "They swam the bridge and had swum the river.",
-      "They swam across the bridge and had swum the river.",
-      "They swum across the bridge and had swam the river.",
-      "They swim across the bridge and had swum the river."
+      "a lovely large old oval blue Chinese silk ceremonial banner",
+      "a lovely large old oval blue Chinese ceremonial silk banner",
+      "a lovely large old oval blue silk Chinese ceremonial banner",
+      "a lovely old large oval blue Chinese silk ceremonial banner"
     ],
-    "answer": "They swam across the bridge and had swum the river.",
-    "explanation": "swim–swam–swum؛ پس از had اسم مفعول swum لازم است. کاربرد معنایی عبور از پل با across بیان می‌شود."
+    "answer": "a lovely large old oval blue Chinese ceremonial silk banner",
+    "explanation": "در گزینه صحیحِ پاسخ، lovely = Opinion، large = Size، old = Age، oval = Shape، blue = Color، Chinese = Origin، silk = Material، ceremonial = Purpose و banner = Noun است. اما در این گزینه ceremonial (Purpose) پیش از silk (Material) آمده و دقیقاً همان مرز Purpose/Material را جابه‌جا کرده است. گزینه اول ترتیب کامل درست است، گزینه سوم Material را پیش از Origin آورده و گزینه چهارم Age را پیش از Size قرار داده است."
   },
   {
     "id": 28,
     "level": "hard",
     "type": "fill_blank",
-    "question": "گذشتهٔ سادهٔ فعل wind به معنی «کوک کردن» را بنویسید: “Yesterday, Maya ___ the clock.”",
+    "question": "در الگوی DOSASCOMP، جایگاه صفت Purpose همواره پس از _____ و پیش از _____ قرار می‌گیرد.",
     "options": [],
-    "answer": "wound",
-    "explanation": "wind در این معنا فعل بی‌قاعده است و گذشته‌اش wound است؛ املای آن با اسم wound یکی است، اما معنی و تلفظ فرق می‌کند."
+    "answer": "Material (جنس) / Noun (اسم)",
+    "explanation": "در ترتیب DOSASCOMP، حرف P مربوط به Purpose است که پس از M یعنی Material و بلافاصله پیش از اسم اصلی جمله می‌آید؛ مانند serving در عبارت a ... glass serving dish که پس از glass (Material) و پیش از dish (Noun) قرار گرفته است."
   },
   {
     "id": 29,
     "level": "hard",
-    "type": "fill_blank",
-    "question": "در “The report has ___ three possible causes”، اسم مفعول seek را بنویسید.",
-    "options": [],
-    "answer": "sought",
-    "explanation": "seek–sought–sought؛ پس از has باید شکل سوم بیاید، نه گذشتهٔ ساده‌ای متفاوت."
+    "type": "multiple_choice",
+    "question": "در ساخت پرسش با الگوی QUASM، اگر واژهٔ پرسشی خودش نقش فاعل جمله را داشته باشد، کدام ساختار استاندارد است؟",
+    "options": [
+      "Who did call you yesterday?",
+      "Who called you yesterday?",
+      "Who did called you yesterday?",
+      "Whom called you yesterday?"
+    ],
+    "answer": "Who called you yesterday?",
+    "explanation": "وقتی واژهٔ پرسشی مانند Who خودش فاعل جمله باشد، نیازی به فعل کمکی do/does/did و وارونگی QUASM نیست؛ بنابراین جمله به صورت Who called you yesterday? ساخته می‌شود. گزینه اول فعل کمکی را بی‌دلیل افزوده، گزینه سوم هم فعل کمکی و هم فعل اصلی را گذشته آورده و گزینه چهارم نقش فاعلی Who را با Whom مفعولی اشتباه گرفته است."
   },
   {
     "id": 30,
     "level": "hard",
-    "type": "fill_blank",
-    "question": "جای خالی را با اسم مفعول مناسب پر کنید: “The guests had ___ before the storm began.” (go)",
-    "options": [],
-    "answer": "gone",
-    "explanation": "go–went–gone؛ پس از had در گذشتهٔ کامل، gone می‌آید."
+    "type": "multiple_choice",
+    "question": "کدام پرسش منفی با کلمات پرسشی، از نظر ترتیب QUASM و شکل فعل کاملاً درست است؟",
+    "options": [
+      "Why did not she answer the question?",
+      "Why she didn't answer the question?",
+      "Why didn't she answer the question?",
+      "Why didn't she answered the question?"
+    ],
+    "answer": "Why didn't she answer the question?",
+    "explanation": "در QUASM ابتدا واژهٔ پرسشی (Why)، سپس فعل کمکی منفی‌شده (didn't)، بعد فاعل (she) و در پایان فعل اصلی به شکل ساده (answer) می‌آید. گزینه اول ترتیب did not she را نادرست آورده، گزینه دوم جای فاعل و فعل کمکی را جابه‌جا کرده و گزینه چهارم فعل اصلی را پس از did به صورت گذشته answered آورده است."
   },
   {
     "id": 31,
     "level": "hard",
     "type": "fill_blank",
-    "question": "در “She ___ the table with a cloth before dinner”، گذشتهٔ سادهٔ spread را بنویسید.",
+    "question": "در جملهٔ «She has never visited the museum»، قید تکرار never در الگوی SAVOMPT میان _____ و _____ قرار گرفته است.",
     "options": [],
-    "answer": "spread",
-    "explanation": "spread از الگوی A–A–A پیروی می‌کند؛ نوشتار گذشته نیز spread است، هرچند تلفظ گذشته متفاوت است."
+    "answer": "has (فعل کمکی) / visited (فعل اصلی)",
+    "explanation": "در ساختار SAVOMPT، قید تکرار میان فاعل و فعل اصلی قرار می‌گیرد. هنگامی که فعل جمله دارای فعل کمکی است، این قید در عمل میان فعل کمکی has و فعل اصلی visited می‌نشیند؛ بنابراین جایگاه never در این جمله صحیح است."
   },
   {
     "id": 32,
     "level": "hard",
-    "type": "fill_blank",
-    "question": "صورت سوم فعل lie به معنی «دراز کشیدن» چیست؟",
-    "options": [],
-    "answer": "lain",
-    "explanation": "سه صورت lie در این معنا lie–lay–lain است؛ آن را با lay–laid–laid به معنی گذاشتن اشتباه نکنید."
+    "type": "multiple_choice",
+    "question": "در جملهٔ «She left before dawn, before anyone could object»، واژهٔ before در بخش «before dawn» از نظر نقش دستوری در یادیار PAVPANIC چه طبقه‌ای دارد؟",
+    "options": [
+      "Preposition (حرف اضافه)",
+      "Conjunction (حرف ربط)",
+      "Adverb (قید)",
+      "Interjection (صوت)"
+    ],
+    "answer": "Preposition (حرف اضافه)",
+    "explanation": "در «before dawn» واژهٔ before پیش از یک گروه اسمی (dawn) آمده و حرف اضافه است. اما در «before anyone could object» یک بند کامل پس از before قرار گرفته و before نقش حرف ربط (Conjunction) دارد. بنابراین در بخش نخست، طبقهٔ دستوری Preposition است."
   },
   {
     "id": 33,
     "level": "hard",
-    "type": "fill_blank",
-    "question": "در “He has ___ the parcel on the chair”، اسم مفعول lay به معنی «گذاشتن» را بنویسید.",
-    "options": [],
-    "answer": "laid",
-    "explanation": "lay–laid–laid؛ برخلاف lie به معنی دراز کشیدن، اسم مفعول این فعل laid است."
+    "type": "multiple_choice",
+    "question": "کدام جمله در استفاده از حرف ربط هم‌پایه Nor و الگوی نقطه‌گذاری FANBOYS کاملاً استاندارد است؟",
+    "options": [
+      "She didn’t call, nor did she write.",
+      "She didn’t call nor she wrote.",
+      "She didn’t call, nor she did write.",
+      "She didn’t call; nor did she wrote."
+    ],
+    "answer": "She didn’t call, nor did she write.",
+    "explanation": "Nor از اعضای FANBOYS است و هنگام پیوند دو بند مستقل، پیش از آن کاما می‌آید. همچنین Nor در آغاز بند دوم موجب وارونگی فعل کمکی می‌شود: nor did she write. گزینه دوم کاما و وارونگی را ندارد، گزینه سوم وارونگی did she را رعایت نکرده و گزینه چهارم پس از did فعل اصلی را به اشتباه گذشته (wrote) آورده است."
   },
   {
     "id": 34,
     "level": "hard",
-    "type": "fill_blank",
-    "question": "جای خالی: “The mechanic has ___ the broken part.” (replace with the past participle of take)",
-    "options": [],
-    "answer": "taken",
-    "explanation": "take–took–taken؛ پس از has شکل سوم taken لازم است، نه took."
+    "type": "multiple_choice",
+    "question": "اگر بند وابستهٔ آغازشده با Although پس از بند مستقل بیاید، کدام نگارش از نظر نقطه‌گذاری استاندارد است؟",
+    "options": [
+      "We continued working although it was late.",
+      "We continued working, although it was late.",
+      "We continued working; although it was late.",
+      "We continued working although, it was late."
+    ],
+    "answer": "We continued working although it was late.",
+    "explanation": "وقتی بند وابسته (Although it was late) پس از بند مستقل قرار می‌گیرد، معمولاً نیازی به کاما پیش از Although نیست. اگر بند وابسته در آغاز جمله بیاید، کاما در پایان آن لازم است: Although it was late, we continued working. گزینه‌های دوم و سوم علامت‌گذاری اضافی یا نادرست دارند و گزینه چهارم کاما را پس از Although گذاشته است."
   },
   {
     "id": 35,
     "level": "hard",
     "type": "fill_blank",
-    "question": "اسم مفعول فعل beat را در “The team has ___ its rival twice” بنویسید.",
+    "question": "در الگوی نقطه‌گذاری THAMOS، وقتی قید ربطی «otherwise» میان دو جملهٔ کامل مستقل قرار می‌گیرد، پیش از آن باید _____ و پس از آن باید _____ گذاشته شود.",
     "options": [],
-    "answer": "beaten",
-    "explanation": "صورت پایه و گذشتهٔ ساده beat هستند، اما اسم مفعول beaten است؛ همین تفاوت دام اصلی است."
+    "answer": "سمی‌کالن (;) / کاما (,)",
+    "explanation": "THAMOS شامل قیود ربطی و انتقالی مانند therefore, however, otherwise است. الگوی استاندارد آن میان دو جملهٔ کامل مستقل چنین است: جملهٔ اول؛ قید ربطی، جملهٔ دوم. بنابراین پیش از otherwise سمی‌کالن و پس از آن کاما قرار می‌گیرد."
   },
   {
     "id": 36,
     "level": "hard",
     "type": "fill_blank",
-    "question": "در “The note was ___ in the wrong drawer”، اسم مفعول hide را بنویسید.",
+    "question": "در یادیار «WE Do Not Eat Soup DAY» برای املای Wednesday، حرف d موجود در بخش «_____» نمایندهٔ حرف ناخواناست، در حالی که حرف d موجود در بخش «_____» در تلفظ /ˈwɛnz.deɪ/ شنیده می‌شود.",
     "options": [],
-    "answer": "hidden",
-    "explanation": "hide–hid–hidden؛ در ساخت مجهول was + شکل سوم، hidden لازم است."
+    "answer": "Do / DAY",
+    "explanation": "واژهٔ Wednesday به صورت W-E-D-N-E-S-D-A-Y نوشته می‌شود و دو حرف d دارد. d اول (در بخش «Do» از عبارت یادیار) ناخواناست و در تلفظ حذف می‌شود، اما d دوم (در بخش «DAY») بخشی از هجای پایانی /deɪ/ است و تلفظ می‌شود. توجه به این تمایز، خطای رایج حذف یا جابه‌جایی d را رفع می‌کند."
   },
   {
     "id": 37,
     "level": "hard",
-    "type": "fill_blank",
-    "question": "فعل read را در “I have ___ this chapter already” با املای درست کامل کنید.",
-    "options": [],
-    "answer": "read",
-    "explanation": "نوشتار شکل پایه، گذشته و اسم مفعول یکسان است. در این جمله تلفظ /red/ و نقش اسم مفعول دارد."
+    "type": "multiple_choice",
+    "question": "اگر در یادیار «add your address» بخش «add» حذف شود، کدام ویژگی املایی واژهٔ address از دست می‌رود؟",
+    "options": [
+      "یادآوری وجود دو حرف d در address",
+      "یادآوری وجود دو حرف s در address",
+      "یادآوری حرف a در ابتدای address",
+      "یادآوری حرف r در میانهٔ address"
+    ],
+    "answer": "یادآوری وجود دو حرف d در address",
+    "explanation": "طبق کارت ۴، واژهٔ add در عبارت «add your address» به طور خاص نمایندهٔ دو حرف d در address است؛ بنابراین با حذف آن، خطر نگارش نادرست adress (با یک d) افزایش می‌یابد. دو حرف s در خودِ واژهٔ address که در عبارت آمده قابل مشاهده است و به add وابسته نیست؛ گزینه‌های سوم و چهارم نیز هیچ پشتوانه‌ای در یادیار ندارند."
   },
   {
     "id": 38,
     "level": "hard",
-    "type": "fill_blank",
-    "question": "در “The bottle ___ during transport”، گذشتهٔ سادهٔ break را بنویسید.",
-    "options": [],
-    "answer": "broke",
-    "explanation": "break–broke–broken؛ چون جمله گذشتهٔ ساده و معلوم است، broke درست است؛ broken شکل سوم است."
+    "type": "multiple_choice",
+    "question": "در جملهٔ «The medication had an immediate _____ on her recovery»، جای خالی را با کدام واژه و بر اساس کدام بخش از یادیار RAVEN باید پر کرد؟",
+    "options": [
+      "effect — زیرا پس از حرف تعریف an و صفت immediate، جایگاه اسم است و RAVEN اسم را با E (Effect) مشخص می‌کند.",
+      "affect — زیرا پس از had فعل اصلی جمله می‌آید و RAVEN فعل را با A (Affect) نشان می‌دهد.",
+      "effect — زیرا RAVEN فعل را با E و اسم را با A مشخص می‌کند.",
+      "affect — زیرا an immediate پیش از فعل قرار می‌گیرد و ساختار جمله فعل می‌طلبد."
+    ],
+    "answer": "effect — زیرا پس از حرف تعریف an و صفت immediate، جایگاه اسم است و RAVEN اسم را با E (Effect) مشخص می‌کند.",
+    "explanation": "در ساختار «had an immediate ___»، پس از حرف تعریف an و صفت immediate تنها یک اسم می‌تواند بنشیند. یادیار RAVEN صراحتاً می‌گوید Affect = Verb (با A) و Effect = Noun (با E)؛ بنابراین effect درست است. گزینه‌های دوم و چهارم به اشتباه affect را فعل فرض کرده‌اند و گزینه سوم جای A و E را در توضیح RAVEN برعکس کرده است."
   },
   {
     "id": 39,
     "level": "hard",
-    "type": "fill_blank",
-    "question": "اسم مفعول grow را در “The seedlings have ___ quickly” بنویسید.",
-    "options": [],
-    "answer": "grown",
-    "explanation": "grow–grew–grown؛ با have اسم مفعول grown می‌آید."
+    "type": "multiple_choice",
+    "question": "طبق یادیار i-before-e، کدام واژه با وجود نداشتن حرف C پیش از خود و نداشتن صدای /eɪ/، به عنوان استثنای این قاعده شناخته می‌شود؟",
+    "options": [
+      "weird",
+      "believe",
+      "receive",
+      "neighbor"
+    ],
+    "answer": "weird",
+    "explanation": "قاعدهٔ i-before-e می‌گوید i پیش از e می‌آید، مگر پس از c یا هنگامی که صدا /eɪ/ باشد (مانند neighbor و weigh). واژهٔ weird نه c پیش از خود دارد و نه /eɪ/ تلفظ می‌شود، اما به صورت ei نوشته می‌شود و در یادداشت کارت ۵ صراحتاً به عنوان استثنا ذکر شده است. believe از قاعده تبعیت می‌کند، receive به دلیل قرار گرفتن پس از c استثناست (نه به خاطر نداشتن c) و neighbor به دلیل صدای /eɪ/ از قاعده مستثناست، نه مستقل از آن."
   },
   {
     "id": 40,
     "level": "hard",
-    "type": "fill_blank",
-    "question": "کدام شکل در “The suspect ___ the evidence last night” جای خالی را پر می‌کند؟ (steal)",
-    "options": [],
-    "answer": "stole",
-    "explanation": "steal–stole–stolen؛ قید last night نشان‌دهندهٔ گذشتهٔ ساده است، پس stole لازم است."
+    "type": "multiple_choice",
+    "question": "جای خالی‌های جملهٔ «_____ going to bring _____ own books over _____.» را به ترتیب و مطابق یادیار There/Their/They're کدام گزینه پر می‌کند؟",
+    "options": [
+      "They're / their / there",
+      "Their / they're / there",
+      "There / their / they're",
+      "They're / there / their"
+    ],
+    "answer": "They're / their / there",
+    "explanation": "جای خالی اول به فاعل و فعل ربطی نیاز دارد (They're = they are going to bring)، جای خالی دوم صفت ملکی پیش از own books است (their = مالکیت؛ heir in their)، و جای خالی سوم قید مکان پس از over است (there = مکان؛ here in there). گزینه‌های دیگر یا کوتاه‌شده را در جایگاه ملکی گذاشته‌اند یا قید مکان را به جای صفت ملکی به کار برده‌اند."
   },
   {
     "id": 41,
     "level": "hard",
-    "type": "fill_blank",
-    "question": "در “The evidence was ___ from the office”، اسم مفعول steal را بنویسید.",
-    "options": [],
-    "answer": "stolen",
-    "explanation": "برای مجهول باید be + اسم مفعول به کار رود؛ steal–stole–stolen، پس stolen پاسخ است."
+    "type": "multiple_choice",
+    "question": "در جملهٔ «After the long march, the soldiers crossed the _____ and later enjoyed a sweet _____ at camp»، جای خالی‌ها به ترتیب با کدام املای واژه پر می‌شوند و چرا؟",
+    "options": [
+      "desert / dessert — زیرا بیابان با یک s و دسر با دو s نوشته می‌شود.",
+      "dessert / desert — زیرا دسر با یک s و بیابان با دو s نوشته می‌شود.",
+      "desert / desert — زیرا هر دو واژه به یک شکل نوشته می‌شوند و تفاوت تنها در تلفظ است.",
+      "dessert / dessert — زیرا یادیار «ss = Strawberry Shortcake» برای هر دو معنا کاربرد دارد."
+    ],
+    "answer": "desert / dessert — زیرا بیابان با یک s و دسر با دو s نوشته می‌شود.",
+    "explanation": "طبق کارت ۵، واژهٔ desert (بیابان یا رها کردن) با یک s و واژهٔ dessert (دسر) با دو s نوشته می‌شود؛ یادیار «ss = Strawberry Shortcake / Sweet Stuff / Seconds» صرفاً به واژهٔ دسر (dessert) مربوط است نه بیابان. بنابراین در جمله، «crossed the desert» (بیابان) و «a sweet dessert» (دسر) صحیح است. گزینه‌های دوم و سوم جای دو واژه را جابه‌جا یا یکی فرض کرده‌اند و گزینه چهارم کاربرد یادیار ss را نادرست به بیابان تعمیم داده است."
   },
   {
     "id": 42,
     "level": "hard",
-    "type": "fill_blank",
-    "question": "شکل گذشتهٔ سادهٔ فعل lead را بنویسید: “She ___ the group through the forest.”",
-    "options": [],
-    "answer": "led",
-    "explanation": "lead–led–led؛ تلفظ و املای led را با اسم lead یا صورت پایه lead اشتباه نگیرید."
+    "type": "multiple_choice",
+    "question": "در جملهٔ «The school _____ reminded students that honesty is a core _____»، دو جای خالی به ترتیب با کدام واژه پر می‌شوند و بر اساس کدام یادیار؟",
+    "options": [
+      "principal / principle — زیرا Principal is your pal (مدیر) و Principle is a rule (قاعده).",
+      "principle / principal — زیرا Principle به معنای مدیر و Principal به معنای قاعده است.",
+      "principal / principal — زیرا هر دو جایگاه به مدیر مدرسه اشاره دارند.",
+      "principle / principle — زیرا هر دو جایگاه به قاعدهٔ اخلاقی اشاره دارند."
+    ],
+    "answer": "principal / principle — زیرا Principal is your pal (مدیر) و Principle is a rule (قاعده).",
+    "explanation": "یادیار کارت ۵ صراحتاً Principal را با pal (دوست/همراه) به معنای مدیر یا اصل سرمایه و Principle را با rule به معنای قاعده و اصل اخلاقی پیوند می‌دهد. در جمله، جایگاه نخست به شخص مدیر مدرسه (principal) و جایگاه دوم به قاعدهٔ اخلاقی (principle) اشاره دارد. گزینه دوم معنای دو واژه را جابه‌جا کرده و گزینه‌های سوم و چهارم یکی از دو معنا را در هر دو جایگاه تکرار کرده‌اند."
   },
   {
     "id": 43,
     "level": "hard",
-    "type": "fill_blank",
-    "question": "در “They had ___ all the supplies before the trip”، اسم مفعول eat را بنویسید.",
-    "options": [],
-    "answer": "eaten",
-    "explanation": "eat–ate–eaten؛ وجود had گذشتهٔ کامل می‌سازد و eaten لازم است."
+    "type": "multiple_choice",
+    "question": "طبق یادیار MINTS، در کدام جمله همهٔ حروف بزرگ‌نویسی‌ها الزامی و منطبق با قاعده است؟",
+    "options": [
+      "Last Monday, I met Professor Smith.",
+      "Last monday, I met professor smith.",
+      "Last Monday, I Met professor Smith.",
+      "Last Monday, i met Professor smith."
+    ],
+    "answer": "Last Monday, I met Professor Smith.",
+    "explanation": "در گزینه صحیح: Last در آغاز جمله (S = Start of sentence)، Monday به عنوان روز (M = Months/Days)، I به عنوان ضمیر متکلم (I)، Professor Smith به عنوان عنوان و نام (T = Titles، N = Names) همگی با حرف بزرگ آمده‌اند. گزینه دوم monday، professor و smith را با حرف کوچک نوشته، گزینه سوم Met را بی‌دلیل بزرگ کرده و professor را کوچک نوشته، و گزینه چهارم i و smith را نادرست کوچک نگه داشته است."
   },
   {
     "id": 44,
     "level": "hard",
-    "type": "fill_blank",
-    "question": "جای خالی: “The branch ___ under the weight.” (گذشتهٔ سادهٔ bend)",
-    "options": [],
-    "answer": "bent",
-    "explanation": "bend–bent–bent؛ گذشته و اسم مفعول یکسان‌اند و در این جمله گذشتهٔ ساده نیاز است."
+    "type": "multiple_choice",
+    "question": "طبق یادیار PIZZA، کدام جمله نقطه‌گذاری استاندارد آمریکایی را در نقل‌قول مستقیم کاملاً رعایت کرده است؟",
+    "options": [
+      "She said, \"I will come.\"",
+      "She said, \"I will come\".",
+      "She said, \"I will come,\"",
+      "She said \"I will come.\""
+    ],
+    "answer": "She said, \"I will come.\"",
+    "explanation": "PIZZA مخفف Punctuation Inside Quotes Always است؛ یعنی در نگارش آمریکایی نقطه و ویرگول باید داخل گیومه قرار گیرند. در گزینه صحیح، هم کاما پس از said پیش از گیومه آمده و هم نقطه در پایان جمله داخل گیومه نشسته است. گزینه دوم نقطه را بیرون گیومه گذاشته، گزینه سوم جمله را با ویرگول (به جای نقطه) بسته و گزینه چهارم کامای پیش از گیومه را حذف کرده است."
   },
   {
     "id": 45,
     "level": "hard",
     "type": "fill_blank",
-    "question": "در “He has ___ the invitation”، شکل سوم choose را وارد کنید.",
+    "question": "در یادیار TACOS، حرف C نمایندهٔ واژهٔ _____ و حرف S نمایندهٔ واژهٔ _____ است که در پیش‌مطالعهٔ متن و پرسش‌های درک مطلب به کار می‌روند.",
     "options": [],
-    "answer": "chosen",
-    "explanation": "choose–chose–chosen؛ has با اسم مفعول chosen می‌آید، نه با chose."
+    "answer": "Clues / Structure",
+    "explanation": "یادیار TACOS از Title · Author · Clues · Organization · Structure تشکیل شده است. حرف C به Clues (نشانه‌های متنی) و حرف S به Structure (ساختار متن) اشاره دارد. این دو مؤلفه در کنار Title، Author و Organization چارچوب اسکن سریع متن پیش از پاسخ‌دهی را فراهم می‌کنند."
   },
   {
     "id": 46,
     "level": "hard",
-    "type": "fill_blank",
-    "question": "اسم مفعول sow را در “The seeds have been ___ in rows” بنویسید.",
-    "options": [],
-    "answer": "sown",
-    "explanation": "کارت الگوی sowed/sown را ثبت می‌کند؛ پس از have been صورت سوم sown در جملهٔ داده‌شده مناسب است."
+    "type": "multiple_choice",
+    "question": "در یک پاراگراف تحلیلی مبتنی بر الگوی PEEL، اگر نویسنده پس از ارائهٔ شواهد (Evidence) بی‌درنگ به جملهٔ پیوند (Link) برود و تفسیر نکند که شواهد چگونه ادعا را اثبات می‌کنند، کدام جزء PEEL غایب است؟",
+    "options": [
+      "Explanation",
+      "Point",
+      "Evidence",
+      "Link"
+    ],
+    "answer": "Explanation",
+    "explanation": "در الگوی PEEL ترتیب اجزا چنین است: Point (ادعای اصلی) → Evidence (شواهد) → Explanation (تفسیر و چرایی ارتباط شواهد با ادعا) → Link (پیوند دوباره به تز). در سناریوی مطرح‌شده، Point و Evidence و Link هر سه حاضرند، اما تحلیل و تفسیر شواهد حذف شده است؛ بنابراین جزء غایب Explanation است. سایر گزینه‌ها در متن سناریو صراحتاً حاضرند."
   },
   {
     "id": 47,
     "level": "hard",
-    "type": "fill_blank",
-    "question": "شکل سوم get را مطابق کارت (گونهٔ ثبت‌شده) در “She has ___ much better” بنویسید.",
-    "options": [],
-    "answer": "gotten",
-    "explanation": "کارت gotten را صورت سوم و got را گونهٔ جایگزین می‌آورد. پاسخ پیش‌فرض طبق کارت gotten است؛ هر دو در گونه‌های انگلیسی پذیرفته‌اند."
+    "type": "multiple_choice",
+    "question": "دانش‌آموزی در پاسخ به یک سؤال درک مطلب با الگوی RACE، پس از بازگویی سؤال و ارائهٔ پاسخ، تنها نظر شخصی خود را می‌نویسد و هیچ ارجاعی به متن نمی‌دهد. کدام جزء RACE را نقض کرده است؟",
+    "options": [
+      "Cite",
+      "Restate",
+      "Answer",
+      "Explain"
+    ],
+    "answer": "Cite",
+    "explanation": "RACE از Restate (بازگویی سؤال)، Answer (پاسخ)، Cite (استناد به متن یا داده) و Explain (تبیین ارتباط) تشکیل شده است. در سناریو، Restate و Answer انجام شده‌اند، اما دانش‌آموز به جای استناد به متن، نظر شخصی نوشته است؛ بنابراین جزء Cite نقض شده است. Explain نیز ناظر بر تبیین ارتباط پاسخ با متن است، اما نقض اصلی نبود استناد متنی است."
   },
   {
     "id": 48,
     "level": "hard",
-    "type": "fill_blank",
-    "question": "در “The parcel was ___ to the wrong address”، اسم مفعول send را بنویسید.",
-    "options": [],
-    "answer": "sent",
-    "explanation": "send–sent–sent؛ ساخت مجهول گذشته به was + اسم مفعول نیاز دارد و sent هر دو صورت گذشته و سوم است."
+    "type": "multiple_choice",
+    "question": "در الگوی OREO، تفاوت اساسی بخش پایانی با بخش آغازین چیست؟",
+    "options": [
+      "بخش پایانی همان Opinion است که با بیانی متفاوت و پس از ارائهٔ دلیل و مثال تکرار می‌شود.",
+      "بخش پایانی یک Example تازه و مستقل از مثال پیشین است.",
+      "بخش پایانی یک Reason جدید است که در آغاز ذکر نشده بود.",
+      "بخش پایانی تعریف لغوی واژهٔ کلیدی متن است."
+    ],
+    "answer": "بخش پایانی همان Opinion است که با بیانی متفاوت و پس از ارائهٔ دلیل و مثال تکرار می‌شود.",
+    "explanation": "OREO شامل Opinion · Reason · Example · Opinion restated است. بخش پایانی صرفاً تکرار مکانیکی Opinion نیست، بلکه بازگویی دوبارهٔ همان دیدگاه با بیانی متفاوت پس از پشتیبانی با دلیل و مثال است. گزینه دوم Example را به پایانه منتقل می‌کند که با ساختار OREO ناسازگار است؛ گزینه سوم Reason را در پایانه قرار می‌دهد که جایگاه آن پیش از Example است؛ و گزینه چهارم هیچ ارتباطی با ساختار OREO ندارد."
   },
   {
     "id": 49,
     "level": "hard",
     "type": "fill_blank",
-    "question": "صورت سوم فعل fly را در “The plane has ___ beyond the mountains” بنویسید.",
+    "question": "در روش SQ3R، مرحلهٔ تبدیل عنوان‌های فصل به پرسش، مرحلهٔ _____ نام دارد و مرحلهٔ بازگویی شفاهی نکات کلیدی، مرحلهٔ _____ است.",
     "options": [],
-    "answer": "flown",
-    "explanation": "fly–flew–flown؛ flew گذشتهٔ ساده است، اما پس از has باید flown بیاید."
+    "answer": "Question / Recite",
+    "explanation": "SQ3R از Survey (مرور کلی) · Question (تبدیل عنوان‌ها به پرسش برای ایجاد هدف مطالعه) · Read (خواندن برای یافتن پاسخ) · Recite (بازگویی شفاهی نکات کلیدی) · Review (مرور نهایی) تشکیل شده است. بنابراین تبدیل عنوان‌ها به پرسش در مرحلهٔ Question و بازگویی شفاهی در مرحلهٔ Recite انجام می‌شود."
   },
   {
     "id": 50,
     "level": "hard",
     "type": "multiple_choice",
-    "question": "کدام شکل‌ها جمله را کامل می‌کنند؟ “The ball ___ the window yesterday, and the window has been ___.”",
+    "question": "در یادیار NOODLE، تفاوت کارکردی مرحلهٔ «Look over» با مرحلهٔ «Edit» چیست؟",
     "options": [
-      "hit / hit",
-      "hitted / hit",
-      "hit / hitted",
-      "hitted / hitted"
+      "Look over بازبینی کلی ساختار و انسجام متن است، در حالی که Edit اصلاح دقیق املایی و نگارشی در سطح ریز است.",
+      "Look over ویرایش املایی و Edit بازبینی ساختاری است.",
+      "Look over و Edit هر دو یک مرحله‌اند و تنها نامشان متفاوت است.",
+      "Look over مربوط به مرحلهٔ پیش‌نویس (Draft) و Edit مربوط به مرحلهٔ یادداشت‌برداری (Note) است."
     ],
-    "answer": "hit / hit",
-    "explanation": "hit از الگوی A–A–A پیروی می‌کند؛ صورت پایه، گذشته و اسم مفعول یکسان است. بنابراین نه در گذشتهٔ ساده و نه پس از has شکل hitted به کار نمی‌رود."
+    "answer": "Look over بازبینی کلی ساختار و انسجام متن است، در حالی که Edit اصلاح دقیق املایی و نگارشی در سطح ریز است.",
+    "explanation": "NOODLE شامل Note · Organize · Outline · Draft · Look over · Edit است. یادداشت کارت ۷ صراحتاً تفکیک مرحلهٔ پیش‌نویس (Draft) از بازبینی (Look over) و اصلاح املایی (Edit) را برجسته می‌کند: Look over نگاهی کلی به انسجام و ساختار است و Edit اصلاح جزئی املایی و نگارشی. گزینه دوم جای دو مرحله را عوض کرده، گزینه سوم تفکیک کارکردی را نفی می‌کند و گزینه چهارم Look over را به Draft و Edit را به Note گره زده است."
   }
 ]

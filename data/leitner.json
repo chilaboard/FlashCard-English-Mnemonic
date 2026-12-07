@@ -1,7 +1,4 @@
 {
-  "version": "1.0",
-  "system": "leitner",
-  "title": "سیستم یادگیری فاصله‌دار لایتنر",
   "settings": {
     "total_boxes": 5,
     "graduation_box": 5,
@@ -13,1346 +10,572 @@
   "boxes": [
     {
       "box_number": 1,
-      "title": "جعبه ۱: یادگیری اولیه",
+      "title": "جعبه ۱",
+      "subtitle": "مرور روزانه",
       "interval_days": 1,
       "color": "#ef4444",
-      "badge": "روزانه",
-      "default_mode": "interactive_typing",
-      "description": "مرور روزانه؛ چالش ورودی متنی برای یادگیری دقیق."
+      "default_mode": "typing",
+      "description": "واحدهای جدید یا بازگشت‌خورده. مرور روزانه."
     },
     {
       "box_number": 2,
-      "title": "جعبه ۲: یادآوری مقدماتی",
+      "title": "جعبه ۲",
+      "subtitle": "مرور ۲ روزه",
       "interval_days": 2,
       "color": "#f97316",
-      "badge": "هر ۲ روز",
-      "default_mode": "interactive_typing",
-      "description": "مرور هر دو روز یکبار؛ تقویت یادآوری فعال."
+      "default_mode": "typing",
+      "description": "تثبیت اولیه با بازخوانی مجدد."
     },
     {
       "box_number": 3,
-      "title": "جعبه ۳: تثبیت در حافظه",
+      "title": "جعبه ۳",
+      "subtitle": "مرور ۴ روزه",
       "interval_days": 4,
       "color": "#eab308",
-      "badge": "هر ۴ روز",
-      "default_mode": "interactive_mcq",
-      "description": "مرور ۴ روزه؛ آزمون گزینه‌ای سرعتی."
+      "default_mode": "mcq",
+      "description": "تثبیت میان‌مدت با آزمون گزینه‌ای سرعتی."
     },
     {
       "box_number": 4,
-      "title": "جعبه ۴: تسلط پایدار",
+      "title": "جعبه ۴",
+      "subtitle": "مرور ۸ روزه",
       "interval_days": 8,
       "color": "#3b82f6",
-      "badge": "هر ۸ روز",
-      "default_mode": "interactive_typing",
-      "description": "مرور ۸ روزه؛ چالش املا و دقت بالا."
+      "default_mode": "typing",
+      "description": "سنجش حافظه بلندمدت با یادآوری دقیق نوشتاری."
     },
     {
       "box_number": 5,
-      "title": "جعبه ۵: تسلط کامل",
+      "title": "جعبه ۵ (فارغ‌التحصیل)",
+      "subtitle": "مرور ۱۶ روزه",
       "interval_days": 16,
       "color": "#10b981",
-      "badge": "هر ۱۶ روز",
-      "default_mode": "interactive_mcq",
-      "description": "مرور نهایی هر ۱۶ روز؛ تثبیت دائمی در حافظه بلندمدت."
+      "default_mode": "mcq",
+      "description": "تسلط پایدار و ورود به حافظه دائمی."
     }
   ],
   "challenges": [
     {
       "card_id": "item_1_1",
       "type": "typing",
-      "prompt": "جای خالی را با گذشته ساده فعل «cut» کامل کن: Yesterday, they ___ it.",
-      "target": "cut",
-      "hint": "معنی: «بریدن»؛ الگو: A–A–A | هر سه شکل یکسان؛ تلفظ: /kʌt/",
+      "prompt": "در فرمول استاندارد ترتیب صفت‌ها در انگلیسی، حرف 'M' در مخفف OSASCOMP نشان‌دهنده کدام دسته از صفت‌ها است؟",
+      "target": "Material",
       "acceptable": [
-        "cut",
-        "Cut"
-      ]
+        "Material",
+        "material",
+        "جنس"
+      ],
+      "hint": "این صفت پیش از Origin و Purpose قرار می‌گیرد و به جنس یا ماده سازنده جسم اشاره دارد."
     },
     {
       "card_id": "item_1_2",
       "type": "mcq",
-      "prompt": "فعل «put» را به اسم مفعول تبدیل کن (معنی: «گذاشتن»).",
-      "target": "put",
-      "hint": "معنی: «گذاشتن»؛ الگو: A–A–A | هر سه شکل یکسان؛ تلفظ: /pʊt/",
+      "prompt": "در یادیار فارسی ترتیب صفات «شکاس شرمجا»، صفت‌های مربوط به «رنگ» و «مبدا/ملیت» به ترتیب با کدام حروف مشخص شده‌اند؟",
+      "target": "ر و م",
       "options": [
-        "cut",
-        "put",
-        "let",
-        "hit"
-      ]
+        "ر و م",
+        "ش و ک",
+        "س و ش",
+        "م و ج"
+      ],
+      "hint": "شکاس (شماره/شکل، کیفیت، اندازه، سن) - شرمجا (شکل/رنگ، رنگ، مبدا، جنس، کاربرد)."
     },
     {
       "card_id": "item_1_3",
       "type": "typing",
-      "prompt": "در سه‌گانهٔ «let / ___ / ___»، شکل شکل پایه را بنویس.",
-      "target": "let",
-      "hint": "معنی: «اجازه دادن»؛ الگو: A–A–A | هر سه شکل یکسان؛ تلفظ: /lɛt/",
+      "prompt": "بر اساس مخفف DOSASCOMP، در عبارت 'those two lovely small round old red French wooden dining chairs'، واژه‌های 'those two' در کدام بخش ابتدایی فرمول قرار می‌گیرند؟",
+      "target": "Determiner",
       "acceptable": [
-        "let",
-        "Let"
-      ]
-    },
-    {
-      "card_id": "item_1_4",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «hit» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: گذشته ساده)",
-      "target": "hit",
-      "hint": "معنی: «زدن»؛ الگو: A–A–A | هر سه شکل یکسان؛ تلفظ: /hɪt/",
-      "options": [
-        "let",
-        "hit",
-        "put",
-        "cut"
-      ]
-    },
-    {
-      "card_id": "item_1_5",
-      "type": "typing",
-      "prompt": "جای خالی را با اسم مفعول فعل «hurt» کامل کن: Yesterday, they ___ it.",
-      "target": "hurt",
-      "hint": "معنی: «آسیب زدن»؛ الگو: A–A–A | هر سه شکل یکسان؛ تلفظ: /hɜːrt/",
-      "acceptable": [
-        "hurt",
-        "Hurt"
-      ]
-    },
-    {
-      "card_id": "item_1_6",
-      "type": "mcq",
-      "prompt": "فعل «cost» را به شکل پایه تبدیل کن (معنی: «قیمت داشتن»).",
-      "target": "cost",
-      "hint": "معنی: «قیمت داشتن»؛ الگو: A–A–A | هر سه شکل یکسان؛ تلفظ: /kɔːst/",
-      "options": [
-        "let",
-        "cut",
-        "put",
-        "cost"
-      ]
-    },
-    {
-      "card_id": "item_1_7",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «set / ___ / ___»، شکل گذشته ساده را بنویس.",
-      "target": "set",
-      "hint": "معنی: «قرار دادن»؛ الگو: A–A–A | هر سه شکل یکسان؛ تلفظ: /sɛt/",
-      "acceptable": [
-        "set",
-        "Set"
-      ]
-    },
-    {
-      "card_id": "item_1_8",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «shut» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: اسم مفعول)",
-      "target": "shut",
-      "hint": "معنی: «بستن»؛ الگو: A–A–A | هر سه شکل یکسان؛ تلفظ: /ʃʌt/",
-      "options": [
-        "shut",
-        "let",
-        "put",
-        "cut"
-      ]
-    },
-    {
-      "card_id": "item_1_9",
-      "type": "typing",
-      "prompt": "جای خالی را با شکل پایه فعل «spread» کامل کن: Yesterday, they ___ it.",
-      "target": "spread",
-      "hint": "معنی: «گستراندن»؛ الگو: A–A–A | هر سه شکل یکسان؛ تلفظ: /sprɛd/",
-      "acceptable": [
-        "spread",
-        "Spread"
-      ]
-    },
-    {
-      "card_id": "item_1_10",
-      "type": "mcq",
-      "prompt": "فعل «split» را به گذشته ساده تبدیل کن (معنی: «تقسیم کردن»).",
-      "target": "split",
-      "hint": "معنی: «تقسیم کردن»؛ الگو: A–A–A | هر سه شکل یکسان؛ تلفظ: /splɪt/",
-      "options": [
-        "cut",
-        "let",
-        "put",
-        "split"
-      ]
-    },
-    {
-      "card_id": "item_1_11",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «burst / ___ / ___»، شکل اسم مفعول را بنویس.",
-      "target": "burst",
-      "hint": "معنی: «ترکیدن»؛ الگو: A–A–A | هر سه شکل یکسان؛ تلفظ: /bɜːrst/",
-      "acceptable": [
-        "burst",
-        "Burst"
-      ]
-    },
-    {
-      "card_id": "item_1_12",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «cast» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: شکل پایه)",
-      "target": "cast",
-      "hint": "معنی: «پرتاب کردن»؛ الگو: A–A–A | هر سه شکل یکسان؛ تلفظ: /kæst/",
-      "options": [
-        "cut",
-        "cast",
-        "let",
-        "put"
-      ]
-    },
-    {
-      "card_id": "item_1_13",
-      "type": "typing",
-      "prompt": "جای خالی را با گذشته ساده فعل «shed» کامل کن: Yesterday, they ___ it.",
-      "target": "shed",
-      "hint": "معنی: «ریختن؛ انداختن»؛ الگو: A–A–A | هر سه شکل یکسان؛ تلفظ: /ʃɛd/",
-      "acceptable": [
-        "shed",
-        "Shed"
-      ]
-    },
-    {
-      "card_id": "item_1_14",
-      "type": "mcq",
-      "prompt": "فعل «upset» را به اسم مفعول تبدیل کن (معنی: «ناراحت کردن»).",
-      "target": "upset",
-      "hint": "معنی: «ناراحت کردن»؛ الگو: A–A–A | هر سه شکل یکسان؛ تلفظ: /ʌpˈsɛt/",
-      "options": [
-        "upset",
-        "let",
-        "put",
-        "cut"
-      ]
-    },
-    {
-      "card_id": "item_1_15",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «read / ___ / ___»، شکل شکل پایه را بنویس.",
-      "target": "read",
-      "hint": "معنی: «خواندن»؛ الگو: نکته تلفظ سند: شکل پایه /riːd/، اما گذشته و اسم مفعول /rɛd/ تلفظ می‌شوند با وجود املای یکسان.؛ تلفظ: Base: /riːd/ | Past & Participle: /rɛd/",
-      "acceptable": [
-        "read",
-        "Read"
-      ]
+        "Determiner",
+        "determiner",
+        "Determiners",
+        "determiners",
+        "معرف‌ها",
+        "معرف"
+      ],
+      "hint": "حرف D اضافه شده در ابتدای OSASCOMP نشان‌دهنده معرف‌ها و صفت‌های اشاره/شمارشی است."
     },
     {
       "card_id": "item_2_1",
       "type": "mcq",
-      "prompt": "فرم درست فعل «come» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: گذشته ساده)",
-      "target": "came",
-      "hint": "معنی: «آمدن»؛ الگو: A–B–A | بازگشت به پایه؛ تلفظ: Base: /kʌm/ | Past: /keɪm/",
+      "prompt": "کدام گزینه ترتیب صحیح اجزای جمله را در حالت کلی ساختار SVOMPT نشان می‌دهد؟",
+      "target": "Subject + Verb + Object + Manner + Place + Time",
       "options": [
-        "put",
-        "cut",
-        "came",
-        "let"
-      ]
+        "Subject + Verb + Object + Manner + Place + Time",
+        "Subject + Verb + Object + Place + Manner + Time",
+        "Subject + Verb + Manner + Object + Place + Time",
+        "Subject + Verb + Object + Time + Place + Manner"
+      ],
+      "hint": "ترتیب قیود در انتهای جمله: ابتدا نحوه انجام (Manner)، سپس مکان (Place) و در آخر زمان (Time)."
     },
     {
       "card_id": "item_2_2",
       "type": "typing",
-      "prompt": "جای خالی را با اسم مفعول فعل «become» کامل کن: Yesterday, they ___ it.",
-      "target": "become",
-      "hint": "معنی: «شدن»؛ الگو: A–B–A | بازگشت به پایه؛ تلفظ: Base: /bɪˈkʌm/ | Past: /bɪˈkeɪm/",
+      "prompt": "در ساختار جمله SAVOMPT، جایگاه قرارگیری قید تکرار (Adverb of Frequency مانند always یا never) نسبت به فعل اصلی و فاعل کجاست؟",
+      "target": "بین فاعل و فعل",
       "acceptable": [
-        "become",
-        "Become"
-      ]
+        "بین فاعل و فعل",
+        "قبل از فعل اصلی",
+        "قبل از فعل",
+        "میان فاعل و فعل",
+        "between subject and verb"
+      ],
+      "hint": "حرف A نماینده Adverb است و بلافاصله پس از S (Subject) و پیش از V (Verb) قرار می‌گیرد."
     },
     {
       "card_id": "item_2_3",
-      "type": "mcq",
-      "prompt": "فعل «overcome» را به شکل پایه تبدیل کن (معنی: «غلبه کردن»).",
-      "target": "overcome",
-      "hint": "معنی: «غلبه کردن»؛ الگو: A–B–A | بازگشت به پایه؛ تلفظ: Base: /ˌoʊvərˈkʌm/ | Past: /ˌoʊvərˈkeɪm/",
-      "options": [
-        "put",
-        "cut",
-        "overcome",
-        "let"
-      ]
+      "type": "typing",
+      "prompt": "در جمله 'She danced gracefully at the party last night'، ترتیب سه قید پایانی از چه قاعده‌ای پیروی می‌کند؟ مخفف ۳ حرفی آن را بنویسید.",
+      "target": "MPT",
+      "acceptable": [
+        "MPT",
+        "mpt",
+        "M-P-T"
+      ],
+      "hint": "ترتیب قرارگیری قیود حالت (gracefully)، مکان (at the party) و زمان (last night)."
     },
     {
       "card_id": "item_2_4",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «run / ___ / ___»، شکل گذشته ساده را بنویس.",
-      "target": "ran",
-      "hint": "معنی: «دویدن»؛ الگو: A–B–A | بازگشت به پایه؛ تلفظ: Base: /rʌn/ | Past: /ræn/",
-      "acceptable": [
-        "ran",
-        "Ran"
-      ]
+      "type": "mcq",
+      "prompt": "در الگوی ساخت سوال QUASM (مانند Where do you live?)، حرف 'A' نشان‌دهنده کدام جزء دستوری است؟",
+      "target": "Auxiliary Verb",
+      "options": [
+        "Auxiliary Verb",
+        "Adjective",
+        "Adverb",
+        "Action Verb"
+      ],
+      "hint": "به افعال کمکی مانند do, does, did, is, will در ابتدای سوال اطلاق می‌شود."
     },
     {
       "card_id": "item_2_5",
+      "type": "typing",
+      "prompt": "مخفف یادیار ۸ حرفی که برای به خاطر سپردن اجزای هشت‌گانه کلام (Parts of Speech) به کار می‌رود چیست؟",
+      "target": "PAVPANIC",
+      "acceptable": [
+        "PAVPANIC",
+        "pavpanic",
+        "Pavpanic"
+      ],
+      "hint": "شامل Pronoun, Adjective, Verb, Preposition, Adverb, Noun, Interjection, Conjunction است."
+    },
+    {
+      "card_id": "item_2_6",
       "type": "mcq",
-      "prompt": "فرم درست فعل «outrun» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: اسم مفعول)",
-      "target": "outrun",
-      "hint": "معنی: «پیشی گرفتن در دویدن»؛ الگو: A–B–A | بازگشت به پایه؛ تلفظ: Base: /ˌaʊtˈrʌn/ | Past: /ˌaʊtˈræn/",
+      "prompt": "در یادیار اجزای کلام 'VAN CAP PI'، دو حرف 'P' انتهایی به کدام دو بخش کلام اشاره دارند؟",
+      "target": "Preposition و Pronoun",
       "options": [
-        "cut",
-        "put",
-        "let",
-        "outrun"
-      ]
+        "Preposition و Pronoun",
+        "Prefix و Punctuation",
+        "Passive و Participle",
+        "Past tense و Plural"
+      ],
+      "hint": "یکی حرف اضافه و دیگری ضمیر است."
     },
     {
       "card_id": "item_3_1",
       "type": "typing",
-      "prompt": "جای خالی را با شکل پایه فعل «bring» کامل کن: Yesterday, they ___ it.",
-      "target": "bring",
-      "hint": "معنی: «آوردن»؛ الگو: گذشته ساده و اسم مفعول هم‌شکل‌اند؛ پایان با -ought؛ تلفظ: Base: /brɪŋ/ | Past/Participle: /brɔːt/",
+      "prompt": "کدام یادیار مشهور انگلیسی نشان‌دهنده ۷ حرف ربط همپایه (Coordinating Conjunctions) شامل for, and, nor, but, or, yet, so است؟",
+      "target": "FANBOYS",
       "acceptable": [
-        "bring",
-        "Bring"
-      ]
+        "FANBOYS",
+        "fanboys",
+        "Fanboys"
+      ],
+      "hint": "پیش از این حروف ربط در اتصال دو جملهواره مستقل کاما قرار می‌گیرد."
     },
     {
       "card_id": "item_3_2",
       "type": "mcq",
-      "prompt": "فعل «buy» را به گذشته ساده تبدیل کن (معنی: «خریدن»).",
-      "target": "bought",
-      "hint": "معنی: «خریدن»؛ الگو: گذشته ساده و اسم مفعول هم‌شکل‌اند؛ پایان با -ought؛ تلفظ: Base: /baɪ/ | Past/Participle: /bɔːt/",
+      "prompt": "در یادیار حروف ربط وابسته SWABI، حرف 'S' و 'I' نماینده کدام واژه‌ها هستند؟",
+      "target": "Since و If",
       "options": [
-        "bought",
-        "let",
-        "put",
-        "cut"
-      ]
+        "Since و If",
+        "So و In order that",
+        "Still و Instead",
+        "Soon و Indeed"
+      ],
+      "hint": "این مخفف حروف ربط وابسته‌ساز (Since, When, After, Because, If) را معرفی می‌کند."
     },
     {
       "card_id": "item_3_3",
       "type": "typing",
-      "prompt": "در سه‌گانهٔ «fight / ___ / ___»، شکل اسم مفعول را بنویس.",
-      "target": "fought",
-      "hint": "معنی: «جنگیدن»؛ الگو: نکته تلفظ سند: fought با thought هم‌قافیه است.؛ تلفظ: Base: /faɪt/ | Past/Participle: /fɔːt/",
+      "prompt": "در یادیار AAAWWUBBIS برای جمله‌واره‌های قیدی آغازین، سه حرف 'A' اول نماینده کدام سه حرف ربط وابسته‌ساز هستند؟",
+      "target": "After, Although, As",
       "acceptable": [
-        "fought",
-        "Fought"
-      ]
+        "After, Although, As",
+        "After, Although, As.",
+        "After Although As",
+        "after, although, as",
+        "After/Although/As"
+      ],
+      "hint": "اگر بند وابسته با این حروف در ابتدای جمله بیاید، بعد از آن کاما الزامی است."
     },
     {
       "card_id": "item_3_4",
       "type": "mcq",
-      "prompt": "فرم درست فعل «think» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: شکل پایه)",
-      "target": "think",
-      "hint": "معنی: «فکر کردن»؛ الگو: پایان با -ought؛ تلفظ: Base: /θɪŋk/ | Past/Participle: /θɔːt/",
+      "prompt": "در یادیار WABBITS برای حروف ربط قیدی، حرف 'I' و 'S' به ترتیب معادل کدام گزینه‌اند؟",
+      "target": "If و Since",
       "options": [
-        "cut",
-        "put",
-        "let",
-        "think"
-      ]
+        "If و Since",
+        "In case و So",
+        "Instead و Still",
+        "Immediately و So that"
+      ],
+      "hint": "WABBITS: When, Where, While, After, Although, Before, Because, If, Though, Since."
     },
     {
       "card_id": "item_3_5",
       "type": "typing",
-      "prompt": "جای خالی را با گذشته ساده فعل «seek» کامل کن: Yesterday, they ___ it.",
-      "target": "sought",
-      "hint": "معنی: «جست‌وجو کردن»؛ الگو: پایان با -ought؛ تلفظ: Base: /siːk/ | Past/Participle: /sɔːt/",
+      "prompt": "در عبارت یادیار 'A WHITE BUS' برای بندهای وابسته، حرف 'U' در واژه BUS نشان‌دهنده کدام حرف ربط شرطی/زمانی منفی است؟",
+      "target": "Unless",
       "acceptable": [
-        "sought",
-        "Sought"
-      ]
+        "Unless",
+        "unless",
+        "Until",
+        "until",
+        "Unless / Until"
+      ],
+      "hint": "معنای آن «مگر اینکه / تا زمانی که» است."
     },
     {
       "card_id": "item_3_6",
       "type": "mcq",
-      "prompt": "فعل «catch» را به اسم مفعول تبدیل کن (معنی: «گرفتن»).",
-      "target": "caught",
-      "hint": "معنی: «گرفتن»؛ الگو: پایان با -aught؛ تلفظ: Base: /kætʃ/ | Past/Participle: /kɔːt/",
+      "prompt": "قیود ربطی در THAMOS (Therefore, However, Also, Meanwhile, Otherwise) هنگام اتصال دو جمله مستقل با چه نشانه‌گذاری استفاده می‌شوند؟",
+      "target": "; however, (نقطه ویرگول قبل و کاما بعد)",
       "options": [
-        "caught",
-        "put",
-        "cut",
-        "let"
-      ]
+        "; however, (نقطه ویرگول قبل و کاما بعد)",
+        ", however, (دو طرف فقط کاما)",
+        ": however; (دو نقطه قبل و ویرگول بعد)",
+        "— however — (خط تیره در دو طرف)"
+      ],
+      "hint": "قیود ربطی قدرت وصل مستقل ندارند؛ نقطه ویرگول پیش از آن‌ها و کاما بعد از آن‌ها می‌آید."
     },
     {
       "card_id": "item_3_7",
       "type": "typing",
-      "prompt": "در سه‌گانهٔ «teach / ___ / ___»، شکل شکل پایه را بنویس.",
-      "target": "teach",
-      "hint": "معنی: «درس دادن»؛ الگو: نکته سند: taught یعنی «آموزش داد» با thought اشتباه نشود!؛ تلفظ: Base: /tiːtʃ/ | Past/Participle: /tɔːt/",
+      "prompt": "در جمله 'Before the trial began, all samples were labeled'، کلمه Before طبق یادیار AAAWWUBBIS نشان‌دهنده کدام حرف از این مخفف است؟",
+      "target": "B",
       "acceptable": [
-        "teach",
-        "Teach"
-      ]
+        "B",
+        "b",
+        "Before",
+        "before"
+      ],
+      "hint": "دو حرف B در این مخفف به واژه‌های Before و Because اشاره دارند."
     },
     {
       "card_id": "item_4_1",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «keep» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: گذشته ساده)",
-      "target": "kept",
-      "hint": "معنی: «نگه‌داشتن»؛ الگو: الگوی -eep → -ept؛ تلفظ: Base: /kiːp/ | Past/Participle: /kɛpt/",
-      "options": [
-        "cut",
-        "kept",
-        "put",
-        "let"
-      ]
+      "type": "typing",
+      "prompt": "کدام واژه پرکاربرد ربطی بر اساس یادیار 'Big Elephants Can Always Understand Small Elephants' به درستی هجی می‌شود؟",
+      "target": "because",
+      "acceptable": [
+        "because",
+        "Because",
+        "BECAUSE"
+      ],
+      "hint": "حروف اول کلمات عبارت را در کنار هم قرار دهید."
     },
     {
       "card_id": "item_4_2",
-      "type": "typing",
-      "prompt": "جای خالی را با اسم مفعول فعل «sleep» کامل کن: Yesterday, they ___ it.",
-      "target": "slept",
-      "hint": "معنی: «خوابیدن»؛ الگو: الگوی -eep → -ept؛ تلفظ: Base: /sliːp/ | Past/Participle: /slɛpt/",
-      "acceptable": [
-        "slept",
-        "Slept"
-      ]
+      "type": "mcq",
+      "prompt": "جمله یادیار 'A cat has claws at the end of its paws' برای جلوگیری از اشتباه املایی در هجی کدام کلمه وضع شده است؟",
+      "target": "claws",
+      "options": [
+        "claws",
+        "clause",
+        "close",
+        "cloth"
+      ],
+      "hint": "تمایز میان claws (پنجه‌ها) و clause (بند جمله/ماده قانونی)."
     },
     {
       "card_id": "item_4_3",
-      "type": "mcq",
-      "prompt": "فعل «sweep» را به شکل پایه تبدیل کن (معنی: «جارو کردن»).",
-      "target": "sweep",
-      "hint": "معنی: «جارو کردن»؛ الگو: الگوی -eep → -ept؛ تلفظ: Base: /swiːp/ | Past/Participle: /swɛpt/",
-      "options": [
-        "cut",
-        "let",
-        "put",
-        "sweep"
-      ]
+      "type": "typing",
+      "prompt": "جمله یادیار 'WE Do Not Eat Soup DAY' برای یادآوری املای صحیح کدام روز هفته به کار می‌رود؟",
+      "target": "Wednesday",
+      "acceptable": [
+        "Wednesday",
+        "wednesday",
+        "WEDNESDAY"
+      ],
+      "hint": "توجه به حرف 'd' صامت در ابتدای هجای Wed-nes-day."
     },
     {
       "card_id": "item_4_4",
       "type": "typing",
-      "prompt": "در سه‌گانهٔ «sell / ___ / ___»، شکل گذشته ساده را بنویس.",
-      "target": "sold",
-      "hint": "معنی: «فروختن»؛ الگو: الگوی -ell → -old؛ تلفظ: Base: /sɛl/ | Past/Participle: /soʊld/",
+      "prompt": "با استفاده از کلید یادیار 'add your address'، کلمه address دارای چند حرف 'd' و چند حرف 's' است؟",
+      "target": "2 d و 2 s",
       "acceptable": [
-        "sold",
-        "Sold"
-      ]
+        "2 d و 2 s",
+        "دو d و دو s",
+        "2d 2s",
+        "double d and double s",
+        "2 d and 2 s"
+      ],
+      "hint": "واژه add دارای دو d است؛ پس address هم دو d و هم دو s دارد."
     },
     {
       "card_id": "item_4_5",
       "type": "mcq",
-      "prompt": "فرم درست فعل «tell» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: اسم مفعول)",
-      "target": "told",
-      "hint": "معنی: «گفتن؛ تعریف کردن»؛ الگو: الگوی -ell → -old؛ تلفظ: Base: /tɛl/ | Past/Participle: /toʊld/",
+      "prompt": "یادیار 'There is an arc in Antarctic' به وجود کدام حرف بی‌صدا که معمولاً تلفظ نمی‌شود اما نوشته می‌شود اشاره دارد؟",
+      "target": "حرف c اول (arc)",
       "options": [
-        "cut",
-        "let",
-        "told",
-        "put"
-      ]
+        "حرف c اول (arc)",
+        "حرف r دوم",
+        "حرف t اول",
+        "حرف n پایانی"
+      ],
+      "hint": "بسیاری از زبان‌آموزان c نخست را در Antarctic جا می‌اندازند و آن را Antartic می‌نویسند."
+    },
+    {
+      "card_id": "item_4_6",
+      "type": "typing",
+      "prompt": "عبارت 'Was Bach a bachelor?' برای به خاطر سپردن املای صحیح کدام واژه به معنی فرد مجرد است؟",
+      "target": "bachelor",
+      "acceptable": [
+        "bachelor",
+        "Bachelor",
+        "BACHELOR"
+      ],
+      "hint": "وجود ترکیب 'Bach' در آغاز این واژه راهنمای املایی آن است."
     },
     {
       "card_id": "item_5_1",
       "type": "typing",
-      "prompt": "جای خالی را با شکل پایه فعل «pay» کامل کن: Yesterday, they ___ it.",
-      "target": "pay",
-      "hint": "معنی: «پرداخت کردن»؛ الگو: گذشته ساده و اسم مفعول هم‌شکل‌اند؛ الگوی -ay → -aid؛ تلفظ: Base: /peɪ/ | Past/Participle: /peɪd/",
+      "prompt": "در یادیار RAVEN برای تشخیص تمایز Affect و Effect، حرف 'A' و 'E' به ترتیب نماینده کدام نقش‌های دستوری هستند؟",
+      "target": "Action و End result",
       "acceptable": [
-        "pay",
-        "Pay"
-      ]
+        "Action و End result",
+        "فعل و اسم",
+        "action and end result",
+        "Verb و Noun",
+        "verb and noun"
+      ],
+      "hint": "Affect = Action (فعل اثر گذاشتن)؛ Effect = End result (اسم نتیجه و اثر)."
     },
     {
       "card_id": "item_5_2",
       "type": "mcq",
-      "prompt": "فعل «say» را به گذشته ساده تبدیل کن (معنی: «گفتن»).",
-      "target": "said",
-      "hint": "معنی: «گفتن»؛ الگو: تلفظ said به صورت /sɛd/ تغییر می‌کند.؛ تلفظ: Base: /seɪ/ | Past/Participle: /sɛd/",
+      "prompt": "بر اساس قاعده املایی 'i before e except after c'، املای صحیح کلمات در کدام گزینه به درستی رعایت شده است؟",
+      "target": "piece و receive",
       "options": [
-        "let",
-        "cut",
-        "put",
-        "said"
-      ]
+        "piece و receive",
+        "peice و recieve",
+        "piece و recieve",
+        "peice و receive"
+      ],
+      "hint": "در حالت عادی i قبل از e می‌آید، مگر بعد از حرف c که ei نوشته می‌شود."
+    },
+    {
+      "card_id": "item_5_3",
+      "type": "typing",
+      "prompt": "کدام واژه به معنی شتاب گرفتن بر اساس عبارت 'A Car Can Easily Lead Every Race' هجی می‌شود؟",
+      "target": "accelerate",
+      "acceptable": [
+        "accelerate",
+        "Accelerate",
+        "ACCELERATE"
+      ],
+      "hint": "به کارگیری دو c و یک l در ساختار واژه."
+    },
+    {
+      "card_id": "item_5_4",
+      "type": "mcq",
+      "prompt": "در تمایز واژگان هم‌آوا، کدام جمله یادیار به کاربرد مالکیت کلمه 'their' اشاره دارد؟",
+      "target": "their has 'heir' (وارث) indicating ownership",
+      "options": [
+        "their has 'heir' (وارث) indicating ownership",
+        "there has 'here' indicating place",
+        "they're has an apostrophe replacing 'a'",
+        "their shows direction and location"
+      ],
+      "hint": "واژه heir در دل their مفهوم ارث و مالکیت را می‌رساند."
+    },
+    {
+      "card_id": "item_5_5",
+      "type": "typing",
+      "prompt": "بر اساس یادیار 'Strawberry Shortcake' یا 'wanting two scoops'، کلمه dessert (دسر) چند حرف 's' دارد؟",
+      "target": "2",
+      "acceptable": [
+        "2",
+        "دو",
+        "two",
+        "2 تا",
+        "double s"
+      ],
+      "hint": "Desert (بیابان) یک s دارد اما دسر شیرین‌تر است و دو s می‌خواهد."
+    },
+    {
+      "card_id": "item_5_6",
+      "type": "mcq",
+      "prompt": "یادیار 'The principal is your pal' برای تفکیک املای کدام دو واژه به کار می‌رود؟",
+      "target": "principal (مدیر/اصلی) از principle (اصل/قاعده)",
+      "options": [
+        "principal (مدیر/اصلی) از principle (اصل/قاعده)",
+        "practice از practise",
+        "capital از capitol",
+        "complement از compliment"
+      ],
+      "hint": "pal به معنی دوست/یار است و مدیر مدرسه می‌تواند دوست شما باشد."
     },
     {
       "card_id": "item_6_1",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «meet / ___ / ___»، شکل اسم مفعول را بنویس.",
-      "target": "met",
-      "hint": "معنی: «ملاقات کردن»؛ الگو: تغییر واکه، گذشته و اسم مفعول یکسان (ee → e)؛ تلفظ: Base: /miːt/ | Past/Participle: /mɛt/",
-      "acceptable": [
-        "met",
-        "Met"
-      ]
+      "type": "mcq",
+      "prompt": "در یادیار بزرگ‌نویسی MINTS، حرف 'M' نشان‌دهنده لزوم بزرگ‌نویسی کدام موارد است؟",
+      "target": "Months (ماه‌ها)",
+      "options": [
+        "Months (ماه‌ها)",
+        "Mountains (کوه‌ها)",
+        "Main ideas (ایده‌های اصلی)",
+        "Measurements (واحدها)"
+      ],
+      "hint": "MINTS: Months, letter 'I', Names, Titles, Start of sentence."
     },
     {
       "card_id": "item_6_2",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «feed» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: شکل پایه)",
-      "target": "feed",
-      "hint": "معنی: «غذا دادن»؛ الگو: تغییر واکه، گذشته و اسم مفعول یکسان (ee → e)؛ تلفظ: Base: /fiːd/ | Past/Participle: /fɛd/",
-      "options": [
-        "feed",
-        "let",
-        "put",
-        "cut"
-      ]
+      "type": "typing",
+      "prompt": "در چک‌لیست ویرایش و بازخوانی CUPS، چهار حرف مخفف به چه مواردی اشاره دارند؟ (به انگلیسی بنویسید)",
+      "target": "Capitalization, Usage, Punctuation, Spelling",
+      "acceptable": [
+        "Capitalization, Usage, Punctuation, Spelling",
+        "Capitalization Usage Punctuation Spelling",
+        "capitalization, usage, punctuation, spelling",
+        "Capitalization, Understanding, Punctuation, Spelling"
+      ],
+      "hint": "چهار رکن اصلی بازخوانی متن: بزرگ‌نویسی، کاربرد صحیح کلمات، نقطه‌گذاری و املا."
     },
     {
       "card_id": "item_6_3",
+      "type": "mcq",
+      "prompt": "در چک‌لیست COPS برای نگارش دانش‌آموزی، حرف 'O' نشان‌دهنده کدام بخش بازنگری است؟",
+      "target": "Order / Overall look (نظم و ظاهر متن)",
+      "options": [
+        "Order / Overall look (نظم و ظاهر متن)",
+        "Object agreement (تطابق مفعول)",
+        "Origin of words (ریشه کلمات)",
+        "Omission of errors (حذف خطاها)"
+      ],
+      "hint": "COPS: Capitalization, Organization/Order, Punctuation, Spelling."
+    },
+    {
+      "card_id": "item_6_4",
       "type": "typing",
-      "prompt": "جای خالی را با گذشته ساده فعل «lead» کامل کن: Yesterday, they ___ it.",
-      "target": "led",
-      "hint": "معنی: «رهبری کردن»؛ الگو: تغییر واکه، گذشته و اسم مفعول یکسان (ea → e)؛ تلفظ: Base: /liːd/ | Past/Participle: /lɛd/",
+      "prompt": "در یادیار ۵ حرفی علائم نقطه‌گذاری PIZZA، دو حرف 'Z' نماینده کدام علائم هستند؟",
+      "target": "Zero punctuation (حذف علامت‌های زائد)",
       "acceptable": [
-        "led",
-        "Led"
-      ]
+        "Zero punctuation",
+        "zero punctuation",
+        "Zero punctuation (عدم نشانه زائد)",
+        "Zero",
+        "zero"
+      ],
+      "hint": "اشاره به مواردی دارد که نباید علامت نقطه‌گذاری اضافی قرار گیرد."
+    },
+    {
+      "card_id": "item_6_5",
+      "type": "mcq",
+      "prompt": "در یادیار بازنگری نگارش TACOS، حرف 'T' بررسی چه عنصری را یادآوری می‌کند؟",
+      "target": "Topic sentence (جمله موضوعی)",
+      "options": [
+        "Topic sentence (جمله موضوعی)",
+        "Tense consistency (هماهنگی زمان)",
+        "Tone and voice (لحن نوشتار)",
+        "Title capitalization (عنوان‌نویسی)"
+      ],
+      "hint": "جمله اصلی که در آغاز پاراگراف ایده محوری را معرفی می‌کند."
     },
     {
       "card_id": "item_7_1",
-      "type": "mcq",
-      "prompt": "فعل «mean» را به اسم مفعول تبدیل کن (معنی: «منظور داشتن»).",
-      "target": "meant",
-      "hint": "معنی: «منظور داشتن»؛ الگو: پایان t +؛ تلفظ: Base: /miːn/ | Past/Participle: /mɛnt/",
-      "options": [
-        "cut",
-        "put",
-        "let",
-        "meant"
-      ]
+      "type": "typing",
+      "prompt": "در ساختار استاندارد پاراگراف‌نویسی استدلالی PEEL، چهار حرف مخفف نماینده کدام مراحل هستند؟",
+      "target": "Point, Evidence, Explanation, Link",
+      "acceptable": [
+        "Point, Evidence, Explanation, Link",
+        "Point, Evidence, Explain, Link",
+        "point, evidence, explanation, link",
+        "Point Evidence Explanation Link"
+      ],
+      "hint": "ابتدا نکته (Point)، سپس شواهد (Evidence)، توضیح (Explanation) و در نهایت پیوند به ایده اصلی (Link)."
     },
     {
       "card_id": "item_7_2",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «deal / ___ / ___»، شکل شکل پایه را بنویس.",
-      "target": "deal",
-      "hint": "معنی: «رسیدگی/معامله کردن»؛ الگو: پایان t +؛ تلفظ: Base: /diːl/ | Past/Participle: /dɛlt/",
-      "acceptable": [
-        "deal",
-        "Deal"
-      ]
+      "type": "mcq",
+      "prompt": "در استراتژی پاسخ به سوالات درک مطلب RACE، حرف 'C' بر انجام چه کاری تاکید دارد؟",
+      "target": "Cite evidence (استناد مستقیم به شواهد متن)",
+      "options": [
+        "Cite evidence (استناد مستقیم به شواهد متن)",
+        "Clarify meaning (شفاف‌سازی معنا)",
+        "Conclude clearly (نتیجه‌گیری روشن)",
+        "Check spelling (بررسی املا)"
+      ],
+      "hint": "RACE: Restate question, Answer question, Cite evidence, Explain answer."
     },
     {
       "card_id": "item_7_3",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «dream» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: گذشته ساده)",
-      "target": "dreamt",
-      "hint": "معنی: «خواب دیدن»؛ الگو: نکته سند: شکل‌های dreamt رایج بریتانیایی‌اند، dreamed نیز پذیرفته است.؛ تلفظ: Base: /driːm/ | Past/Participle: /drɛmt/",
-      "options": [
-        "cut",
-        "dreamt",
-        "put",
-        "let"
-      ]
+      "type": "typing",
+      "prompt": "در الگوی نگارش بندهای نظرخواهی و اقناعی OREO، دو حرف 'O' (ابتدا و انتها) نماینده چه کلمه‌ای هستند؟",
+      "target": "Opinion",
+      "acceptable": [
+        "Opinion",
+        "opinion",
+        "نظر",
+        "عقیده"
+      ],
+      "hint": "در آغاز بیان عقیده (Opinion) و در پایان تاکید مجدد بر همان عقیده صورت می‌گیرد."
     },
     {
       "card_id": "item_7_4",
-      "type": "typing",
-      "prompt": "جای خالی را با اسم مفعول فعل «learn» کامل کن: Yesterday, they ___ it.",
-      "target": "learnt",
-      "hint": "معنی: «یاد گرفتن»؛ الگو: نکته سند: شکل‌های learnt رایج بریتانیایی‌اند، learned نیز پذیرفته است.؛ تلفظ: Base: /lɜːrn/ | Past/Participle: /lɜːrnt/",
-      "acceptable": [
-        "learnt",
-        "Learnt"
-      ]
+      "type": "mcq",
+      "prompt": "در ساختار تحلیلی پاراگراف با مدل TEXAS، حرف 'X' جایگزین کدام مرحله است؟",
+      "target": "eXplanation / eXample",
+      "options": [
+        "eXplanation / eXample",
+        "eXtra vocabulary",
+        "eXtended conclusion",
+        "eXact translation"
+      ],
+      "hint": "Topic, Expand, eXplanation/eXample, Analysis, Summary."
     },
     {
       "card_id": "item_7_5",
-      "type": "mcq",
-      "prompt": "فعل «send» را به شکل پایه تبدیل کن (معنی: «فرستادن»).",
-      "target": "send",
-      "hint": "معنی: «فرستادن»؛ الگو: پایان d → t؛ تلفظ: Base: /sɛnd/ | Past/Participle: /sɛnt/",
-      "options": [
-        "cut",
-        "send",
-        "let",
-        "put"
-      ]
+      "type": "typing",
+      "prompt": "در الگوی بسط پاراگراف NOODLE، حرف 'O' اول و 'O' دوم به ترتیب نماینده کدام شیوه‌های توسعه محتوا هستند؟",
+      "target": "Observation و Opinion",
+      "acceptable": [
+        "Observation و Opinion",
+        "Observation and Opinion",
+        "observation, opinion",
+        "مشاهده و نظر"
+      ],
+      "hint": "یادیار NOODLE: Notes, Observation, Opinion, Description, Lead, Example."
     },
     {
       "card_id": "item_7_6",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «spend / ___ / ___»، شکل گذشته ساده را بنویس.",
-      "target": "spent",
-      "hint": "معنی: «خرج کردن؛ گذراندن»؛ الگو: پایان d → t؛ تلفظ: Base: /spɛnd/ | Past/Participle: /spɛnt/",
-      "acceptable": [
-        "spent",
-        "Spent"
-      ]
+      "type": "mcq",
+      "prompt": "در متد ۵ مرحله‌ای مطالعه عمیق و درک متن SQ3R، سه مرحله '3R' به چه ترتیبی اجرا می‌شوند؟",
+      "target": "Read, Retrieve / Recite, Review",
+      "options": [
+        "Read, Retrieve / Recite, Review",
+        "Review, Read, Rewrite",
+        "Research, Read, React",
+        "Recall, Reflect, Reorganize"
+      ],
+      "hint": "ابتدا متن خوانده می‌شود، سپس از حفظ بازگو یا بازیابی می‌شود و در پایان مرور می‌گردد."
     },
     {
       "card_id": "item_7_7",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «lend» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: اسم مفعول)",
-      "target": "lent",
-      "hint": "معنی: «قرض دادن»؛ الگو: پایان d → t؛ تلفظ: Base: /lɛnd/ | Past/Participle: /lɛnt/",
-      "options": [
-        "cut",
-        "lent",
-        "put",
-        "let"
-      ]
-    },
-    {
-      "card_id": "item_7_8",
       "type": "typing",
-      "prompt": "جای خالی را با شکل پایه فعل «build» کامل کن: Yesterday, they ___ it.",
-      "target": "build",
-      "hint": "معنی: «ساختن»؛ الگو: پایان d → t؛ تلفظ: Base: /bɪld/ | Past/Participle: /bɪlt/",
+      "prompt": "در جدول سازمان‌دهنده مطالعه KWL، حرف 'W' نشان‌دهنده کدام ستون ذهنی پیش از شروع یادگیری است؟",
+      "target": "What I want to know",
       "acceptable": [
-        "build",
-        "Build"
-      ]
-    },
-    {
-      "card_id": "item_7_9",
-      "type": "mcq",
-      "prompt": "فعل «hear» را به گذشته ساده تبدیل کن (معنی: «شنیدن»).",
-      "target": "heard",
-      "hint": "معنی: «شنیدن»؛ الگو: پایان d +؛ تلفظ: Base: /hɪər/ | Past/Participle: /hɜːrd/",
-      "options": [
-        "heard",
-        "let",
-        "put",
-        "cut"
-      ]
-    },
-    {
-      "card_id": "item_8_1",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «spin / ___ / ___»، شکل اسم مفعول را بنویس.",
-      "target": "spun",
-      "hint": "معنی: «چرخاندن»؛ الگو: تغییر واکه i → u؛ تلفظ: Base: /spɪn/ | Past/Participle: /spʌn/",
-      "acceptable": [
-        "spun",
-        "Spun"
-      ]
-    },
-    {
-      "card_id": "item_8_2",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «win» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: شکل پایه)",
-      "target": "win",
-      "hint": "معنی: «برنده شدن»؛ الگو: تغییر واکه i → u (تلفظ won به صورت /wʌn/)؛ تلفظ: Base: /wɪn/ | Past/Participle: /wʌn/",
-      "options": [
-        "let",
-        "win",
-        "cut",
-        "put"
-      ]
-    },
-    {
-      "card_id": "item_8_3",
-      "type": "typing",
-      "prompt": "جای خالی را با گذشته ساده فعل «dig» کامل کن: Yesterday, they ___ it.",
-      "target": "dug",
-      "hint": "معنی: «کندن»؛ الگو: تغییر واکه i → u؛ تلفظ: Base: /dɪɡ/ | Past/Participle: /dʌɡ/",
-      "acceptable": [
-        "dug",
-        "Dug"
-      ]
-    },
-    {
-      "card_id": "item_8_4",
-      "type": "mcq",
-      "prompt": "فعل «stick» را به اسم مفعول تبدیل کن (معنی: «چسبیدن؛ فروکردن»).",
-      "target": "stuck",
-      "hint": "معنی: «چسبیدن؛ فروکردن»؛ الگو: تغییر واکه i → u؛ تلفظ: Base: /stɪk/ | Past/Participle: /stʌk/",
-      "options": [
-        "cut",
-        "stuck",
-        "put",
-        "let"
-      ]
-    },
-    {
-      "card_id": "item_8_5",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «strike / ___ / ___»، شکل شکل پایه را بنویس.",
-      "target": "strike",
-      "hint": "معنی: «ضربه زدن»؛ الگو: تغییر واکه i → u؛ تلفظ: Base: /straɪk/ | Past/Participle: /strʌk/",
-      "acceptable": [
-        "strike",
-        "Strike"
-      ]
-    },
-    {
-      "card_id": "item_8_6",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «hang» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: گذشته ساده)",
-      "target": "hung",
-      "hint": "معنی: «آویختن»؛ الگو: تغییر واکه a → u؛ تلفظ: Base: /hæŋ/ | Past/Participle: /hʌŋ/",
-      "options": [
-        "cut",
-        "let",
-        "hung",
-        "put"
-      ]
-    },
-    {
-      "card_id": "item_9_1",
-      "type": "typing",
-      "prompt": "جای خالی را با اسم مفعول فعل «find» کامل کن: Yesterday, they ___ it.",
-      "target": "found",
-      "hint": "معنی: «پیدا کردن»؛ الگو: این گروه‌ها واکهٔ میانی خود را عوض می‌کنند و در پایان به ound یا ood می‌رسند (-ind → -ound)؛ تلفظ: Base: /faɪnd/ | Past/Participle: /faʊnd/",
-      "acceptable": [
-        "found",
-        "Found"
-      ]
-    },
-    {
-      "card_id": "item_9_2",
-      "type": "mcq",
-      "prompt": "فعل «bind» را به شکل پایه تبدیل کن (معنی: «بستن؛ مقید کردن»).",
-      "target": "bind",
-      "hint": "معنی: «بستن؛ مقید کردن»؛ الگو: الگوی -ind → -ound؛ تلفظ: Base: /baɪnd/ | Past/Participle: /baʊnd/",
-      "options": [
-        "cut",
-        "let",
-        "bind",
-        "put"
-      ]
-    },
-    {
-      "card_id": "item_9_3",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «grind / ___ / ___»، شکل گذشته ساده را بنویس.",
-      "target": "ground",
-      "hint": "معنی: «آسیاب کردن»؛ الگو: الگوی -ind → -ound؛ تلفظ: Base: /ɡraɪnd/ | Past/Participle: /ɡraʊnd/",
-      "acceptable": [
-        "ground",
-        "Ground"
-      ]
-    },
-    {
-      "card_id": "item_9_4",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «wind» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: اسم مفعول)",
-      "target": "wound",
-      "hint": "معنی: «پیچیدن؛ کوک کردن»؛ الگو: نکته سند: wind به معنی «پیچیدن/کوک کردن» (/waɪnd/) با wind به معنی «باد» (/wɪnd/) اشتباه نشود.؛ تلفظ: Base: /waɪnd/ | Past/Participle: /waʊnd/",
-      "options": [
-        "cut",
-        "let",
-        "wound",
-        "put"
-      ]
-    },
-    {
-      "card_id": "item_9_5",
-      "type": "typing",
-      "prompt": "جای خالی را با شکل پایه فعل «stand» کامل کن: Yesterday, they ___ it.",
-      "target": "stand",
-      "hint": "معنی: «ایستادن»؛ الگو: الگوی -and → -ood؛ تلفظ: Base: /stænd/ | Past/Participle: /stʊd/",
-      "acceptable": [
-        "stand",
-        "Stand"
-      ]
-    },
-    {
-      "card_id": "item_9_6",
-      "type": "mcq",
-      "prompt": "فعل «understand» را به گذشته ساده تبدیل کن (معنی: «فهمیدن»).",
-      "target": "understood",
-      "hint": "معنی: «فهمیدن»؛ الگو: الگوی -and → -ood؛ تلفظ: Base: /ˌʌndərˈstænd/ | Past/Participle: /ˌʌndərˈstʊd/",
-      "options": [
-        "let",
-        "cut",
-        "understood",
-        "put"
-      ]
-    },
-    {
-      "card_id": "item_10_1",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «hold / ___ / ___»، شکل اسم مفعول را بنویس.",
-      "target": "held",
-      "hint": "معنی: «نگه‌داشتن»؛ الگو: افعال پرکاربرد، الگوی مشترک ندارند؛ سه شکل را با هم به خاطر بسپار؛ تلفظ: Base: /hoʊld/ | Past/Participle: /hɛld/",
-      "acceptable": [
-        "held",
-        "Held"
-      ]
-    },
-    {
-      "card_id": "item_10_2",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «leave» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: شکل پایه)",
-      "target": "leave",
-      "hint": "معنی: «ترک کردن»؛ الگو: افعال منتخب الگوی A–B–B؛ تلفظ: Base: /liːv/ | Past/Participle: /lɛft/",
-      "options": [
-        "leave",
-        "let",
-        "cut",
-        "put"
-      ]
-    },
-    {
-      "card_id": "item_10_3",
-      "type": "typing",
-      "prompt": "جای خالی را با گذشته ساده فعل «lose» کامل کن: Yesterday, they ___ it.",
-      "target": "lost",
-      "hint": "معنی: «گم کردن؛ باختن»؛ الگو: افعال منتخب الگوی A–B–B؛ تلفظ: Base: /luːz/ | Past/Participle: /lɔːst/",
-      "acceptable": [
-        "lost",
-        "Lost"
-      ]
-    },
-    {
-      "card_id": "item_10_4",
-      "type": "mcq",
-      "prompt": "فعل «shoot» را به اسم مفعول تبدیل کن (معنی: «شلیک کردن»).",
-      "target": "shot",
-      "hint": "معنی: «شلیک کردن»؛ الگو: افعال منتخب الگوی A–B–B؛ تلفظ: Base: /ʃuːt/ | Past/Participle: /ʃɒt/",
-      "options": [
-        "put",
-        "cut",
-        "let",
-        "shot"
-      ]
-    },
-    {
-      "card_id": "item_11_1",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «begin / ___ / ___»، شکل شکل پایه را بنویس.",
-      "target": "begin",
-      "hint": "معنی: «آغاز کردن»؛ الگو: الگوی پرکاربرد: i در پایه، a در گذشته و u در اسم مفعول؛ تلفظ: Base: /bɪˈɡɪn/ | Past: /bɪˈɡæn/ | Participle: /bɪˈɡʌn/",
-      "acceptable": [
-        "begin",
-        "Begin"
-      ]
-    },
-    {
-      "card_id": "item_11_2",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «drink» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: گذشته ساده)",
-      "target": "drank",
-      "hint": "معنی: «نوشیدن»؛ الگو: الگوی i → a → u؛ تلفظ: Base: /drɪŋk/ | Past: /dræŋk/ | Participle: /drʌŋk/",
-      "options": [
-        "let",
-        "cut",
-        "put",
-        "drank"
-      ]
-    },
-    {
-      "card_id": "item_11_3",
-      "type": "typing",
-      "prompt": "جای خالی را با اسم مفعول فعل «sing» کامل کن: Yesterday, they ___ it.",
-      "target": "sung",
-      "hint": "معنی: «آواز خواندن»؛ الگو: الگوی i → a → u؛ تلفظ: Base: /sɪŋ/ | Past: /sæŋ/ | Participle: /sʌŋ/",
-      "acceptable": [
-        "sung",
-        "Sung"
-      ]
-    },
-    {
-      "card_id": "item_11_4",
-      "type": "mcq",
-      "prompt": "فعل «ring» را به شکل پایه تبدیل کن (معنی: «زنگ زدن»).",
-      "target": "ring",
-      "hint": "معنی: «زنگ زدن»؛ الگو: الگوی i → a → u؛ تلفظ: Base: /rɪŋ/ | Past: /ræŋ/ | Participle: /rʌŋ/",
-      "options": [
-        "ring",
-        "let",
-        "cut",
-        "put"
-      ]
-    },
-    {
-      "card_id": "item_11_5",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «swim / ___ / ___»، شکل گذشته ساده را بنویس.",
-      "target": "swam",
-      "hint": "معنی: «شنا کردن»؛ الگو: الگوی i → a → u؛ تلفظ: Base: /swɪm/ | Past: /swæm/ | Participle: /swʌm/",
-      "acceptable": [
-        "swam",
-        "Swam"
-      ]
-    },
-    {
-      "card_id": "item_11_6",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «sink» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: اسم مفعول)",
-      "target": "sunk",
-      "hint": "معنی: «غرق شدن»؛ الگو: الگوی i → a → u؛ تلفظ: Base: /sɪŋk/ | Past: /sæŋk/ | Participle: /sʌŋk/",
-      "options": [
-        "sunk",
-        "let",
-        "put",
-        "cut"
-      ]
-    },
-    {
-      "card_id": "item_11_7",
-      "type": "typing",
-      "prompt": "جای خالی را با شکل پایه فعل «spring» کامل کن: Yesterday, they ___ it.",
-      "target": "spring",
-      "hint": "معنی: «جهیدن؛ برخاستن»؛ الگو: الگوی i → a → u؛ تلفظ: Base: /sprɪŋ/ | Past: /spræŋ/ | Participle: /sprʌŋ/",
-      "acceptable": [
-        "spring",
-        "Spring"
-      ]
-    },
-    {
-      "card_id": "item_11_8",
-      "type": "mcq",
-      "prompt": "فعل «shrink» را به گذشته ساده تبدیل کن (معنی: «کوچک شدن»).",
-      "target": "shrank",
-      "hint": "معنی: «کوچک شدن»؛ الگو: الگوی i → a → u؛ تلفظ: Base: /ʃrɪŋk/ | Past: /ʃræŋk/ | Participle: /ʃrʌŋk/",
-      "options": [
-        "shrank",
-        "let",
-        "cut",
-        "put"
-      ]
-    },
-    {
-      "card_id": "item_11_9",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «stink / ___ / ___»، شکل اسم مفعول را بنویس.",
-      "target": "stunk",
-      "hint": "معنی: «بوی بد دادن»؛ الگو: یادآوری منبع: فوری بدو سه حالت فعل دویدن run در کارت ۱ را مرور کن!؛ تلفظ: Base: /stɪŋk/ | Past: /stæŋk/ | Participle: /stʌŋk/",
-      "acceptable": [
-        "stunk",
-        "Stunk"
-      ]
-    },
-    {
-      "card_id": "item_12_1",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «eat» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: شکل پایه)",
-      "target": "eat",
-      "hint": "معنی: «خوردن»؛ الگو: هر سه صورت تغییر می‌کنند؛ شکل سوم اغلب با en پایان می‌یابد.؛ تلفظ: Base: /iːt/ | Past: /eɪt/ | Participle: /ˈiːtn/",
-      "options": [
-        "let",
-        "cut",
-        "eat",
-        "put"
-      ]
-    },
-    {
-      "card_id": "item_12_2",
-      "type": "typing",
-      "prompt": "جای خالی را با گذشته ساده فعل «fall» کامل کن: Yesterday, they ___ it.",
-      "target": "fell",
-      "hint": "معنی: «افتادن»؛ الگو: الگوی سه‌شکلی A–B–C؛ تلفظ: Base: /fɔːl/ | Past: /fɛl/ | Participle: /ˈfɔːlən/",
-      "acceptable": [
-        "fell",
-        "Fell"
-      ]
-    },
-    {
-      "card_id": "item_12_3",
-      "type": "mcq",
-      "prompt": "فعل «give» را به اسم مفعول تبدیل کن (معنی: «دادن»).",
-      "target": "given",
-      "hint": "معنی: «دادن»؛ الگو: الگوی سه‌شکلی A–B–C؛ تلفظ: Base: /ɡɪv/ | Past: /ɡeɪv/ | Participle: /ˈɡɪvn/",
-      "options": [
-        "cut",
-        "put",
-        "given",
-        "let"
-      ]
-    },
-    {
-      "card_id": "item_12_4",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «take / ___ / ___»، شکل شکل پایه را بنویس.",
-      "target": "take",
-      "hint": "معنی: «گرفتن؛ بردن»؛ الگو: الگوی سه‌شکلی A–B–C؛ تلفظ: Base: /teɪk/ | Past: /tʊk/ | Participle: /ˈteɪkən/",
-      "acceptable": [
-        "take",
-        "Take"
-      ]
-    },
-    {
-      "card_id": "item_12_5",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «drive» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: گذشته ساده)",
-      "target": "drove",
-      "hint": "معنی: «رانندگی کردن»؛ الگو: الگوی سه‌شکلی A–B–C؛ تلفظ: Base: /draɪv/ | Past: /droʊv/ | Participle: /ˈdrɪvn/",
-      "options": [
-        "put",
-        "let",
-        "cut",
-        "drove"
-      ]
-    },
-    {
-      "card_id": "item_12_6",
-      "type": "typing",
-      "prompt": "جای خالی را با اسم مفعول فعل «ride» کامل کن: Yesterday, they ___ it.",
-      "target": "ridden",
-      "hint": "معنی: «سوار شدن»؛ الگو: یادآوری نکته املایی سند: ride → ridden (دو n در اسم مفعول)؛ تلفظ: Base: /raɪd/ | Past: /roʊd/ | Participle: /ˈrɪdn/",
-      "acceptable": [
-        "ridden",
-        "Ridden"
-      ]
-    },
-    {
-      "card_id": "item_12_7",
-      "type": "mcq",
-      "prompt": "فعل «write» را به شکل پایه تبدیل کن (معنی: «نوشتن»).",
-      "target": "write",
-      "hint": "معنی: «نوشتن»؛ الگو: یادآوری نکته املایی سند: write → written (دو t در اسم مفعول)؛ تلفظ: Base: /raɪt/ | Past: /roʊt/ | Participle: /ˈrɪtn/",
-      "options": [
-        "write",
-        "put",
-        "cut",
-        "let"
-      ]
-    },
-    {
-      "card_id": "item_13_1",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «speak / ___ / ___»، شکل گذشته ساده را بنویس.",
-      "target": "spoke",
-      "hint": "معنی: «صحبت کردن»؛ الگو: گذشته معمولاً واکهٔ تازه‌ای دارد و اسم مفعول با en ساخته می‌شود.؛ تلفظ: Base: /spiːk/ | Past: /spoʊk/ | Participle: /ˈspoʊkən/",
-      "acceptable": [
-        "spoke",
-        "Spoke"
-      ]
-    },
-    {
-      "card_id": "item_13_2",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «break» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: اسم مفعول)",
-      "target": "broken",
-      "hint": "معنی: «شکستن»؛ الگو: تغییر واکه + پایان با en؛ تلفظ: Base: /breɪk/ | Past: /broʊk/ | Participle: /ˈbroʊkən/",
-      "options": [
-        "let",
-        "put",
-        "cut",
-        "broken"
-      ]
-    },
-    {
-      "card_id": "item_13_3",
-      "type": "typing",
-      "prompt": "جای خالی را با شکل پایه فعل «steal» کامل کن: Yesterday, they ___ it.",
-      "target": "steal",
-      "hint": "معنی: «دزدیدن»؛ الگو: تغییر واکه + پایان با en؛ تلفظ: Base: /stiːl/ | Past: /stoʊl/ | Participle: /ˈstoʊlən/",
-      "acceptable": [
-        "steal",
-        "Steal"
-      ]
-    },
-    {
-      "card_id": "item_13_4",
-      "type": "mcq",
-      "prompt": "فعل «wake» را به گذشته ساده تبدیل کن (معنی: «بیدار شدن»).",
-      "target": "woke",
-      "hint": "معنی: «بیدار شدن»؛ الگو: تغییر واکه + پایان با en؛ تلفظ: Base: /weɪk/ | Past: /woʊk/ | Participle: /ˈwoʊkən/",
-      "options": [
-        "put",
-        "woke",
-        "cut",
-        "let"
-      ]
-    },
-    {
-      "card_id": "item_13_5",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «choose / ___ / ___»، شکل اسم مفعول را بنویس.",
-      "target": "chosen",
-      "hint": "معنی: «انتخاب کردن»؛ الگو: تغییر واکه + پایان با en؛ تلفظ: Base: /tʃuːz/ | Past: /tʃoʊz/ | Participle: /ˈtʃoʊzn/",
-      "acceptable": [
-        "chosen",
-        "Chosen"
-      ]
-    },
-    {
-      "card_id": "item_13_6",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «freeze» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: شکل پایه)",
-      "target": "freeze",
-      "hint": "معنی: «یخ زدن»؛ الگو: تغییر واکه + پایان با en؛ تلفظ: Base: /friːz/ | Past: /froʊz/ | Participle: /ˈfroʊzn/",
-      "options": [
-        "cut",
-        "let",
-        "freeze",
-        "put"
-      ]
-    },
-    {
-      "card_id": "item_13_7",
-      "type": "typing",
-      "prompt": "جای خالی را با گذشته ساده فعل «shake» کامل کن: Yesterday, they ___ it.",
-      "target": "shook",
-      "hint": "معنی: «تکان دادن»؛ الگو: تغییر واکه + پایان با en؛ تلفظ: Base: /ʃeɪk/ | Past: /ʃʊk/ | Participle: /ˈʃeɪkən/",
-      "acceptable": [
-        "shook",
-        "Shook"
-      ]
-    },
-    {
-      "card_id": "item_13_8",
-      "type": "mcq",
-      "prompt": "فعل «forsake» را به اسم مفعول تبدیل کن (معنی: «ترک کردن»).",
-      "target": "forsaken",
-      "hint": "معنی: «ترک کردن»؛ الگو: نکته سند: اینها شکل رایج‌اند، بعضی افعال صورت‌های منطقه‌ای دیگری هم دارند.؛ تلفظ: Base: /fərˈseɪk/ | Past: /fərˈsʊk/ | Participle: /fərˈseɪkən/",
-      "options": [
-        "let",
-        "cut",
-        "put",
-        "forsaken"
-      ]
-    },
-    {
-      "card_id": "item_14_1",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «fly / ___ / ___»، شکل شکل پایه را بنویس.",
-      "target": "fly",
-      "hint": "معنی: «پرواز کردن»؛ الگو: الگوی -ew → -own: گذشته با ew و اسم مفعول با own؛ تلفظ: Base: /flaɪ/ | Past: /fluː/ | Participle: /floʊn/",
-      "acceptable": [
-        "fly",
-        "Fly"
-      ]
-    },
-    {
-      "card_id": "item_14_2",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «blow» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: گذشته ساده)",
-      "target": "blew",
-      "hint": "معنی: «وزیدن؛ دمیدن»؛ الگو: الگوی -ew → -own؛ تلفظ: Base: /bloʊ/ | Past: /bluː/ | Participle: /bloʊn/",
-      "options": [
-        "cut",
-        "blew",
-        "put",
-        "let"
-      ]
-    },
-    {
-      "card_id": "item_14_3",
-      "type": "typing",
-      "prompt": "جای خالی را با اسم مفعول فعل «draw» کامل کن: Yesterday, they ___ it.",
-      "target": "drawn",
-      "hint": "معنی: «کشیدن؛ رسم کردن»؛ الگو: الگوی -ew → -own؛ تلفظ: Base: /drɔː/ | Past: /druː/ | Participle: /drɔːn/",
-      "acceptable": [
-        "drawn",
-        "Drawn"
-      ]
-    },
-    {
-      "card_id": "item_14_4",
-      "type": "mcq",
-      "prompt": "فعل «grow» را به شکل پایه تبدیل کن (معنی: «رشد کردن»).",
-      "target": "grow",
-      "hint": "معنی: «رشد کردن»؛ الگو: الگوی -ew → -own؛ تلفظ: Base: /ɡroʊ/ | Past: /ɡruː/ | Participle: /ɡroʊn/",
-      "options": [
-        "grow",
-        "cut",
-        "put",
-        "let"
-      ]
-    },
-    {
-      "card_id": "item_14_5",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «know / ___ / ___»، شکل گذشته ساده را بنویس.",
-      "target": "knew",
-      "hint": "معنی: «دانستن»؛ الگو: الگوی -ew → -own؛ تلفظ: Base: /noʊ/ | Past: /nuː/ | Participle: /noʊn/",
-      "acceptable": [
-        "knew",
-        "Knew"
-      ]
-    },
-    {
-      "card_id": "item_14_6",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «throw» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: اسم مفعول)",
-      "target": "thrown",
-      "hint": "معنی: «پرتاب کردن»؛ الگو: الگوی -ew → -own؛ تلفظ: Base: /θroʊ/ | Past: /θruː/ | Participle: /θroʊn/",
-      "options": [
-        "put",
-        "thrown",
-        "cut",
-        "let"
-      ]
-    },
-    {
-      "card_id": "item_14_7",
-      "type": "typing",
-      "prompt": "جای خالی را با شکل پایه فعل «show» کامل کن: Yesterday, they ___ it.",
-      "target": "show",
-      "hint": "معنی: «نشان دادن»؛ الگو: نکته سند: show گذشتهٔ رایج showed است؛ شکل سوم shown است (گاهی showed نیز به‌کار می‌رود)؛ تلفظ: Base: /ʃoʊ/ | Past: /ʃoʊd/ | Participle: /ʃoʊn/",
-      "acceptable": [
-        "show",
-        "Show"
-      ]
-    },
-    {
-      "card_id": "item_14_8",
-      "type": "mcq",
-      "prompt": "فعل «sew» را به گذشته ساده تبدیل کن (معنی: «دوختن»).",
-      "target": "sewed",
-      "hint": "معنی: «دوختن»؛ الگو: صورت‌های هم‌الگو و نزدیک؛ تلفظ: Base: /soʊ/ | Past: /soʊd/ | Participle: /soʊn/",
-      "options": [
-        "put",
-        "cut",
-        "sewed",
-        "let"
-      ]
-    },
-    {
-      "card_id": "item_14_9",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «mow / ___ / ___»، شکل اسم مفعول را بنویس.",
-      "target": "mown",
-      "hint": "معنی: «چمن‌زنی کردن»؛ الگو: صورت‌های هم‌الگو و نزدیک؛ تلفظ: Base: /moʊ/ | Past: /moʊd/ | Participle: /moʊn/",
-      "acceptable": [
-        "mown",
-        "Mown"
-      ]
-    },
-    {
-      "card_id": "item_14_10",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «sow» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: شکل پایه)",
-      "target": "sow",
-      "hint": "معنی: «کاشتن»؛ الگو: یادآوری‌های سند: ۱. تلفظ read در کارت ۱ پایه /riːd/ و گذشته /red/ است. ۲. fought با thought هم‌قافیه است. ۳. الگوی A–B–B در ۹ گروه شامل کارتهای ۳ تا ۱۰ و فعل lay وجود دارد.؛ تلفظ: Base: /soʊ/ | Past: /soʊd/ | Participle: /soʊn/",
-      "options": [
-        "let",
-        "cut",
-        "sow",
-        "put"
-      ]
-    },
-    {
-      "card_id": "item_15_1",
-      "type": "typing",
-      "prompt": "جای خالی را با گذشته ساده فعل «be» کامل کن: Yesterday, they ___ it.",
-      "target": "was/were",
-      "hint": "معنی: «بودن»؛ الگو: افعال بنیادین؛ افعال بسیار رایج و چند صورت خاص؛ شکل‌های جدول را در جمله تمرین کنید؛ تلفظ: Base: /biː/ | Past: /wɒz, wɜːr/ | Participle: /bɪn, biːn/",
-      "acceptable": [
-        "was/were",
-        "Was/were"
-      ]
-    },
-    {
-      "card_id": "item_15_2",
-      "type": "mcq",
-      "prompt": "فعل «do» را به اسم مفعول تبدیل کن (معنی: «انجام دادن»).",
-      "target": "done",
-      "hint": "معنی: «انجام دادن»؛ الگو: افعال بنیادین؛ تلفظ: Base: /duː/ | Past: /dɪd/ | Participle: /dʌn/",
-      "options": [
-        "put",
-        "let",
-        "cut",
-        "done"
-      ]
-    },
-    {
-      "card_id": "item_15_3",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «go / ___ / ___»، شکل شکل پایه را بنویس.",
-      "target": "go",
-      "hint": "معنی: «رفتن»؛ الگو: افعال بنیادین؛ تلفظ: Base: /ɡoʊ/ | Past: /wɛnt/ | Participle: /ɡɒn/",
-      "acceptable": [
-        "go",
-        "Go"
-      ]
-    },
-    {
-      "card_id": "item_15_4",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «see» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: گذشته ساده)",
-      "target": "saw",
-      "hint": "معنی: «دیدن»؛ الگو: افعال بنیادین؛ تلفظ: Base: /siː/ | Past: /sɔː/ | Participle: /siːn/",
-      "options": [
-        "put",
-        "saw",
-        "cut",
-        "let"
-      ]
-    },
-    {
-      "card_id": "item_15_5",
-      "type": "typing",
-      "prompt": "جای خالی را با اسم مفعول فعل «wear» کامل کن: Yesterday, they ___ it.",
-      "target": "worn",
-      "hint": "معنی: «پوشیدن»؛ الگو: دیگر استثناهای کاربردی؛ تلفظ: Base: /wɛər/ | Past: /wɔːr/ | Participle: /wɔːrn/",
-      "acceptable": [
-        "worn",
-        "Worn"
-      ]
-    },
-    {
-      "card_id": "item_15_6",
-      "type": "mcq",
-      "prompt": "فعل «tear» را به شکل پایه تبدیل کن (معنی: «پاره کردن»).",
-      "target": "tear",
-      "hint": "معنی: «پاره کردن»؛ الگو: دیگر استثناهای کاربردی؛ تلفظ: Base: /tɛər/ | Past: /tɔːr/ | Participle: /tɔːrn/",
-      "options": [
-        "tear",
-        "put",
-        "let",
-        "cut"
-      ]
-    },
-    {
-      "card_id": "item_15_7",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «swear / ___ / ___»، شکل گذشته ساده را بنویس.",
-      "target": "swore",
-      "hint": "معنی: «قسم خوردن»؛ الگو: دیگر استثناهای کاربردی؛ تلفظ: Base: /swɛər/ | Past: /swɔːr/ | Participle: /swɔːrn/",
-      "acceptable": [
-        "swore",
-        "Swore"
-      ]
-    },
-    {
-      "card_id": "item_15_8",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «bear» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: اسم مفعول)",
-      "target": "borne",
-      "hint": "معنی: «حمل/تحمل کردن»؛ الگو: نکته سند: قسمت سوم bear به معنی حمل/تحمل‌کردن می‌شود borne و اگر بدون e آخر به شکل born باشد برای تولد به کار می‌رود.؛ تلفظ: Base: /bɛər/ | Past: /bɔːr/ | Participle: /bɔːrn/",
-      "options": [
-        "borne",
-        "put",
-        "let",
-        "cut"
-      ]
-    },
-    {
-      "card_id": "item_15_9",
-      "type": "typing",
-      "prompt": "جای خالی را با شکل پایه فعل «get» کامل کن: Yesterday, they ___ it.",
-      "target": "get",
-      "hint": "معنی: «گرفتن؛ به‌دست آوردن»؛ الگو: نکته سند: برای قسمت سوم get آمریکایی‌اش gotten و بریتانیایی‌اش got است.؛ تلفظ: Base: /ɡɛt/ | Past: /ɡɒt/ | Participle: /ˈɡɒtn, ɡɒt/",
-      "acceptable": [
-        "get",
-        "Get"
-      ]
-    },
-    {
-      "card_id": "item_15_10",
-      "type": "mcq",
-      "prompt": "فعل «beat» را به گذشته ساده تبدیل کن (معنی: «زدن؛ شکست دادن»).",
-      "target": "beat",
-      "hint": "معنی: «زدن؛ شکست دادن»؛ الگو: دیگر استثناهای کاربردی؛ تلفظ: Base: /biːt/ | Past: /biːt/ | Participle: /ˈbiːtn/",
-      "options": [
-        "put",
-        "cut",
-        "beat",
-        "let"
-      ]
-    },
-    {
-      "card_id": "item_15_11",
-      "type": "typing",
-      "prompt": "در سه‌گانهٔ «lay / ___ / ___»، شکل اسم مفعول را بنویس.",
-      "target": "laid",
-      "hint": "معنی: «گذاشتن؛ قرار دادن»؛ الگو: نکته سند: فعل lay به معنی گذاشتن با گذشته ساده فعل lie که lay است اشتباه نشود!؛ تلفظ: Base: /leɪ/ | Past/Participle: /leɪd/",
-      "acceptable": [
-        "laid",
-        "Laid"
-      ]
-    },
-    {
-      "card_id": "item_15_12",
-      "type": "mcq",
-      "prompt": "فرم درست فعل «lie» را در جای خالی انتخاب کن: They have ___ it. (شکل مورد سنجش: شکل پایه)",
-      "target": "lie",
-      "hint": "معنی: «دراز کشیدن»؛ الگو: نکته سند: فعل lie به معنی دروغ گفتن باقاعده است و قسمت ۲ و ۳ یکسان lied دارد! اما فعل lie به معنی دراز کشیدن، قسمت ۲ و ۳ اش lay و lain است!؛ تلفظ: Base: /laɪ/ | Past: /leɪ/ | Participle: /leɪn/",
-      "options": [
-        "let",
-        "lie",
-        "cut",
-        "put"
-      ]
+        "What I want to know",
+        "what i want to know",
+        "Want to know",
+        "چه می‌خواهم بدانم",
+        "آنچه می‌خواهم یاد بگیرم"
+      ],
+      "hint": "K = What I Know, W = What I Want to know, L = What I Learned."
     }
   ]
 }

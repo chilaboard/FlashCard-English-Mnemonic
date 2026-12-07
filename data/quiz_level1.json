@@ -3,600 +3,575 @@
     "id": 1,
     "level": "easy",
     "type": "multiple_choice",
-    "question": "What is the Past Simple form of the verb \"cut\"?",
+    "question": "What is the standard mnemonic for remembering the order of multiple adjectives before a noun in English?",
     "options": [
-      "cut",
-      "cutted",
-      "cot",
-      "cutting"
+      "OSASCOMP",
+      "SVOMPT",
+      "FANBOYS",
+      "PAVPANIC"
     ],
-    "answer": "cut",
-    "explanation": "فعل cut از افعال الگوی A-A-A است و هر سه شکل گذشته و اسم مفعول آن عیناً cut باقی می‌ماند."
+    "answer": "OSASCOMP",
+    "explanation": "یادیار OSASCOMP ترتیب استاندارد صفت‌های چندگانه پیش از اسم (نظر، اندازه، سن، شکل، رنگ، ملیت، جنس و کاربرد) را نشان می‌دهد."
   },
   {
     "id": 2,
     "level": "easy",
     "type": "fill_blank",
-    "question": "The Past Simple form of the verb \"put\" is _____.",
+    "question": "In the adjective order mnemonic OSASCOMP, the letter 'C' stands for _____.",
     "options": [],
-    "answer": "put",
-    "explanation": "فعل put در هر سه شکل مصدر، گذشته ساده و اسم مفعول کاملاً یکسان (put) است."
+    "answer": "Color",
+    "explanation": "در سرواژه OSASCOMP، حرف C بیانگر Color (رنگ) است که پس از Shape (شکل) و پیش از Origin (ملیت/منشأ) قرار می‌گیرد."
   },
   {
     "id": 3,
     "level": "easy",
     "type": "multiple_choice",
-    "question": "What is the Persian meaning of the verb \"shut\"?",
+    "question": "In the Persian equivalent mnemonic «شکاس شرمجا» for adjective order, what does the final letter «ا» represent?",
     "options": [
-      "بستن",
-      "شکستن",
-      "پریدن",
-      "انداختن"
+      "اسم",
+      "اندازه",
+      "اشاره",
+      "اصالت"
     ],
-    "answer": "بستن",
-    "explanation": "معنی پایه فعل shut «بستن» است و هر سه شکل آن یکسان (shut - shut - shut) است."
+    "answer": "اسم",
+    "explanation": "در معادل فارسی «شکاس شرمجا»، برخلاف OSASCOMP، حرف «ا» در انتهای مخفف قرار گرفته و نشان‌دهنده «اسم» است."
   },
   {
     "id": 4,
     "level": "easy",
     "type": "fill_blank",
-    "question": "The verb \"hit\" belongs to the A-A-A pattern, so its Past Participle is _____.",
+    "question": "When a determiner such as 'those', 'the', or 'my' is added to the beginning of OSASCOMP, the extended mnemonic becomes _____.",
     "options": [],
-    "answer": "hit",
-    "explanation": "در الگوی A-A-A، شکل گذشته و اسم مفعول تغییری نمی‌کند؛ بنابراین اسم مفعول hit همان hit است."
+    "answer": "DOSASCOMP",
+    "explanation": "با افزودن حرف D به ابتدای OSASCOMP که مخفف Determiner (معرف) است، یادیار گسترش‌یافته DOSASCOMP ساخته می‌شود."
   },
   {
     "id": 5,
     "level": "easy",
     "type": "multiple_choice",
-    "question": "Which verb means \"صدمه زدن / آسیب دیدن\" and has the same form in Past Simple and Past Participle?",
+    "question": "Which mnemonic illustrates the standard word order of a declarative sentence including adverbs of manner, place, and time?",
     "options": [
-      "hurt",
-      "hunt",
-      "hear",
-      "hate"
+      "SVOMPT",
+      "QUASM",
+      "DOSASCOMP",
+      "THAMOS"
     ],
-    "answer": "hurt",
-    "explanation": "فعل hurt به معنی صدمه زدن/درد گرفتن است و هر سه شکل آن hurt - hurt - hurt است."
+    "answer": "SVOMPT",
+    "explanation": "یادیار SVOMPT ترتیب استاندارد اجزای جمله خبری یعنی فاعل، فعل، مفعول و قیود حالت، مکان و زمان را مشخص می‌کند."
   },
   {
     "id": 6,
     "level": "easy",
     "type": "fill_blank",
-    "question": "The Past Simple of \"come\" is came, and its Past Participle is _____.",
+    "question": "In the sentence structure mnemonic SAVOMPT, the letter 'A' stands for _____ of frequency.",
     "options": [],
-    "answer": "come",
-    "explanation": "فعل come از الگوی A-B-A پیروی می‌کند (come - came - come) و اسم مفعول آن دوباره come می‌شود."
+    "answer": "Adverb",
+    "explanation": "در الگوی SAVOMPT، حرف A مخفف Adverb of frequency (قید تکرار) است که میان فاعل و فعل اصلی قرار می‌گیرد."
   },
   {
     "id": 7,
     "level": "easy",
     "type": "multiple_choice",
-    "question": "What is the Past Simple form of \"become\"?",
+    "question": "What is the correct order of the three adverbs at the end of an English sentence according to the MPT rule?",
     "options": [
-      "became",
-      "becomed",
-      "become",
-      "becoming"
+      "Manner, Place, Time",
+      "Manner, Purpose, Time",
+      "Material, Place, Time",
+      "Manner, Pronoun, Time"
     ],
-    "answer": "became",
-    "explanation": "فعل become مانند come رفتار می‌کند و گذشتهٔ ساده آن became است."
+    "answer": "Manner, Place, Time",
+    "explanation": "بر اساس یادیار MPT، ترتیب استاندارد قیود در انتهای جمله به صورت حالت (Manner)، مکان (Place) و زمان (Time) است."
   },
   {
     "id": 8,
     "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Past Simple form of \"bring\"?",
-    "options": [
-      "brought",
-      "bought",
-      "brang",
-      "bringed"
-    ],
-    "answer": "brought",
-    "explanation": "گذشتهٔ ساده فعل bring کلمهٔ brought است (با bought از فعل buy اشتباه نشود)."
+    "type": "fill_blank",
+    "question": "The basic formula for forming Wh-questions in English is _____, which stands for Question word, Auxiliary, Subject, and Main verb.",
+    "options": [],
+    "answer": "QUASM",
+    "explanation": "فرمول QUASM الگوی پایه‌ای ساخت جملات پرسشی با کلمات پرسشی (کلمه پرسشی + فعل کمکی + فاعل + فعل اصلی) را نمایش می‌دهد."
   },
   {
     "id": 9,
     "level": "easy",
-    "type": "fill_blank",
-    "question": "The Past Simple form of \"keep\" is _____.",
-    "options": [],
-    "answer": "kept",
-    "explanation": "فعل keep بر اساس الگوی تغییر eep به ept، در گذشته و اسم مفعول تبدیل به kept می‌شود."
+    "type": "multiple_choice",
+    "question": "Which mnemonic helps learners memorize the eight parts of speech in English?",
+    "options": [
+      "PAVPANIC",
+      "AAAWWUBBIS",
+      "RAVEN",
+      "SQ3R"
+    ],
+    "answer": "PAVPANIC",
+    "explanation": "یادیار PAVPANIC برای به‌خاطرسپاری هشت نقش دستوری کلمات (ضمیر، صفت، فعل، حرف اضافه، قید، اسم، صوت و حرف ربط) به کار می‌رود."
   },
   {
     "id": 10,
     "level": "easy",
-    "type": "multiple_choice",
-    "question": "What are the Past Simple and Past Participle forms of \"buy\"?",
-    "options": [
-      "bought / bought",
-      "brought / brought",
-      "buyed / buyed",
-      "bout / bout"
-    ],
-    "answer": "bought / bought",
-    "explanation": "شکل دوم و سوم فعل buy هر دو bought است."
+    "type": "fill_blank",
+    "question": "In the rhythmic mnemonic VAN CAP PI for the eight parts of speech, the letter 'I' stands for _____.",
+    "options": [],
+    "answer": "Interjection",
+    "explanation": "در الگوی ریتمیک VAN CAP PI، حرف پایانی I مخفف Interjection (صوت یا حرف ندا) است."
   },
   {
     "id": 11,
     "level": "easy",
     "type": "multiple_choice",
-    "question": "What is the Past Simple form of the verb \"sell\"?",
+    "question": "Which mnemonic represents the seven coordinating conjunctions (For, And, Nor, But, Or, Yet, So)?",
     "options": [
-      "sold",
-      "selled",
-      "soled",
-      "sail"
+      "FANBOYS",
+      "THAMOS",
+      "SWABI",
+      "WABBITS"
     ],
-    "answer": "sold",
-    "explanation": "فعل sell در زمان گذشته ساده و اسم مفعول به sold تبدیل می‌شود (sell - sold - sold)."
+    "answer": "FANBOYS",
+    "explanation": "یادیار FANBOYS شامل هفت حرف ربط هم‌پایه است که دو بند مستقل را (معمولاً با یک ویرگول پیش از حرف ربط) به هم پیوند می‌دهند."
   },
   {
     "id": 12,
     "level": "easy",
     "type": "fill_blank",
-    "question": "The verb \"tell\" changes to _____ in the Past Simple tense.",
+    "question": "In the subordinating conjunction mnemonic SWABI, the letter 'W' stands for _____.",
     "options": [],
-    "answer": "told",
-    "explanation": "فعل tell طبق الگوی تغییر ell به old، در گذشته ساده told می‌شود."
+    "answer": "When",
+    "explanation": "در یادیار SWABI (شامل Since, When, After, Because, If)، حرف W نشان‌دهنده حرف ربط وابسته‌ساز When است."
   },
   {
     "id": 13,
     "level": "easy",
     "type": "multiple_choice",
-    "question": "Which verb means \"خوابیدن\" and changes to \"slept\" in the past tense?",
+    "question": "When a sentence begins with a dependent clause starting with an AAAWWUBBIS word, what punctuation mark is required at the end of that dependent clause?",
     "options": [
-      "sleep",
-      "sweep",
-      "slip",
-      "steep"
+      "A comma",
+      "A semicolon",
+      "Quotation marks",
+      "A period"
     ],
-    "answer": "sleep",
-    "explanation": "فعل sleep به معنی خوابیدن است و گذشته و اسم مفعول آن slept می‌باشد."
+    "answer": "A comma",
+    "explanation": "طبق قاعده AAAWWUBBIS، هرگاه جمله با یک بند وابسته آغاز شود، در پایان آن بند وابسته باید از کاما (ویرگول) استفاده کرد."
   },
   {
     "id": 14,
     "level": "easy",
     "type": "fill_blank",
-    "question": "The Past Simple form of \"say\" is _____.",
+    "question": "In the mnemonic WABBITS for adverbial clause conjunctions, the letter 'T' stands for _____.",
     "options": [],
-    "answer": "said",
-    "explanation": "فعل say با تغییر ay به aid در گذشته ساده و اسم مفعول به said تبدیل می‌شود."
+    "answer": "Though",
+    "explanation": "در یادیار WABBITS (شامل When, As, Because, Before, If, Though, Since)، حرف T بیانگر کلمه ربط Though است."
   },
   {
     "id": 15,
     "level": "easy",
     "type": "multiple_choice",
-    "question": "What is the Past Participle form of \"pay\"?",
+    "question": "What is the main purpose of using the 'A WHITE BUS' list of subordinating conjunctions in writing?",
     "options": [
-      "paid",
-      "payed",
-      "paying",
-      "poid"
+      "To increase sentence structure variety using dependent clauses",
+      "To remember the correct order of adjectives before a noun",
+      "To check capitalization rules in formal essays",
+      "To distinguish between commonly confused homophones"
     ],
-    "answer": "paid",
-    "explanation": "هر دو شکل گذشته و اسم مفعول فعل pay کلمهٔ paid است."
+    "answer": "To increase sentence structure variety using dependent clauses",
+    "explanation": "فهرست جامع وابسته‌سازهای A WHITE BUS به نویسنده کمک می‌کند با به‌کارگیری بندهای وابسته متنوع، از یکنواختی جملات در پاراگراف جلوگیری کند."
   },
   {
     "id": 16,
     "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Past Simple form of \"meet\"?",
-    "options": [
-      "met",
-      "meeted",
-      "meat",
-      "mate"
-    ],
-    "answer": "met",
-    "explanation": "فعل meet در گذشته ساده با کوتاه شدن واکه (ee به e) به met تبدیل می‌شود."
+    "type": "fill_blank",
+    "question": "Conjunctive adverbs in the _____ mnemonic (Therefore, However, Also, Meanwhile, Otherwise, Sometimes) are typically preceded by a semicolon and followed by a comma.",
+    "options": [],
+    "answer": "THAMOS",
+    "explanation": "قیود ربطی و انتقالی موجود در یادیار THAMOS برای ایجاد انتقال منطقی میان دو جمله مستقل به کار می‌روند و با نقطه‌ویرگول پیش از خود و ویرگول پس از خود نقطه‌گذاری می‌شوند."
   },
   {
     "id": 17,
     "level": "easy",
-    "type": "fill_blank",
-    "question": "The verb \"send\" changes to _____ in the Past Simple tense.",
-    "options": [],
-    "answer": "sent",
-    "explanation": "فعل send با تغییر حرف پایانی d به t در گذشته به sent تبدیل می‌شود."
+    "type": "multiple_choice",
+    "question": "Which word is spelled using the first letters of the sentence 'Big Elephants Can Always Understand Small Elephants'?",
+    "options": [
+      "because",
+      "bachelor",
+      "believe",
+      "between"
+    ],
+    "answer": "because",
+    "explanation": "سرواژه‌های عبارت «Big Elephants Can Always Understand Small Elephants» حروف B-E-C-A-U-S-E را می‌سازند که املای صحیح واژه because است."
   },
   {
     "id": 18,
     "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Persian meaning of the verb \"build\" (Past: built)?",
-    "options": [
-      "ساختن",
-      "سوزاندن",
-      "شنیدن",
-      "فروختن"
-    ],
-    "answer": "ساختن",
-    "explanation": "معنی پایه فعل build «ساختن» است و گذشته آن built می‌باشد."
+    "type": "fill_blank",
+    "question": "The spelling mnemonic 'A cat has _____ at the ends of its paws' helps distinguish the spelling of 'claws' from 'because'.",
+    "options": [],
+    "answer": "claws",
+    "explanation": "این جمله برای جلوگیری از خطای آوایی و املایی میان کلمه claws (پنجه‌ها) و پسوند cause در واژه because به کار می‌رود."
   },
   {
     "id": 19,
     "level": "easy",
-    "type": "fill_blank",
-    "question": "The Past Simple form of \"spend\" is _____.",
-    "options": [],
-    "answer": "spent",
-    "explanation": "فعل spend طبق قاعده تبدیل d به t در گذشته و اسم مفعول spent می‌شود."
+    "type": "multiple_choice",
+    "question": "Which silent letter is highlighted by the spelling mnemonic 'WE Do Not Eat Soup DAY'?",
+    "options": [
+      "d",
+      "w",
+      "s",
+      "n"
+    ],
+    "answer": "d",
+    "explanation": "عبارت «WE Do Not Eat Soup DAY» املای کلمه Wednesday را یادآوری می‌کند و کمک می‌کند حرف ناخوانای d اول از قلم نیفتد."
   },
   {
     "id": 20,
     "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Past Simple form of \"hear\"?",
-    "options": [
-      "heard",
-      "heared",
-      "heart",
-      "heardy"
-    ],
-    "answer": "heard",
-    "explanation": "فعل hear در زمان گذشته با افزودن d به صورت heard نوشته و تلفظ می‌شود."
+    "type": "fill_blank",
+    "question": "The phrase 'add your address' is a mnemonic used to remember that the word 'address' is spelled with two 'd's and two _____.",
+    "options": [],
+    "answer": "s's",
+    "explanation": "این یادیار یادآوری می‌کند که واژه address دارای دو حرف d (مانند کلمه add) و دو حرف s در پایان است."
   },
   {
     "id": 21,
     "level": "easy",
     "type": "multiple_choice",
-    "question": "What is the Past Simple form of the verb \"win\"?",
+    "question": "Which hidden word inside 'Antarctic' is highlighted by the mnemonic 'there is an arc in the Antarctic' to prevent spelling mistakes?",
     "options": [
-      "won",
-      "winned",
-      "wan",
-      "one"
+      "arc",
+      "art",
+      "ant",
+      "car"
     ],
-    "answer": "won",
-    "explanation": "فعل win با تغییر واکهٔ i به o/u در گذشته به won تبدیل می‌شود (win - won - won)."
+    "answer": "arc",
+    "explanation": "عبارت «there is an arc in the Antarctic» کمک می‌کند تا حرف c میانی (در کلمه arc) پیش از t در املای Antarctic جا نیفتد."
   },
   {
     "id": 22,
     "level": "easy",
     "type": "fill_blank",
-    "question": "The verb \"find\" changes to _____ in the Past Simple tense.",
+    "question": "The spelling mnemonic 'Was Bach a _____?' helps learners remember the 'Bach' letter sequence at the start of the word.",
     "options": [],
-    "answer": "found",
-    "explanation": "فعل find طبق الگوی ind به ound، در زمان گذشته و اسم مفعول به found تبدیل می‌شود."
+    "answer": "bachelor",
+    "explanation": "پرسش «Was Bach a bachelor?» برای به‌خاطرسپاری املای صحیح واژه bachelor (فرد مجرد) از طریق یادآوری نام آهنگساز معروف «باخ» به کار می‌رود."
   },
   {
     "id": 23,
     "level": "easy",
     "type": "multiple_choice",
-    "question": "What is the Past Simple form of \"stand\"?",
+    "question": "According to the RAVEN mnemonic (Remember: Affect = Verb, Effect = Noun), what part of speech is the word 'affect'?",
     "options": [
-      "stood",
-      "standed",
-      "stone",
-      "sted"
+      "Verb",
+      "Noun",
+      "Adjective",
+      "Adverb"
     ],
-    "answer": "stood",
-    "explanation": "فعل stand در گذشته به stood تبدیل می‌شود (stand - stood - stood)."
+    "answer": "Verb",
+    "explanation": "بر اساس یادیار RAVEN، واژه Affect که با A آغاز می‌شود یک فعل (Verb) و واژه Effect که با E آغاز می‌شود یک اسم (Noun) است."
   },
   {
     "id": 24,
     "level": "easy",
-    "type": "fill_blank",
-    "question": "The Past Simple form of \"understand\" is _____.",
-    "options": [],
-    "answer": "understood",
-    "explanation": "فعل understand مشابه stand مشتق شده و در گذشته به understood تبدیل می‌شود."
-  },
-  {
-    "id": 25,
-    "level": "easy",
-    "type": "multiple_choice",
-    "question": "Which verb means \"ترک کردن / باقی گذاشتن\" and changes to \"left\" in the past?",
-    "options": [
-      "leave",
-      "live",
-      "lose",
-      "lift"
-    ],
-    "answer": "leave",
-    "explanation": "فعل leave به معنی ترک کردن یا جا گذاشتن است و شکل گذشتهٔ آن left می‌باشد."
-  },
-  {
-    "id": 26,
-    "level": "easy",
-    "type": "fill_blank",
-    "question": "The Past Simple form of the verb \"lose\" (گم کردن / باختن) is _____.",
-    "options": [],
-    "answer": "lost",
-    "explanation": "فعل lose در گذشته ساده و اسم مفعول به صورت lost نوشته می‌شود."
-  },
-  {
-    "id": 27,
-    "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Past Simple form of \"hold\"?",
-    "options": [
-      "held",
-      "holded",
-      "holed",
-      "holden"
-    ],
-    "answer": "held",
-    "explanation": "فعل hold در زمان گذشته ساده به صورت held درمی‌آید (hold - held - held)."
-  },
-  {
-    "id": 28,
-    "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Past Simple form of \"dig\" (کندن / حفر کردن)?",
-    "options": [
-      "dug",
-      "digged",
-      "dag",
-      "dog"
-    ],
-    "answer": "dug",
-    "explanation": "فعل dig با تغییر واکه به u در گذشته و اسم مفعول به dug تبدیل می‌شود."
-  },
-  {
-    "id": 29,
-    "level": "easy",
-    "type": "fill_blank",
-    "question": "The verb \"begin\" follows the i-a-u pattern; its Past Simple form is _____.",
-    "options": [],
-    "answer": "began",
-    "explanation": "فعل begin در گذشته ساده began و در اسم مفعول begun می‌شود (الگوی i-a-u)."
-  },
-  {
-    "id": 30,
-    "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Past Simple form of \"drink\"?",
-    "options": [
-      "drank",
-      "drunk",
-      "drinked",
-      "dronk"
-    ],
-    "answer": "drank",
-    "explanation": "در الگوی i-a-u، گذشتهٔ ساده drink برابر drank است (و drunk اسم مفعول آن است)."
-  },
-  {
-    "id": 31,
-    "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Past Simple form of the verb \"sing\"?",
-    "options": [
-      "sang",
-      "sung",
-      "singed",
-      "song"
-    ],
-    "answer": "sang",
-    "explanation": "فعل sing طبق الگوی i-a-u در گذشته ساده sang و در اسم مفعول sung می‌شود."
-  },
-  {
-    "id": 32,
-    "level": "easy",
-    "type": "fill_blank",
-    "question": "The Past Simple form of \"swim\" is _____.",
-    "options": [],
-    "answer": "swam",
-    "explanation": "فعل swim با تغییر واکه در گذشته ساده به swam تبدیل می‌شود (swim - swam - swum)."
-  },
-  {
-    "id": 33,
-    "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Past Participle form of \"eat\"?",
-    "options": [
-      "eaten",
-      "ate",
-      "eated",
-      "eating"
-    ],
-    "answer": "eaten",
-    "explanation": "فعل eat از الگوی A-B-C پیروی می‌کند: گذشته ساده ate و اسم مفعول آن eaten است."
-  },
-  {
-    "id": 34,
-    "level": "easy",
-    "type": "fill_blank",
-    "question": "The Past Simple form of \"fall\" (افتادن) is _____.",
-    "options": [],
-    "answer": "fell",
-    "explanation": "فعل fall در زمان گذشته ساده به fell و در اسم مفعول به fallen تبدیل می‌شود."
-  },
-  {
-    "id": 35,
-    "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Past Simple form of the verb \"give\"?",
-    "options": [
-      "gave",
-      "given",
-      "gived",
-      "gov"
-    ],
-    "answer": "gave",
-    "explanation": "گذشتهٔ ساده give برابر gave است و given اسم مفعول آن می‌باشد."
-  },
-  {
-    "id": 36,
-    "level": "easy",
-    "type": "fill_blank",
-    "question": "The verb \"take\" changes to _____ in the Past Simple tense.",
-    "options": [],
-    "answer": "took",
-    "explanation": "صرف فعل take به صورت take - took - taken است؛ بنابراین گذشته ساده آن took است."
-  },
-  {
-    "id": 37,
-    "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Past Participle form of \"write\"?",
-    "options": [
-      "written",
-      "wrote",
-      "writed",
-      "writing"
-    ],
-    "answer": "written",
-    "explanation": "فعل write در زمان گذشته wrote و در اسم مفعول (Past Participle) به written تبدیل می‌شود."
-  },
-  {
-    "id": 38,
-    "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Past Simple form of \"drive\"?",
-    "options": [
-      "drove",
-      "driven",
-      "drived",
-      "drave"
-    ],
-    "answer": "drove",
-    "explanation": "گذشتهٔ ساده فعل drive برابر drove است (و driven اسم مفعول آن می‌باشد)."
-  },
-  {
-    "id": 39,
-    "level": "easy",
-    "type": "fill_blank",
-    "question": "The Past Simple form of \"speak\" is _____.",
-    "options": [],
-    "answer": "spoke",
-    "explanation": "فعل speak در زمان گذشته ساده spoke و در اسم مفعول spoken می‌شود."
-  },
-  {
-    "id": 40,
-    "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Past Participle form of \"break\" (شکستن)?",
-    "options": [
-      "broken",
-      "broke",
-      "breaked",
-      "braking"
-    ],
-    "answer": "broken",
-    "explanation": "صرف فعل break به شکل break - broke - broken است و اسم مفعول آن broken می‌باشد."
-  },
-  {
-    "id": 41,
-    "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Past Simple form of the verb \"choose\"?",
-    "options": [
-      "chose",
-      "chosen",
-      "choosed",
-      "choice"
-    ],
-    "answer": "chose",
-    "explanation": "فعل choose در زمان گذشته ساده به chose و در اسم مفعول به chosen تبدیل می‌شود."
-  },
-  {
-    "id": 42,
-    "level": "easy",
-    "type": "fill_blank",
-    "question": "The Past Simple form of the verb \"freeze\" is _____.",
-    "options": [],
-    "answer": "froze",
-    "explanation": "صرف فعل freeze به صورت freeze - froze - frozen است و گذشتهٔ ساده آن froze می‌باشد."
-  },
-  {
-    "id": 43,
-    "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Past Simple form of \"know\"?",
-    "options": [
-      "knew",
-      "known",
-      "knowed",
-      "new"
-    ],
-    "answer": "knew",
-    "explanation": "فعل know در گذشته ساده به knew و در اسم مفعول به known تبدیل می‌شود."
-  },
-  {
-    "id": 44,
-    "level": "easy",
-    "type": "fill_blank",
-    "question": "The Past Simple form of the verb \"fly\" is _____.",
-    "options": [],
-    "answer": "flew",
-    "explanation": "فعل fly در زمان گذشته ساده flew و در اسم مفعول flown است."
-  },
-  {
-    "id": 45,
-    "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Past Participle form of \"grow\"?",
-    "options": [
-      "grown",
-      "grew",
-      "growed",
-      "grain"
-    ],
-    "answer": "grown",
-    "explanation": "الگوی صرف فعل grow به شکل grow - grew - grown است؛ بنابراین اسم مفعول آن grown است."
-  },
-  {
-    "id": 46,
-    "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Past Simple form of the verb \"go\"?",
-    "options": [
-      "went",
-      "gone",
-      "goed",
-      "going"
-    ],
-    "answer": "went",
-    "explanation": "فعل go از افعال استثنایی و پرکاربرد است که گذشته ساده آن went و اسم مفعول آن gone می‌باشد."
-  },
-  {
-    "id": 47,
-    "level": "easy",
-    "type": "fill_blank",
-    "question": "The Past Simple form of \"see\" is _____.",
-    "options": [],
-    "answer": "saw",
-    "explanation": "صرف فعل see به صورت see - saw - seen است؛ بنابراین گذشته ساده آن saw است."
-  },
-  {
-    "id": 48,
-    "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Past Simple form of \"do\"?",
-    "options": [
-      "did",
-      "done",
-      "doed",
-      "does"
-    ],
-    "answer": "did",
-    "explanation": "گذشتهٔ ساده فعل do کلمهٔ did است (و done اسم مفعول آن است)."
-  },
-  {
-    "id": 49,
-    "level": "easy",
-    "type": "fill_blank",
-    "question": "The Past Simple form of \"wear\" (پوشیدن) is _____.",
-    "options": [],
-    "answer": "wore",
-    "explanation": "صرف فعل wear به صورت wear - wore - worn است و گذشته ساده آن wore می‌باشد."
-  },
-  {
-    "id": 50,
-    "level": "easy",
-    "type": "multiple_choice",
-    "question": "What is the Past Simple form of \"get\"?",
-    "options": [
-      "got",
-      "gotten",
-      "getted",
-      "gat"
-    ],
-    "answer": "got",
-    "explanation": "گذشتهٔ ساده فعل get کلمهٔ got است (get - got - got/gotten)."
-  }
+"type": "fill_blank",
+"question": "According to the classic spelling rule, 'I' comes before 'E' except after the letter _____, or when sounded like 'A' as in 'neighbor' and 'weigh'.",
+"options": [],
+"answer": "C",
+"explanation": "قانون i-before-e بیان می‌کند که در املای انگلیسی حرف i پیش از e می‌آید، مگر بعد از حرف C (مانند receive) یا زمانی که صدای A بدهد."
+},
+{
+"id": 25,
+"level": "easy",
+"type": "multiple_choice",
+"question": "Which word is spelled using the first letters of the mnemonic sentence 'A Car Can Easily Lead Every Race'?",
+"options": [
+"accelerate",
+"accomplish",
+"accumulate",
+"accurate"
+],
+"answer": "accelerate",
+"explanation": "سرواژه‌های جمله «A Car Can Easily Lead Every Race» املای صحیح واژه accelerate (با دو حرف c و یک حرف l) را می‌سازند."
+},
+{
+"id": 26,
+"level": "easy",
+"type": "fill_blank",
+"question": "To distinguish the homophones 'there', 'their', and 'they're', the word 'here' hidden inside _____ indicates a place or location.",
+"options": [],
+"answer": "there",
+"explanation": "وجود واژه مکان‌نمای here در درون کلمه there نشان می‌دهد که این واژه برای اشاره به مکان یا جهت به کار می‌رود."
+},
+{
+"id": 27,
+"level": "easy",
+"type": "multiple_choice",
+"question": "In the mnemonic distinguishing 'Dessert' from 'Desert', what do the two 's' letters in 'Dessert' stand for?",
+"options": [
+"Strawberry Shortcake / Sweet Stuff / Seconds",
+"Dry Sand / Sun / Sahara",
+"Single Serving / Simple Snack",
+"Sour Sauce / Salty Soup"
+],
+"answer": "Strawberry Shortcake / Sweet Stuff / Seconds",
+"explanation": "واژه Dessert (دسر) به دلیل شیرین بودن و تمایل به خوردن وعده دوم (Seconds یا Sweet Stuff) دارای دو حرف s است، در حالی که Desert (بیابان) یک s دارد."
+},
+{
+"id": 28,
+"level": "easy",
+"type": "fill_blank",
+"question": "According to the mnemonic 'Principal is your pal; Principle is a rule', the word _____ refers to a fundamental truth or moral rule.",
+"options": [],
+"answer": "Principle",
+"explanation": "کلمه Principle به معنای اصل، قانون یا قاعده اخلاقی است، در حالی که Principal (که در انتهایش واژه pal به معنای دوست دارد) به معنای مدیر یا اصلی است."
+},
+{
+"id": 29,
+"level": "easy",
+"type": "multiple_choice",
+"question": "Which mnemonic summarizes the five mandatory rules for capitalization in English writing?",
+"options": [
+"MINTS",
+"CUPS",
+"PIZZA",
+"PEEL"
+],
+"answer": "MINTS",
+"explanation": "یادیار MINTS موارد الزامی بزرگ‌نویسی حروف یعنی ماه‌ها و روزها، ضمیر I، نام‌ها، عناوین و آغاز جمله را یادآوری می‌کند."
+},
+{
+"id": 30,
+"level": "easy",
+"type": "fill_blank",
+"question": "In the editing checklist mnemonic CUPS, the letters stand for Capitalization, _____, Punctuation, and Spelling.",
+"options": [],
+"answer": "Usage",
+"explanation": "چک‌لیست چهارگانه CUPS برای بازخوانی و ویرایش متن شامل حروف بزرگ (Capitalization)، کاربرد دستوری واژگان (Usage)، نقطه‌گذاری (Punctuation) و املا (Spelling) است."
+},
+{
+"id": 31,
+"level": "easy",
+"type": "multiple_choice",
+"question": "In the structural editing checklist COPS, what does the letter 'O' stand for?",
+"options": [
+"Organization",
+"Opinion",
+"Outline",
+"Origin"
+],
+"answer": "Organization",
+"explanation": "در چک‌لیست ویرایش ساختاری COPS، حرف O مخفف Organization (سازمان‌دهی و نظم پاراگراف‌ها) است که جایگزین Usage در چک‌لیست CUPS شده است."
+},
+{
+"id": 32,
+"level": "easy",
+"type": "fill_blank",
+"question": "According to the American punctuation mnemonic _____, periods and commas always go inside quotation marks.",
+"options": [],
+"answer": "PIZZA",
+"explanation": "یادیار PIZZA (مخفف Punctuation Inside Quotes Always) یادآوری می‌کند که در نگارش استاندارد آمریکایی، نقطه و ویرگول همواره درون گیومه قرار می‌گیرند."
+},
+{
+"id": 33,
+"level": "easy",
+"type": "multiple_choice",
+"question": "What does the pre-reading and prompt analysis mnemonic TACOS stand for?",
+"options": [
+"Title, Author, Clues, Organization, Structure",
+"Topic, Analysis, Citation, Opinion, Summary",
+"Time, Adjective, Conjunction, Object, Subject",
+"Text, Argument, Conclusion, Outline, Spelling"
+],
+"answer": "Title, Author, Clues, Organization, Structure",
+"explanation": "یادیار TACOS راهبرد پیش‌مطالعه و بررسی سریع ساختار متن یا پرسش‌های آزمون (عنوان، نویسنده، سرنخ‌ها، سازمان‌دهی و ساختار) است."
+},
+{
+"id": 34,
+"level": "easy",
+"type": "fill_blank",
+"question": "In the analytical paragraph structure mnemonic PEEL, the four components are Point, Evidence, Explanation, and _____.",
+"options": [],
+"answer": "Link",
+"explanation": "در ساختار استاندارد پاراگراف تحلیلی PEEL، بخش پایانی Link (پیوند) ایده پاراگراف را مجدداً به موضوع اصلی یا تز مقاله متصل می‌کند."
+},
+{
+"id": 35,
+"level": "easy",
+"type": "multiple_choice",
+"question": "Which mnemonic provides a four-step framework (Restate, Answer, Cite, Explain) for answering constructed-response reading questions?",
+"options": [
+"RACE",
+"OREO",
+"SQ3R",
+"MINTS"
+],
+"answer": "RACE",
+"explanation": "الگوی RACE چارچوبی چهارمرحله‌ای (بازگویی سؤال، ارائه پاسخ، استناد به متن و توضیح ارتباط) برای پاسخ‌دهی مستند به سؤالات تشریحی درک مطلب است."
+},
+{
+"id": 36,
+"level": "easy",
+"type": "fill_blank",
+"question": "In the opinion writing mnemonic OREO, the letters stand for Opinion, Reason, Example, and _____ restated.",
+"options": [],
+"answer": "Opinion",
+"explanation": "در ساختار پاراگراف بیان دیدگاه OREO، نویسنده در ابتدا دیدگاه خود را بیان می‌کند و در پایان نیز همان دیدگاه (Opinion) را با بیانی متفاوت تکرار می‌نماید."
+},
+{
+"id": 37,
+"level": "easy",
+"type": "multiple_choice",
+"question": "Which paragraph structure mnemonic is designed for detailed, research-oriented writing and includes the steps Topic, Expand, eXample, Analyze, and Summary?",
+"options": [
+"TEXAS",
+"NOODLE",
+"KWL",
+"CUPS"
+],
+"answer": "TEXAS",
+"explanation": "یادیار TEXAS ساختار پاراگراف تفصیلی و پژوهشی است که با جمله‌موضوع آغاز شده و پس از بسط و مثال، به تحلیل عمیق شواهد (Analyze) و جمع‌بندی می‌پردازد."
+},
+{
+"id": 38,
+"level": "easy",
+"type": "fill_blank",
+"question": "In the six-step essay writing process mnemonic NOODLE, the steps are Note, Organize, Outline, _____, Look over, and Edit.",
+"options": [],
+"answer": "Draft",
+"explanation": "در فرآیند شش‌گانه نگارش مقاله NOODLE، پس از یادداشت‌برداری، سازمان‌دهی و طرح کلی، نوبت به نوشتن پیش‌نویس (Draft) می‌رسد."
+},
+{
+"id": 39,
+"level": "easy",
+"type": "multiple_choice",
+"question": "What are the five active reading steps represented by the SQ3R study method?",
+"options": [
+"Survey, Question, Read, Recite, Review",
+"Scan, Quote, Rewrite, Revise, Reflect",
+"Search, Query, Record, Repeat, Remember",
+"Summarize, Question, Read, Respond, Rate"
+],
+"answer": "Survey, Question, Read, Recite, Review",
+"explanation": "روش مطالعه فعال SQ3R شامل پنج مرحله بررسی اجمالی (Survey)، پرسش‌سازی (Question)، خواندن دقیق (Read)، ازبرخوانی (Recite) و مرور (Review) است."
+},
+{
+"id": 40,
+"level": "easy",
+"type": "fill_blank",
+"question": "The three-column self-assessment chart for active learning is called _____, which stands for Know, Want to know, and Learned.",
+"options": [],
+"answer": "KWL",
+"explanation": "جدول KWL یک ابزار خودارزیابی سه‌ستونه برای ثبت دانسته‌های قبلی (Know)، پرسش‌های پیش از مطالعه (Want to know) و آموخته‌های نهایی (Learned) است."
+},
+{
+"id": 41,
+"level": "easy",
+"type": "multiple_choice",
+"question": "In the adjective order mnemonic OSASCOMP, which category comes immediately after 'Age'?",
+"options": [
+"Shape",
+"Size",
+"Color",
+"Origin"
+],
+"answer": "Shape",
+"explanation": "در ترتیب صفت‌های OSASCOMP (Opinion, Size, Age, Shape, Color, Origin, Material, Purpose)، بلافاصله پس از Age (سن)، صفت Shape (شکل) قرار می‌گیرد."
+},
+{
+"id": 42,
+"level": "easy",
+"type": "fill_blank",
+"question": "In the word order mnemonic SVOMPT, the letter 'O' stands for _____.",
+"options": [],
+"answer": "Object",
+"explanation": "در الگوی ترتیب اجزای جمله SVOMPT (Subject, Verb, Object, Manner, Place, Time)، حرف O بیانگر Object (مفعول) است."
+},
+{
+"id": 43,
+"level": "easy",
+"type": "multiple_choice",
+"question": "In the question-forming formula QUASM, what does the letter 'A' stand for?",
+"options": [
+"Auxiliary",
+"Adverb",
+"Adjective",
+"Article"
+],
+"answer": "Auxiliary",
+"explanation": "در فرمول ساخت جملات پرسشی QUASM (Question word, Auxiliary, Subject, Main verb)، حرف A مخفف Auxiliary (فعل کمکی) است."
+},
+{
+"id": 44,
+"level": "easy",
+"type": "fill_blank",
+"question": "In the parts of speech mnemonic PAVPANIC, the first letter 'P' stands for _____.",
+"options": [],
+"answer": "Pronoun",
+"explanation": "در یادیار اجزای کلام PAVPANIC، حرف P ابتدایی مخفف Pronoun (ضمیر) و حرف P چهارم مخفف Preposition (حرف اضافه) است."
+},
+{
+"id": 45,
+"level": "easy",
+"type": "multiple_choice",
+"question": "Which letter in the coordinating conjunctions mnemonic FANBOYS represents the conjunction 'Yet'?",
+"options": [
+"Y",
+"F",
+"N",
+"S"
+],
+"answer": "Y",
+"explanation": "در یادیار هفت حرف ربط هم‌پایه FANBOYS (For, And, Nor, But, Or, Yet, So)، حرف Y نشان‌دهنده حرف ربط Yet است."
+},
+{
+"id": 46,
+"level": "easy",
+"type": "fill_blank",
+"question": "In the ten subordinating conjunctions mnemonic AAAWWUBBIS, the letter 'U' stands for _____.",
+"options": [],
+"answer": "Until",
+"explanation": "در یادیار ده حرف ربط وابسته‌ساز AAAWWUBBIS، حرف U بیانگر کلمه ربط Until است."
+},
+{
+"id": 47,
+"level": "easy",
+"type": "multiple_choice",
+"question": "In the conjunctive adverbs mnemonic THAMOS, which word does the letter 'M' represent?",
+"options": [
+"Meanwhile",
+"Moreover",
+"Mainly",
+"Mostly"
+],
+"answer": "Meanwhile",
+"explanation": "در یادیار قیود ربطی و انتقالی THAMOS (Therefore, However, Also, Meanwhile, Otherwise, Sometimes)، حرف M مخفف Meanwhile است."
+},
+{
+"id": 48,
+"level": "easy",
+"type": "fill_blank",
+"question": "In the homophones mnemonic 'There / Their / They're', the word 'heir' hidden inside _____ indicates possession.",
+"options": [],
+"answer": "their",
+"explanation": "وجود کلمه heir (وارث) در درون واژه their به یادگیرنده کمک می‌کند به یاد بیاورد که این کلمه برای نشان دادن مالکیت به کار می‌رود."
+},
+{
+"id": 49,
+"level": "easy",
+"type": "multiple_choice",
+"question": "In the capitalization mnemonic MINTS, what does the letter 'I' stand for?",
+"options": [
+"The pronoun 'I'",
+"Initials of organizations",
+"Important nouns",
+"Imperative verbs"
+],
+"answer": "The pronoun 'I'",
+"explanation": "در یادیار قواعد بزرگ‌نویسی MINTS، حرف I یادآور این قانون است که ضمیر اول‌شخص مفرد (I) در هر جای جمله همواره با حرف بزرگ نوشته می‌شود."
+},
+{
+"id": 50,
+"level": "easy",
+"type": "fill_blank",
+"question": "In the constructed-response mnemonic RACE, the letter 'C' stands for _____, which requires quoting or referencing evidence from the text.",
+"options": [],
+"answer": "Cite",
+"explanation": "در الگوی پاسخ‌دهی چهارمرحله‌ای RACE (Restate, Answer, Cite, Explain)، بخش Cite (استناد) به معنای نقل یا ارجاع مستقیم به داده‌های متن اصلی است."
+}
 ]
